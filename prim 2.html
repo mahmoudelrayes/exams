@@ -1,0 +1,2629 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس إنجليزي (Dars English) - المراجعة النهائية للصف الثاني الابتدائي 2027</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo & Tajawal for Arabic, Nunito & Comic Neue for Kid-Friendly English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Nunito', 'sans-serif'],
+          },
+          colors: {
+            darsCrimson: '#C8102E',
+            darsNavy: '#0B1E40',
+            darsGold: '#F59E0B',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #f0f7ff 0%, #fef9ee 50%, #f3f4f6 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .en-text {
+      font-family: 'Nunito', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    /* Handwriting Ruled Paper for Q6 Copy */
+    .handwriting-lines {
+      background-image:
+        linear-gradient(to bottom, transparent 23%, #93c5fd 24%, transparent 25%),
+        linear-gradient(to bottom, transparent 49%, #fca5a5 50%, transparent 51%),
+        linear-gradient(to bottom, transparent 74%, #93c5fd 75%, transparent 76%);
+      background-size: 100% 3.2rem;
+      line-height: 3.2rem;
+    }
+
+    /* Smooth animations */
+    @keyframes popIn {
+      0% { transform: scale(0.92); opacity: 0; }
+      70% { transform: scale(1.03); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop {
+      animation: popIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: shake 0.32s ease-in-out;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .animate-float {
+      animation: floatSlow 2.5s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="text-slate-800 select-none sm:select-auto">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      
+      <!-- Brand Identity: Dars English SVG Logo -->
+      <div class="flex items-center gap-3">
+        <div class="flex-shrink-0 bg-white rounded-2xl p-1 shadow-sm border border-slate-100">
+          <!-- Custom Inline SVG Logo for درس إنجليزي (Dars English) -->
+          <svg width="168" height="58" viewBox="0 0 260 90" xmlns="http://www.w3.org/2000/svg" aria-label="درس إنجليزي Dars English Logo">
+            <defs>
+              <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0B1E40" />
+                <stop offset="100%" stop-color="#17376E" />
+              </linearGradient>
+              <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#C8102E" />
+                <stop offset="100%" stop-color="#E11D48" />
+              </linearGradient>
+            </defs>
+
+            <!-- Speech Bubble Background -->
+            <path d="M12 12 C12 6, 18 3, 25 3 L125 3 C132 3, 138 6, 138 12 L138 42 C138 48, 132 51, 125 51 L48 51 L30 63 L34 51 L25 51 C18 51, 12 48, 12 42 Z" fill="url(#navyGrad)" />
+            
+            <!-- UK Flag Accent Ribbon on Top-Left of Bubble -->
+            <g transform="translate(18, 9)">
+              <rect width="24" height="14" rx="2" fill="#012169"/>
+              <path d="M0,0 L24,14 M24,0 L0,14" stroke="#FFFFFF" stroke-width="2.5"/>
+              <path d="M0,0 L24,14 M24,0 L0,14" stroke="#C8102E" stroke-width="1.2"/>
+              <path d="M12,0 L12,14 M0,7 L24,7" stroke="#FFFFFF" stroke-width="4"/>
+              <path d="M12,0 L12,14 M0,7 L24,7" stroke="#C8102E" stroke-width="2.4"/>
+            </g>
+
+            <!-- Big Ben Silhouette Accent -->
+            <g transform="translate(115, 7)" fill="#FBBF24" opacity="0.9">
+              <polygon points="8,0 13,8 3,8"/>
+              <rect x="4" y="8" width="8" height="10" rx="1"/>
+              <circle cx="8" cy="13" r="2.5" fill="#0B1E40"/>
+              <rect x="5" y="18" width="6" height="22"/>
+            </g>
+
+            <!-- "ENGLISH" Text inside Speech Bubble -->
+            <text x="76" y="40" text-anchor="middle" fill="#FFFFFF" font-family="Nunito, sans-serif" font-weight="900" font-size="16.5" letter-spacing="1">ENGLISH</text>
+            <rect x="46" y="14" width="62" height="5" rx="2.5" fill="url(#crimsonGrad)"/>
+
+            <!-- Open Book Icon -->
+            <g transform="translate(68, 56)">
+              <path d="M2 6 Q14 2 24 8 Q34 2 46 6 L46 20 Q34 16 24 22 Q14 16 2 20 Z" fill="#FFFFFF" stroke="#0B1E40" stroke-width="2"/>
+              <line x1="24" y1="8" x2="24" y2="22" stroke="#C8102E" stroke-width="2"/>
+            </g>
+
+            <!-- Arabic Calligraphy Title "درس إنجليزي" -->
+            <text x="202" y="34" text-anchor="middle" fill="#0B1E40" font-family="Cairo, sans-serif" font-weight="900" font-size="21">درس</text>
+            <text x="202" y="57" text-anchor="middle" fill="#C8102E" font-family="Cairo, sans-serif" font-weight="900" font-size="20">إنجليزي</text>
+
+            <!-- Small YouTube Badge -->
+            <g transform="translate(145, 8)">
+              <rect width="18" height="12" rx="3" fill="#C8102E"/>
+              <polygon points="7,3 7,9 13,6" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Tagline -->
+            <text x="130" y="84" text-anchor="middle" fill="#475569" font-family="Cairo, sans-serif" font-weight="700" font-size="10.5">• تعلم الإنجليزية .. بثقة وسهولة •</text>
+          </svg>
+        </div>
+
+        <div class="hidden md:block">
+          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-extrabold px-2.5 py-0.5 rounded-full mb-0.5 border border-amber-300">
+            كتاب المعاصر • طبقا لأحدث المواصفات 2026 - 2027
+          </span>
+          <h1 class="text-base lg:text-lg font-black text-darsNavy leading-tight">
+            المراجعة النهائية - الصف الثاني الابتدائي (الترم الأول 2027)
+          </h1>
+        </div>
+      </div>
+
+      <!-- Score, Progress & Controls -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <!-- Live Score Badge -->
+        <div class="flex items-center gap-2 bg-gradient-to-l from-emerald-50 to-teal-50 border-2 border-emerald-300 px-3 py-1.5 rounded-2xl shadow-sm">
+          <span class="text-xl">⭐</span>
+          <div>
+            <div class="text-[11px] font-bold text-emerald-700 leading-none">الدرجة</div>
+            <div id="header-score" class="text-sm sm:text-base font-black text-emerald-900 leading-tight">0 / 20</div>
+          </div>
+        </div>
+
+        <!-- Progress Pill -->
+        <div class="hidden sm:flex flex-col w-28 bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
+          <div class="flex justify-between text-[10px] font-extrabold text-slate-600 mb-1">
+            <span>التقدم</span>
+            <span id="header-progress-pct">0%</span>
+          </div>
+          <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+            <div id="header-progress-bar" class="bg-gradient-to-l from-darsCrimson to-amber-500 h-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Audio / SFX Toggle -->
+        <button id="btn-toggle-sfx" onclick="toggleSfx()" title="تفعيل أو كتم المؤثرات الصوتية" class="p-2.5 rounded-2xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold text-xs sm:text-sm flex items-center gap-1 transition active:scale-95">
+          <span id="sfx-icon">🔊</span>
+          <span class="hidden lg:inline">الصوت</span>
+        </button>
+
+        <!-- Reset Current Test -->
+        <button onclick="confirmResetTest()" class="p-2.5 rounded-2xl bg-rose-50 hover:bg-rose-100 text-darsCrimson border border-rose-200 font-bold text-xs sm:text-sm flex items-center gap-1 transition active:scale-95">
+          <span>🔄</span>
+          <span>إعادة الاختبار</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Subtitle Banner -->
+    <div class="md:hidden bg-darsNavy text-white text-center py-1 px-2 text-xs font-bold">
+      المراجعة النهائية - الصف الثاني الابتدائي (الترم الأول 2027)
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-5 space-y-6">
+
+    <!-- Test Selector Section -->
+    <section class="bg-white rounded-3xl shadow-md border-2 border-slate-200/80 p-4 sm:p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100">
+        <div>
+          <h2 class="text-lg sm:text-xl font-black text-darsNavy flex items-center gap-2">
+            <span>📚</span>
+            <span>اختر الاختبار التفاعلي (21 نموذج اختبار كامل)</span>
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 font-semibold">يتم حفظ درجاتك وتقدمك تلقائياً على جهازك</p>
+        </div>
+        <div id="overall-stats-badge" class="bg-blue-50 text-darsNavy border border-blue-200 px-3 py-1.5 rounded-2xl text-xs font-extrabold self-start sm:self-auto">
+          الاختبارات المكتملة: 0 / 21
+        </div>
+      </div>
+
+      <!-- Group 1: Unit Tests (1-6) -->
+      <div class="mb-4">
+        <div class="flex items-center gap-2 mb-2.5">
+          <span class="w-3 h-3 rounded-full bg-darsCrimson"></span>
+          <h3 class="text-sm sm:text-base font-extrabold text-darsCrimson">الجزء الأول: اختبارات الوحدات (Sample Tests 1 – 6)</h3>
+        </div>
+        <div id="unit-tests-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2.5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Group 2: General Revision Tests (7-21) -->
+      <div>
+        <div class="flex items-center gap-2 mb-2.5">
+          <span class="w-3 h-3 rounded-full bg-darsNavy"></span>
+          <h3 class="text-sm sm:text-base font-extrabold text-darsNavy">الجزء الثاني: الاختبارات العامة الشاملة (Sample Tests 7 – 21)</h3>
+        </div>
+        <div id="general-tests-grid" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-8 gap-2">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Exam Banner -->
+    <section id="active-exam-header" class="bg-gradient-to-l from-darsNavy via-[#132f63] to-darsNavy text-white rounded-3xl p-4 sm:p-6 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-right">
+        <div class="inline-flex items-center gap-2 bg-white/15 px-3 py-1 rounded-full text-xs font-bold text-amber-300 mb-1.5">
+          <span>📝</span>
+          <span id="test-category-badge">اختبار الوحدة الأولى</span>
+        </div>
+        <h2 id="test-main-title" class="text-2xl sm:text-3xl font-black tracking-wide">Sample Test 1 (On Unit 1)</h2>
+        <p class="text-xs sm:text-sm text-blue-100 mt-1 font-semibold">أجب عن جميع الأسئلة الستة لتحصل على شهادة التفوق من درس إنجليزي!</p>
+      </div>
+      <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm px-4 py-3 rounded-2xl border border-white/20">
+        <div class="text-center">
+          <div class="text-xs text-blue-200 font-bold">الأسئلة المجابة</div>
+          <div id="banner-answered" class="text-xl font-black text-amber-300">0 / 20</div>
+        </div>
+        <div class="h-8 w-[1px] bg-white/20"></div>
+        <div class="text-center">
+          <div class="text-xs text-blue-200 font-bold">نقاطك الحالية</div>
+          <div id="banner-score" class="text-xl font-black text-emerald-300">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Questions Container -->
+    <div id="exam-questions-container" class="space-y-6">
+      <!-- All 6 Questions Rendered Dynamically Here -->
+    </div>
+
+    <!-- Bottom Finish & Navigation Bar -->
+    <section class="bg-white rounded-3xl p-5 shadow-md border-2 border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <button id="btn-prev-test" onclick="navigateTest(-1)" class="w-full sm:w-auto px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-sm transition flex items-center justify-center gap-2">
+        <span>➡️</span>
+        <span>الاختبار السابق</span>
+      </button>
+
+      <button onclick="openSummaryModal()" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-gradient-to-l from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-black text-base shadow-lg shadow-emerald-200 transition transform active:scale-95 flex items-center justify-center gap-2">
+        <span>🏆</span>
+        <span>إنهاء الاختبار وعرض النتيجة</span>
+      </button>
+
+      <button id="btn-next-test" onclick="navigateTest(1)" class="w-full sm:w-auto px-5 py-3 rounded-2xl bg-darsNavy hover:bg-blue-900 text-white font-extrabold text-sm transition flex items-center justify-center gap-2">
+        <span>الاختبار التالي</span>
+        <span>⬅️</span>
+      </button>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-10 py-6 bg-white border-t border-slate-200 text-center text-xs sm:text-sm text-slate-500 font-bold">
+    <p class="text-darsNavy font-extrabold">منصة درس إنجليزي (Dars English) • تعلم الإنجليزية بثقة وسهولة</p>
+    <p class="mt-1">المراجعة النهائية للصف الثاني الابتدائي - الترم الأول 2027 (مجمعة من كتاب المعاصر وكتاب الطالب والتقييمات)</p>
+  </footer>
+
+  <!-- Custom Confirmation / Message Modal (Replaces alert/confirm) -->
+  <div id="custom-dialog-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border-2 border-slate-100 animate-pop text-center">
+      <div id="dialog-icon" class="text-5xl mb-3">🔄</div>
+      <h3 id="dialog-title" class="text-xl font-black text-darsNavy mb-2">إعادة الاختبار؟</h3>
+      <p id="dialog-message" class="text-sm text-slate-600 font-semibold mb-6">هل تريد مسح إجاباتك في هذا الاختبار والبدء من جديد؟</p>
+      <div class="flex items-center justify-center gap-3">
+        <button id="dialog-confirm-btn" class="px-6 py-2.5 rounded-2xl bg-darsCrimson hover:bg-rose-700 text-white font-extrabold text-sm transition">نعم، ابدأ من جديد</button>
+        <button onclick="closeCustomDialog()" class="px-6 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-sm transition">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Celebratory Summary Modal -->
+  <div id="summary-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-4 border-amber-300 animate-pop text-center relative overflow-hidden">
+      <div class="absolute top-0 inset-x-0 h-3 bg-gradient-to-l from-darsCrimson via-amber-400 to-darsNavy"></div>
+      <div id="summary-trophy" class="text-6xl mb-3 animate-float">🏆</div>
+      <h2 id="summary-heading" class="text-2xl sm:text-3xl font-black text-darsNavy mb-1">ممتاز يا بطل!</h2>
+      <p id="summary-subtitle" class="text-sm font-bold text-slate-500 mb-5">لقد أنهيت Sample Test 1 بنجاح</p>
+
+      <div class="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-amber-200 rounded-3xl p-5 mb-5">
+        <div class="text-xs font-extrabold text-amber-800 mb-1">نتيجتك النهائية في الاختبار</div>
+        <div id="summary-score-display" class="text-4xl font-black text-darsCrimson mb-2">20 / 20</div>
+        <div id="summary-stars" class="text-2xl tracking-widest">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div id="summary-breakdown" class="grid grid-cols-3 gap-2 text-xs font-bold mb-6">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button onclick="closeSummaryModal()" class="w-full sm:w-auto px-6 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition">
+          مراجعة إجاباتي
+        </button>
+        <button id="summary-next-btn" onclick="goNextFromSummary()" class="w-full sm:w-auto px-6 py-3 rounded-2xl bg-gradient-to-l from-darsNavy to-blue-800 hover:from-blue-900 hover:to-darsNavy text-white font-extrabold text-sm shadow-md transition">
+          الاختبار التالي ⬅️
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. WEB AUDIO API SOUND EFFECTS (Offline, Kid-Friendly Chimes & Buzz)
+    // =========================================================================
+    let sfxEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function toggleSfx() {
+      sfxEnabled = !sfxEnabled;
+      document.getElementById('sfx-icon').textContent = sfxEnabled ? '🔊' : '🔇';
+    }
+
+    function playSound(type) {
+      if (!sfxEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+
+        if (type === 'correct') {
+          // Cheerful rising major triad chime
+          [523.25, 659.25, 783.99, 1046.50].forEach((freq, idx) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + idx * 0.07);
+            gain.gain.setValueAtTime(0.16, now + idx * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.07 + 0.35);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + idx * 0.07);
+            osc.stop(now + idx * 0.07 + 0.36);
+          });
+        } else if (type === 'wrong') {
+          // Gentle low double boop
+          [240, 190].forEach((freq, idx) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + idx * 0.14);
+            gain.gain.setValueAtTime(0.15, now + idx * 0.14);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 0.25);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + idx * 0.14);
+            osc.stop(now + idx * 0.14 + 0.26);
+          });
+        } else if (type === 'pop') {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(600, now);
+          osc.frequency.exponentialRampToValueAtTime(850, now + 0.08);
+          gain.gain.setValueAtTime(0.1, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.1);
+        } else if (type === 'fanfare') {
+          const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+          const times = [0, 0.12, 0.24, 0.36, 0.52, 0.66];
+          notes.forEach((freq, i) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + times[i]);
+            gain.gain.setValueAtTime(0.18, now + times[i]);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + times[i] + 0.4);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + times[i]);
+            osc.stop(now + times[i] + 0.42);
+          });
+        }
+      } catch (e) {
+        // Ignore audio context errors on restricted devices
+      }
+    }
+
+    // =========================================================================
+    // 2. WEB SPEECH API PRONUNCIATION (Clear Slow English Voice for Kids)
+    // =========================================================================
+    function speakWord(text, btnEl = null) {
+      playSound('pop');
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-US';
+      utterance.rate = 0.85; // Clear, child-friendly pace
+      utterance.pitch = 1.05;
+
+      const voices = window.speechSynthesis.getVoices();
+      const preferred = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Google') || v.name.includes('Samantha') || v.name.includes('Natural')))
+                     || voices.find(v => v.lang.startsWith('en'));
+      if (preferred) utterance.voice = preferred;
+
+      if (btnEl) {
+        btnEl.classList.add('ring-4', 'ring-amber-300', 'scale-105');
+        utterance.onend = () => btnEl.classList.remove('ring-4', 'ring-amber-300', 'scale-105');
+        utterance.onerror = () => btnEl.classList.remove('ring-4', 'ring-amber-300', 'scale-105');
+      }
+      window.speechSynthesis.speak(utterance);
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    // =========================================================================
+    // 3. CRISP ILLUSTRATION HELPER (Custom SVGs + High-Clarity Kid Emojis)
+    // =========================================================================
+    const ILLUSTRATIONS = {
+      // Shapes & Colors
+      'circle': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><circle cx="40" cy="40" r="28" fill="#F59E0B" stroke="#B45309" stroke-width="4"/></svg>`,
+      'blue square': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="14" y="14" width="52" height="52" rx="6" fill="#2563EB" stroke="#1E3A8A" stroke-width="4"/></svg>`,
+      'square': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="14" y="14" width="52" height="52" rx="6" fill="#8B5CF6" stroke="#5B21B6" stroke-width="4"/></svg>`,
+      'green triangle': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><polygon points="40,12 68,66 12,66" fill="#16A34A" stroke="#14532D" stroke-width="4" stroke-linejoin="round"/></svg>`,
+      'triangle': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><polygon points="40,12 68,66 12,66" fill="#F97316" stroke="#9A3412" stroke-width="4" stroke-linejoin="round"/></svg>`,
+      'red circle': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><circle cx="40" cy="40" r="28" fill="#DC2626" stroke="#7F1D1D" stroke-width="4"/></svg>`,
+      'blue': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><path d="M40 12 C56 26, 68 42, 60 58 C52 72, 24 72, 18 56 C12 40, 26 24, 40 12 Z" fill="#2563EB" stroke="#1E40AF" stroke-width="3"/></svg>`,
+      'green': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="12" y="16" width="56" height="48" rx="14" fill="#22C55E" stroke="#15803D" stroke-width="4"/></svg>`,
+      'cube': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><polygon points="40,10 68,25 40,40 12,25" fill="#60A5FA" stroke="#1E3A8A" stroke-width="3"/><polygon points="12,25 40,40 40,70 12,55" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/><polygon points="68,25 40,40 40,70 68,55" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/></svg>`,
+
+      // Numbers & Counts
+      '1 pen': `<div class="text-4xl">🖊️</div>`,
+      '1 ruler': `<div class="text-4xl">📏</div>`,
+      '1 pencil': `<div class="text-4xl">✏️</div>`,
+      '1 balloon': `<div class="text-4xl">🎈</div>`,
+      '3 pencils': `<div class="text-2xl tracking-tight">✏️✏️✏️</div>`,
+      '5 pens': `<div class="text-xl tracking-tighter">🖊️🖊️🖊️🖊️🖊️</div>`,
+      '6 balloons': `<div class="text-xl leading-tight">🎈🎈🎈<br>🎈🎈🎈</div>`,
+      'ten flowers': `<div class="text-lg leading-tight">🌸🌸🌸🌸🌸<br>🌸🌸🌸🌸🌸</div>`,
+      'three books': `<div class="text-2xl">📚</div>`,
+      'two books': `<div class="text-3xl">📘📙</div>`,
+      'two chairs': `<div class="text-3xl">🪑🪑</div>`,
+      'chairs': `<div class="text-3xl">🪑🪑</div>`,
+
+      // Classroom & Objects
+      'chair': `<div class="text-4xl">🪑</div>`,
+      'map': `<div class="text-4xl">🗺️</div>`,
+      'door': `<div class="text-4xl">🚪</div>`,
+      'teacher': `<div class="text-4xl">👩‍🏫</div>`,
+      'pencil case': `<div class="text-4xl">👝</div>`,
+      'eraser': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><g transform="rotate(-25 40 40)"><rect x="14" y="26" width="52" height="28" rx="6" fill="#F472B6" stroke="#831843" stroke-width="3"/><rect x="14" y="26" width="22" height="28" rx="4" fill="#60A5FA" stroke="#1E3A8A" stroke-width="3"/></g></svg>`,
+      'student': `<div class="text-4xl">🧑‍🎓</div>`,
+      'ruler': `<div class="text-4xl">📏</div>`,
+      'fan': `<div class="text-4xl">🪭</div>`,
+      'bag': `<div class="text-4xl">🎒</div>`,
+      'notebook': `<div class="text-4xl">📓</div>`,
+      'book': `<div class="text-4xl">📖</div>`,
+      'school book': `<div class="text-4xl">📘</div>`,
+      'desk': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="10" y="26" width="60" height="10" rx="3" fill="#D97706" stroke="#78350F" stroke-width="3"/><rect x="16" y="36" width="8" height="32" fill="#92400E"/><rect x="56" y="36" width="8" height="32" fill="#92400E"/><rect x="24" y="36" width="32" height="12" fill="#F59E0B" stroke="#78350F" stroke-width="2"/></svg>`,
+      'board': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="10" y="16" width="60" height="42" rx="4" fill="#15803D" stroke="#92400E" stroke-width="5"/><text x="40" y="42" text-anchor="middle" fill="#FFF" font-size="14" font-family="Nunito" font-weight="bold">A B C</text></svg>`,
+      'window': `<div class="text-4xl">🪟</div>`,
+      'table': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><ellipse cx="40" cy="28" rx="30" ry="10" fill="#B45309" stroke="#78350F" stroke-width="3"/><rect x="36" y="36" width="8" height="30" fill="#78350F"/><ellipse cx="40" cy="66" rx="16" ry="5" fill="#92400E"/></svg>`,
+      'cup on table': `<div class="text-3xl">☕🪑</div>`,
+      'pen on table': `<div class="text-3xl">🖊️📖</div>`,
+      'lamp on table': `<div class="text-3xl">🛋️💡</div>`,
+      'lamp': `<div class="text-4xl">💡</div>`,
+      'ball': `<div class="text-4xl">⚽</div>`,
+      'toy': `<div class="text-4xl">🧸</div>`,
+      'cap': `<div class="text-4xl">🧢</div>`,
+      'cat': `<div class="text-4xl">🐱</div>`,
+      'fig': `<div class="text-4xl">🍇</div>`,
+      'bin': `<div class="text-4xl">🗑️</div>`,
+      'pen': `<div class="text-4xl">🖊️</div>`,
+      'hen': `<div class="text-4xl">🐔</div>`,
+
+      // Actions & Routines
+      'raising hand': `<div class="text-4xl">🙋‍♂️</div>`,
+      'standing up': `<div class="text-4xl">🧍‍♂️</div>`,
+      'clapping hands': `<div class="text-4xl">👏</div>`,
+      'children': `<div class="text-4xl">👧👦</div>`,
+      'write': `<div class="text-4xl">✍️</div>`,
+      'clean': `<div class="text-4xl">🧹</div>`,
+      'read': `<div class="text-4xl">📖</div>`,
+      'reading': `<div class="text-4xl">🧑‍💻📖</div>`,
+      'draw': `<div class="text-4xl">🎨</div>`,
+      'drawing circle': `<div class="text-3xl">✏️⭕</div>`,
+      'coloring picture': `<div class="text-4xl">🖍️🖼️</div>`,
+      'cleaning desk': `<div class="text-3xl">🧽🪑</div>`,
+      'writing name': `<div class="text-3xl">✍️📛</div>`,
+      'say goodbye': `<div class="text-4xl">👋</div>`,
+      'sing': `<div class="text-4xl">🎤🎶</div>`,
+      'sleep': `<div class="text-4xl">😴</div>`,
+      'wake up': `<div class="text-4xl">⏰☀️</div>`,
+      'brushing teeth': `<div class="text-4xl">🪥😁</div>`,
+      'wash': `<div class="text-4xl">🧼💧</div>`,
+      'washing face': `<div class="text-3xl">🧼😊</div>`,
+      'walking to school': `<div class="text-3xl">🚶‍♂️🏫</div>`,
+      'playing after school': `<div class="text-3xl">⚽🛝</div>`,
+      'playing in garden': `<div class="text-3xl">🏃‍♂️🌳</div>`,
+      'play with friends': `<div class="text-4xl">👫⚽</div>`,
+      'play': `<div class="text-4xl">🛝</div>`,
+      'watching TV': `<div class="text-4xl">📺</div>`,
+      'help': `<div class="text-4xl">🤝</div>`,
+
+      // Family & People
+      'brother': `<div class="text-4xl">👦</div>`,
+      'sister': `<div class="text-4xl">👧</div>`,
+      'mother': `<div class="text-4xl">👩</div>`,
+      'mom': `<div class="text-4xl">👩</div>`,
+      'father': `<div class="text-4xl">👨</div>`,
+      'dad': `<div class="text-4xl">👨</div>`,
+      'grandfather': `<div class="text-4xl">👴</div>`,
+      'grandmother': `<div class="text-4xl">👵</div>`,
+      'family': `<div class="text-4xl">👨‍👩‍👧‍👦</div>`,
+      'man': `<div class="text-4xl">🧔</div>`,
+      'nose': `<div class="text-4xl">👃</div>`,
+
+      // Food & Kitchen
+      'eating breakfast': `<div class="text-3xl">🥞🥛</div>`,
+      'eating lunch': `<div class="text-3xl">🍗🍚</div>`,
+      'cooking dinner': `<div class="text-3xl">👩‍🍳🍲</div>`,
+      'helping mother cook': `<div class="text-3xl">👧👩‍🍳</div>`,
+      'cake': `<div class="text-4xl">🎂</div>`,
+      'chicken': `<div class="text-4xl">🍗</div>`,
+      'cheese': `<div class="text-4xl">🧀</div>`,
+      'apple': `<div class="text-4xl">🍎</div>`,
+      'plate': `<div class="text-4xl">🍽️</div>`,
+      'cup': `<div class="text-4xl">🥤</div>`,
+      'bun': `<div class="text-4xl">🥯</div>`,
+      'grapes': `<div class="text-4xl">🍇</div>`,
+      'orange': `<div class="text-4xl">🍊</div>`,
+
+      // Home & Rooms
+      'bedroom': `<div class="text-4xl">🛏️</div>`,
+      'bed': `<div class="text-4xl">🛏️</div>`,
+      'bathroom': `<div class="text-4xl">🛁</div>`,
+      'shower': `<div class="text-4xl">🚿</div>`,
+      'fridge': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><rect x="22" y="10" width="36" height="60" rx="5" fill="#E2E8F0" stroke="#475569" stroke-width="3"/><line x1="22" y1="32" x2="58" y2="32" stroke="#475569" stroke-width="3"/><line x1="50" y1="18" x2="50" y2="26" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/><line x1="50" y1="40" x2="50" y2="54" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/></svg>`,
+      'balcony': `<div class="text-3xl">🏢🌿</div>`,
+      'living room': `<div class="text-4xl">🛋️</div>`,
+      'hall': `<div class="text-4xl">🚪🏠</div>`,
+      'kitchen': `<div class="text-4xl">🍳🔪</div>`,
+      'dining room': `<div class="text-3xl">🍽️🪑</div>`,
+      'garden': `<div class="text-4xl">🌳🌻</div>`,
+      'home': `<div class="text-4xl">🏡</div>`,
+
+      // Animals & Nature
+      'fox': `<div class="text-4xl">🦊</div>`,
+      'dog': `<div class="text-4xl">🐶</div>`,
+      'snake': `<div class="text-4xl">🐍</div>`,
+      'fish': `<div class="text-4xl">🐟</div>`,
+      'sheep': `<div class="text-4xl">🐑</div>`,
+      'bird': `<div class="text-4xl">🐦</div>`,
+      'cave': `<div class="text-4xl">⛰️</div>`,
+      'beach': `<div class="text-4xl">🏖️</div>`,
+      'gate': `<div class="text-4xl">⛩️</div>`,
+      'lake': `<div class="text-4xl">🏞️</div>`,
+      'sun': `<div class="text-4xl">☀️</div>`,
+      'rose': `<div class="text-4xl">🌹</div>`,
+      'thunder': `<div class="text-4xl">⛈️</div>`,
+      'thumb': `<div class="text-4xl">👍</div>`,
+      'thick': `<div class="text-4xl">📕</div>`,
+      'glue': `<div class="text-4xl">🧴</div>`,
+      'dish': `<div class="text-4xl">🍲</div>`,
+      'shop': `<div class="text-4xl">🏪</div>`,
+      'ship': `<div class="text-4xl">🚢</div>`,
+      'classroom': `<div class="text-4xl">🏫</div>`,
+      'classmate': `<div class="text-4xl">🧑‍🤝‍🧑</div>`,
+      'chin': `<div class="text-4xl">🧔</div>`,
+      'car': `<div class="text-4xl">🚗</div>`,
+      'watch': `<div class="text-4xl">⌚</div>`,
+      'hello': `<div class="text-4xl">👋😊</div>`,
+      'goodbye': `<div class="text-4xl">👋🏫</div>`,
+      'seven': `<div class="text-3xl font-black text-indigo-600 en-text">7</div>`,
+      'forty': `<div class="text-3xl font-black text-indigo-600 en-text">40</div>`,
+      'eighty': `<div class="text-3xl font-black text-indigo-600 en-text">80</div>`,
+      'twenty': `<div class="text-3xl font-black text-indigo-600 en-text">20</div>`,
+      'eight': `<div class="text-3xl font-black text-indigo-600 en-text">8</div>`,
+      'ten': `<div class="text-3xl font-black text-indigo-600 en-text">10</div>`,
+      'red': `<svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto"><circle cx="40" cy="40" r="26" fill="#EF4444"/></svg>`,
+      'this': `<div class="text-4xl">👇</div>`,
+      'that': `<div class="text-4xl">👉</div>`,
+    };
+
+    function getIllustration(key) {
+      if (!key) return `<div class="text-4xl">⭐</div>`;
+      const k = key.toLowerCase().trim();
+      if (ILLUSTRATIONS[k]) return ILLUSTRATIONS[k];
+      // Fuzzy fallback match
+      for (const prop in ILLUSTRATIONS) {
+        if (k.includes(prop) || prop.includes(k)) return ILLUSTRATIONS[prop];
+      }
+      return `<div class="text-4xl">📘</div>`;
+    }
+
+    // =========================================================================
+    // 4. COMPLETE VERIFIED DATASET FOR ALL 21 SAMPLE TESTS
+    // =========================================================================
+    const ALL_TESTS = [
+      // -------------------- SAMPLE TEST 1 (UNIT 1) --------------------
+      {
+        id: 1,
+        title: "Sample Test 1",
+        subtitle: "On Unit 1",
+        category: "اختبار الوحدة الأولى (Unit 1)",
+        group: "units",
+        q1: [
+          { options: ["cap", "cat"], answer: "cap" },
+          { options: ["fig", "bin"], answer: "bin" },
+          { options: ["pen", "hen"], answer: "pen" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I sit on a chair.", matchId: "p1" },
+            { id: "s2", text: "I see a map.", matchId: "p2" },
+            { id: "s3", text: "This is a door.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "map", label: "map" },
+            { id: "p3", img: "door", label: "door" },
+            { id: "p1", img: "chair", label: "chair" }
+          ]
+        },
+        q3: {
+          bank: ["window", "goodbye", "name"],
+          items: [
+            { before: "My", after: "is Ali.", answer: "name" },
+            { before: "Open the", after: ", please!", answer: "window" },
+            { before: "At the end of the day, I say", after: ".", answer: "goodbye" }
+          ]
+        },
+        q4: [
+          { display: "t_acher", full: "teacher", missing: "e", img: "teacher", choices: ["e", "a", "o", "i"] },
+          { display: "pencil c_se", full: "pencil case", missing: "a", img: "pencil case", choices: ["a", "e", "u", "o"] },
+          { display: "e_aser", full: "eraser", missing: "r", img: "eraser", choices: ["r", "l", "n", "m"] },
+          { display: "c_air", full: "chair", missing: "h", img: "chair", choices: ["h", "k", "t", "s"] }
+        ],
+        q5: [
+          { prompt: "He / student", img: "student", model: "He is a student.", valid: ["he is a student", "he's a student"] },
+          { prompt: "This / ruler", img: "ruler", model: "This is a ruler.", valid: ["this is a ruler"] },
+          { prompt: "This / fan", img: "fan", model: "This is a fan.", valid: ["this is a fan"] },
+          { prompt: "see / bag", img: "bag", model: "I see a bag.", valid: ["i see a bag", "this is a bag"] }
+        ],
+        q6: "My teacher is kind."
+      },
+
+      // -------------------- SAMPLE TEST 2 (UNIT 2) --------------------
+      {
+        id: 2,
+        title: "Sample Test 2",
+        subtitle: "On Unit 2",
+        category: "اختبار الوحدة الثانية (Unit 2)",
+        group: "units",
+        q1: [
+          { options: ["dog", "box"], answer: "box" },
+          { options: ["lake", "gate"], answer: "gate" },
+          { options: ["bun", "sun"], answer: "bun" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I have one pen.", matchId: "p1" },
+            { id: "s2", text: "It's a circle.", matchId: "p2" },
+            { id: "s3", text: "I see a fox.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "fox", label: "fox" },
+            { id: "p1", img: "1 pen", label: "one pen" },
+            { id: "p2", img: "circle", label: "circle" }
+          ]
+        },
+        q3: {
+          bank: ["grapes", "four", "Blue"],
+          items: [
+            { before: "I like to eat", after: ".", answer: "grapes" },
+            { before: "I have", after: "pencils.", answer: "four" },
+            { before: "", after: "is my favorite color.", answer: "Blue" }
+          ]
+        },
+        q4: [
+          { display: "or_nge", full: "orange", missing: "a", img: "orange", choices: ["a", "e", "o", "u"] },
+          { display: "c_ve", full: "cave", missing: "a", img: "cave", choices: ["a", "e", "i", "o"] },
+          { display: "se_en", full: "seven", missing: "v", img: "seven", choices: ["v", "f", "w", "b"] },
+          { display: "s_uare", full: "square", missing: "q", img: "square", choices: ["q", "g", "p", "c"] }
+        ],
+        q5: [
+          { prompt: "have / books", img: "three books", model: "I have three books.", valid: ["i have three books", "i have two books", "i have books"] },
+          { prompt: "It / ball", img: "ball", model: "It is a ball.", valid: ["it is a ball", "it's a ball"] },
+          { prompt: "It / green", img: "green", model: "It is green.", valid: ["it is green", "it's green"] },
+          { prompt: "see / snake", img: "snake", model: "I see a snake.", valid: ["i see a snake", "it is a snake"] }
+        ],
+        q6: "There is a notebook."
+      },
+
+      // -------------------- SAMPLE TEST 3 (UNIT 3) --------------------
+      {
+        id: 3,
+        title: "Sample Test 3",
+        subtitle: "On Unit 3",
+        category: "اختبار الوحدة الثالثة (Unit 3)",
+        group: "units",
+        q1: [
+          { options: ["clean", "classroom"], answer: "classroom" },
+          { options: ["read", "ruler"], answer: "read" },
+          { options: ["sit", "sun"], answer: "sit" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I raise my hand.", matchId: "p1" },
+            { id: "s2", text: "I stand up.", matchId: "p2" },
+            { id: "s3", text: "I clap.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "standing up", label: "stand up" },
+            { id: "p3", img: "clapping hands", label: "clap" },
+            { id: "p1", img: "raising hand", label: "raise hand" }
+          ]
+        },
+        q3: {
+          bank: ["color", "notebook", "friends"],
+          items: [
+            { before: "I", after: "the picture.", answer: "color" },
+            { before: "I play with my", after: ".", answer: "friends" },
+            { before: "I write in my", after: ".", answer: "notebook" }
+          ]
+        },
+        q4: [
+          { display: "c_ildren", full: "children", missing: "h", img: "children", choices: ["h", "s", "t", "k"] },
+          { display: "wri_e", full: "write", missing: "t", img: "write", choices: ["t", "d", "l", "r"] },
+          { display: "d_or", full: "door", missing: "o", img: "door", choices: ["o", "a", "e", "u"] },
+          { display: "c_ean", full: "clean", missing: "l", img: "clean", choices: ["l", "r", "h", "n"] }
+        ],
+        q5: [
+          { prompt: "read / book", img: "book", model: "I read a book.", valid: ["i read a book", "i read my book"] },
+          { prompt: "raise / hand", img: "raising hand", model: "I raise my hand.", valid: ["i raise my hand", "raise your hand"] },
+          { prompt: "draw / circle", img: "drawing circle", model: "I draw a circle.", valid: ["i draw a circle"] },
+          { prompt: "clean / desk", img: "cleaning desk", model: "I clean my desk.", valid: ["i clean my desk", "i clean the desk"] }
+        ],
+        q6: "Open your book."
+      },
+
+      // -------------------- SAMPLE TEST 4 (UNIT 4) --------------------
+      {
+        id: 4,
+        title: "Sample Test 4",
+        subtitle: "On Unit 4",
+        category: "اختبار الوحدة الرابعة (Unit 4)",
+        group: "units",
+        q1: [
+          { options: ["math", "thick"], answer: "thick" },
+          { options: ["nose", "rose"], answer: "rose" },
+          { options: ["glue", "cube"], answer: "glue" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is my brother.", matchId: "p1" },
+            { id: "s2", text: "I eat breakfast.", matchId: "p2" },
+            { id: "s3", text: "I have one nose.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "nose", label: "nose" },
+            { id: "p1", img: "brother", label: "brother" },
+            { id: "p2", img: "eating breakfast", label: "breakfast" }
+          ]
+        },
+        q3: {
+          bank: ["face", "wake", "mother"],
+          items: [
+            { before: "I", after: "up at seven.", answer: "wake" },
+            { before: "She is my", after: ".", answer: "mother" },
+            { before: "I wash my", after: ".", answer: "face" }
+          ]
+        },
+        q4: [
+          { display: "_ead", full: "read", missing: "r", img: "read", choices: ["r", "l", "h", "b"] },
+          { display: "thun_er", full: "thunder", missing: "d", img: "thunder", choices: ["d", "t", "b", "g"] },
+          { display: "_leep", full: "sleep", missing: "s", img: "sleep", choices: ["s", "c", "f", "p"] },
+          { display: "gran_father", full: "grandfather", missing: "d", img: "grandfather", choices: ["d", "t", "b", "n"] }
+        ],
+        q5: [
+          { prompt: "This / dad", img: "dad", model: "This is my dad.", valid: ["this is my dad", "this is dad"] },
+          { prompt: "walk / school", img: "walking to school", model: "I walk to school.", valid: ["i walk to school"] },
+          { prompt: "eat / lunch", img: "eating lunch", model: "I eat lunch.", valid: ["i eat lunch", "he eats lunch"] },
+          { prompt: "brush / teeth", img: "brushing teeth", model: "I brush my teeth.", valid: ["i brush my teeth"] }
+        ],
+        q6: "Ahmed has a car."
+      },
+
+      // -------------------- SAMPLE TEST 5 (UNIT 5) --------------------
+      {
+        id: 5,
+        title: "Sample Test 5",
+        subtitle: "On Unit 5",
+        category: "اختبار الوحدة الخامسة (Unit 5)",
+        group: "units",
+        q1: [
+          { options: ["mother", "father"], answer: "mother" },
+          { options: ["shop", "sheep"], answer: "shop" },
+          { options: ["fish", "dish"], answer: "dish" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is my bedroom.", matchId: "p1" },
+            { id: "s2", text: "She cooks dinner.", matchId: "p2" },
+            { id: "s3", text: "He watches TV.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "cooking dinner", label: "cooks dinner" },
+            { id: "p3", img: "watching TV", label: "watches TV" },
+            { id: "p1", img: "bedroom", label: "bedroom" }
+          ]
+        },
+        q3: {
+          bank: ["sleep", "garden", "wash"],
+          items: [
+            { before: "I", after: "the apples.", answer: "wash" },
+            { before: "At 9 o'clock, we", after: ".", answer: "sleep" },
+            { before: "I play in the", after: ".", answer: "garden" }
+          ]
+        },
+        q4: [
+          { display: "be_", full: "bed", missing: "d", img: "bed", choices: ["d", "t", "g", "b"] },
+          { display: "bath_oom", full: "bathroom", missing: "r", img: "bathroom", choices: ["r", "l", "n", "m"] },
+          { display: "_elp", full: "help", missing: "h", img: "help", choices: ["h", "b", "t", "s"] },
+          { display: "win_ow", full: "window", missing: "d", img: "window", choices: ["d", "t", "b", "k"] }
+        ],
+        q5: [
+          { prompt: "I / TV", img: "watching TV", model: "I watch TV.", valid: ["i watch tv"] },
+          { prompt: "eat / dining room", img: "dining room", model: "I eat in the dining room.", valid: ["i eat in the dining room", "we eat in the dining room"] },
+          { prompt: "This / kitchen", img: "kitchen", model: "This is the kitchen.", valid: ["this is the kitchen", "this is a kitchen", "this is my kitchen"] },
+          { prompt: "lamp / table", img: "lamp on table", model: "The lamp is on the table.", valid: ["the lamp is on the table", "a lamp is on the table"] }
+        ],
+        q6: "Where are the chairs?"
+      },
+
+      // -------------------- SAMPLE TEST 6 (UNIT 6) --------------------
+      {
+        id: 6,
+        title: "Sample Test 6",
+        subtitle: "On Unit 6",
+        category: "اختبار الوحدة السادسة (Unit 6)",
+        group: "units",
+        q1: [
+          { options: ["beach", "lunch"], answer: "beach" },
+          { options: ["chicken", "cheese"], answer: "cheese" },
+          { options: ["chin", "beach"], answer: "chin" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "There is a fridge.", matchId: "p1" },
+            { id: "s2", text: "This is my balcony.", matchId: "p2" },
+            { id: "s3", text: "I like chicken.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "chicken", label: "chicken" },
+            { id: "p1", img: "fridge", label: "fridge" },
+            { id: "p2", img: "balcony", label: "balcony" }
+          ]
+        },
+        q3: {
+          bank: ["kitchen", "cheese", "flowers"],
+          items: [
+            { before: "We cook in the", after: ".", answer: "kitchen" },
+            { before: "There are", after: "and trees in the garden.", answer: "flowers" },
+            { before: "For breakfast, I eat", after: ".", answer: "cheese" }
+          ]
+        },
+        q4: [
+          { display: "sho_er", full: "shower", missing: "w", img: "shower", choices: ["w", "v", "u", "m"] },
+          { display: "_iving room", full: "living room", missing: "l", img: "living room", choices: ["l", "r", "d", "k"] },
+          { display: "_all", full: "hall", missing: "h", img: "hall", choices: ["h", "b", "w", "t"] },
+          { display: "wa_h", full: "wash", missing: "s", img: "wash", choices: ["s", "c", "t", "z"] }
+        ],
+        q5: [
+          { prompt: "There / chairs", img: "chairs", model: "There are chairs.", valid: ["there are chairs", "there are two chairs", "there are four chairs"] },
+          { prompt: "have / bed", img: "bed", model: "I have a bed.", valid: ["i have a bed"] },
+          { prompt: "play / beach", img: "beach", model: "I play on the beach.", valid: ["i play on the beach", "i play at the beach", "we play on the beach"] },
+          { prompt: "We / garden", img: "garden", model: "We are in the garden.", valid: ["we are in the garden", "we're in the garden", "we play in the garden"] }
+        ],
+        q6: "The kitchen is big."
+      },
+
+      // -------------------- SAMPLE TEST 7 (GENERAL) --------------------
+      {
+        id: 7,
+        title: "Sample Test 7",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["lake", "grapes"], answer: "grapes" },
+          { options: ["sun", "sit"], answer: "sun" },
+          { options: ["fish", "dish"], answer: "fish" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I help my mother cook.", matchId: "p1" },
+            { id: "s2", text: "The square is blue.", matchId: "p2" },
+            { id: "s3", text: "I have one ruler.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "blue square", label: "blue square" },
+            { id: "p3", img: "1 ruler", label: "one ruler" },
+            { id: "p1", img: "helping mother cook", label: "help cook" }
+          ]
+        },
+        q3: {
+          bank: ["father", "cakes", "wakes"],
+          items: [
+            { before: "I love eating", after: ".", answer: "cakes" },
+            { before: "She", after: "up at seven o'clock.", answer: "wakes" },
+            { before: "I help my", after: "clean.", answer: "father" }
+          ]
+        },
+        q4: [
+          { display: "be_room", full: "bedroom", missing: "d", img: "bedroom", choices: ["d", "t", "b", "g"] },
+          { display: "des_", full: "desk", missing: "k", img: "desk", choices: ["k", "c", "t", "p"] },
+          { display: "scho_l book", full: "school book", missing: "o", img: "school book", choices: ["o", "a", "u", "e"] },
+          { display: "grand_other", full: "grandmother", missing: "m", img: "grandmother", choices: ["m", "n", "f", "b"] }
+        ],
+        q5: [
+          { prompt: "read / book", img: "book", model: "I read a book.", valid: ["i read a book"] },
+          { prompt: "walk / school", img: "walking to school", model: "I walk to school.", valid: ["i walk to school"] },
+          { prompt: "draw / circle", img: "drawing circle", model: "I draw a circle.", valid: ["i draw a circle"] },
+          { prompt: "There / table", img: "table", model: "There is a table.", valid: ["there is a table"] }
+        ],
+        q6: "I clean my desk."
+      },
+
+      // -------------------- SAMPLE TEST 8 (GENERAL) --------------------
+      {
+        id: 8,
+        title: "Sample Test 8",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["draw", "door"], answer: "door" },
+          { options: ["father", "mother"], answer: "father" },
+          { options: ["chin", "lunch"], answer: "lunch" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "He is my teacher.", matchId: "p1" },
+            { id: "s2", text: "I brush my teeth.", matchId: "p2" },
+            { id: "s3", text: "I clean my desk.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "cleaning desk", label: "clean desk" },
+            { id: "p1", img: "teacher", label: "teacher" },
+            { id: "p2", img: "brushing teeth", label: "brush teeth" }
+          ]
+        },
+        q3: {
+          bank: ["write", "friends", "lunch"],
+          items: [
+            { before: "I play with my", after: ".", answer: "friends" },
+            { before: "I", after: "in my notebook.", answer: "write" },
+            { before: "He eats", after: ".", answer: "lunch" }
+          ]
+        },
+        q4: [
+          { display: "s_eep", full: "sheep", missing: "h", img: "sheep", choices: ["h", "l", "t", "k"] },
+          { display: "bath_oom", full: "bathroom", missing: "r", img: "bathroom", choices: ["r", "l", "n", "m"] },
+          { display: "ca_", full: "cat", missing: "t", img: "cat", choices: ["t", "p", "r", "n"] },
+          { display: "din_er", full: "dinner", missing: "n", img: "cooking dinner", choices: ["n", "m", "r", "l"] }
+        ],
+        q5: [
+          { prompt: "This / circle", img: "circle", model: "This is a circle.", valid: ["this is a circle"] },
+          { prompt: "He / father", img: "father", model: "He is my father.", valid: ["he is my father", "he's my father"] },
+          { prompt: "write / name", img: "writing name", model: "I write my name.", valid: ["i write my name"] },
+          { prompt: "It / cake", img: "cake", model: "It is a cake.", valid: ["it is a cake", "it's a cake"] }
+        ],
+        q6: "My grandmother is kind."
+      },
+
+      // -------------------- SAMPLE TEST 9 (GENERAL) --------------------
+      {
+        id: 9,
+        title: "Sample Test 9",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["thumb", "thunder"], answer: "thumb" },
+          { options: ["hat", "man"], answer: "hat" },
+          { options: ["dish", "brush"], answer: "brush" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I color a picture.", matchId: "p1" },
+            { id: "s2", text: "We cook in the kitchen.", matchId: "p2" },
+            { id: "s3", text: "He is a student.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "cooking dinner", label: "kitchen" },
+            { id: "p3", img: "student", label: "student" },
+            { id: "p1", img: "coloring picture", label: "color picture" }
+          ]
+        },
+        q3: {
+          bank: ["math", "mother", "down"],
+          items: [
+            { before: "Sit", after: ", please.", answer: "down" },
+            { before: "He is a", after: "teacher.", answer: "math" },
+            { before: "She is my", after: ".", answer: "mother" }
+          ]
+        },
+        q4: [
+          { display: "f_rty", full: "forty", missing: "o", img: "forty", choices: ["o", "a", "u", "e"] },
+          { display: "thu_der", full: "thunder", missing: "n", img: "thunder", choices: ["n", "m", "r", "l"] },
+          { display: "re_", full: "red", missing: "d", img: "red", choices: ["d", "t", "g", "b"] },
+          { display: "ch_ir", full: "chair", missing: "a", img: "chair", choices: ["a", "e", "i", "o"] }
+        ],
+        q5: [
+          { prompt: "This / triangle", img: "triangle", model: "This is a triangle.", valid: ["this is a triangle"] },
+          { prompt: "This / sister", img: "sister", model: "This is my sister.", valid: ["this is my sister"] },
+          { prompt: "There / fridge", img: "fridge", model: "There is a fridge.", valid: ["there is a fridge"] },
+          { prompt: "cook / dinner", img: "cooking dinner", model: "I cook dinner.", valid: ["i cook dinner", "we cook dinner", "she cooks dinner"] }
+        ],
+        q6: "I have four pencils."
+      },
+
+      // -------------------- SAMPLE TEST 10 (GENERAL) --------------------
+      {
+        id: 10,
+        title: "Sample Test 10",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["fig", "bin"], answer: "fig" },
+          { options: ["cup", "bun"], answer: "cup" },
+          { options: ["brother", "father"], answer: "brother" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is a cube.", matchId: "p1" },
+            { id: "s2", text: "The cup is on the table.", matchId: "p2" },
+            { id: "s3", text: "There are ten flowers.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "ten flowers", label: "ten flowers" },
+            { id: "p1", img: "cube", label: "cube" },
+            { id: "p2", img: "cup on table", label: "cup on table" }
+          ]
+        },
+        q3: {
+          bank: ["TV", "sit", "kind"],
+          items: [
+            { before: "My teacher is", after: ".", answer: "kind" },
+            { before: "I watch", after: "in the living room.", answer: "TV" },
+            { before: "I", after: "on the chair.", answer: "sit" }
+          ]
+        },
+        q4: [
+          { display: "m_m", full: "mom", missing: "o", img: "mom", choices: ["o", "a", "u", "e"] },
+          { display: "la_p", full: "lamp", missing: "m", img: "lamp", choices: ["m", "n", "r", "l"] },
+          { display: "bir_", full: "bird", missing: "d", img: "bird", choices: ["d", "t", "g", "b"] },
+          { display: "_ead", full: "read", missing: "r", img: "read", choices: ["r", "l", "h", "b"] }
+        ],
+        q5: [
+          { prompt: "have / nose", img: "nose", model: "I have one nose.", valid: ["i have one nose", "i have a nose"] },
+          { prompt: "raise / hand", img: "raising hand", model: "I raise my hand.", valid: ["i raise my hand"] },
+          { prompt: "This / book", img: "book", model: "This is a book.", valid: ["this is a book"] },
+          { prompt: "cook / kitchen", img: "kitchen", model: "We cook in the kitchen.", valid: ["we cook in the kitchen", "i cook in the kitchen"] }
+        ],
+        q6: "What shape is this?"
+      },
+
+      // -------------------- SAMPLE TEST 11 (GENERAL) --------------------
+      {
+        id: 11,
+        title: "Sample Test 11",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["cake", "lake"], answer: "lake" },
+          { options: ["classmate", "clean"], answer: "classmate" },
+          { options: ["cube", "glue"], answer: "glue" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I write my name.", matchId: "p1" },
+            { id: "s2", text: "This is an eraser.", matchId: "p2" },
+            { id: "s3", text: "The triangle is green.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "eraser", label: "eraser" },
+            { id: "p3", img: "green triangle", label: "green triangle" },
+            { id: "p1", img: "writing name", label: "write name" }
+          ]
+        },
+        q3: {
+          bank: ["two", "breakfast", "tall"],
+          items: [
+            { before: "My sister is", after: ".", answer: "tall" },
+            { before: "I have", after: "bags.", answer: "two" },
+            { before: "I eat", after: "in the morning.", answer: "breakfast" }
+          ]
+        },
+        q4: [
+          { display: "_ing", full: "sing", missing: "s", img: "sing", choices: ["s", "r", "k", "w"] },
+          { display: "chil_ren", full: "children", missing: "d", img: "children", choices: ["d", "t", "b", "n"] },
+          { display: "te_th", full: "teeth", missing: "e", img: "brushing teeth", choices: ["e", "a", "o", "i"] },
+          { display: "fis_", full: "fish", missing: "h", img: "fish", choices: ["h", "t", "s", "k"] }
+        ],
+        q5: [
+          { prompt: "eat / lunch", img: "eating lunch", model: "I eat lunch.", valid: ["i eat lunch"] },
+          { prompt: "pen / table", img: "pen on table", model: "The pen is on the table.", valid: ["the pen is on the table", "a pen is on the table"] },
+          { prompt: "This / brother", img: "brother", model: "This is my brother.", valid: ["this is my brother"] },
+          { prompt: "This / window", img: "window", model: "This is a window.", valid: ["this is a window"] }
+        ],
+        q6: "That is a fridge."
+      },
+
+      // -------------------- SAMPLE TEST 12 (GENERAL) --------------------
+      {
+        id: 12,
+        title: "Sample Test 12",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["chicken", "cheese"], answer: "chicken" },
+          { options: ["shop", "ship"], answer: "ship" },
+          { options: ["map", "cat"], answer: "map" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is my pencil case.", matchId: "p1" },
+            { id: "s2", text: "I have five pens.", matchId: "p2" },
+            { id: "s3", text: "I draw a circle.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "drawing circle", label: "draw circle" },
+            { id: "p1", img: "pencil case", label: "pencil case" },
+            { id: "p2", img: "5 pens", label: "five pens" }
+          ]
+        },
+        q3: {
+          bank: ["living room", "color", "hand"],
+          items: [
+            { before: "Raise your", after: "to speak.", answer: "hand" },
+            { before: "I", after: "the picture.", answer: "color" },
+            { before: "The", after: "is my favorite room.", answer: "living room" }
+          ]
+        },
+        q4: [
+          { display: "h_me", full: "home", missing: "o", img: "home", choices: ["o", "a", "u", "e"] },
+          { display: "c_ean", full: "clean", missing: "l", img: "clean", choices: ["l", "r", "h", "n"] },
+          { display: "eig_ty", full: "eighty", missing: "h", img: "eighty", choices: ["h", "t", "g", "k"] },
+          { display: "Goo_bye", full: "Goodbye", missing: "d", img: "goodbye", choices: ["d", "t", "b", "g"] }
+        ],
+        q5: [
+          { prompt: "teacher / kind", img: "teacher", model: "My teacher is kind.", valid: ["my teacher is kind", "the teacher is kind"] },
+          { prompt: "Open / book", img: "book", model: "Open your book.", valid: ["open your book", "open the book", "i open my book"] },
+          { prompt: "This / board", img: "board", model: "This is a board.", valid: ["this is a board"] },
+          { prompt: "This / grandfather", img: "grandfather", model: "This is my grandfather.", valid: ["this is my grandfather"] }
+        ],
+        q6: "I wash my face."
+      },
+
+      // -------------------- SAMPLE TEST 13 (GENERAL) --------------------
+      {
+        id: 13,
+        title: "Sample Test 13",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["ruler", "read"], answer: "ruler" },
+          { options: ["ship", "sheep"], answer: "sheep" },
+          { options: ["lake", "gate"], answer: "gate" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "There are six balloons.", matchId: "p1" },
+            { id: "s2", text: "I play in the garden.", matchId: "p2" },
+            { id: "s3", text: "This is a dog.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "playing in garden", label: "garden" },
+            { id: "p3", img: "dog", label: "dog" },
+            { id: "p1", img: "6 balloons", label: "six balloons" }
+          ]
+        },
+        q3: {
+          bank: ["bags", "yellow", "brush"],
+          items: [
+            { before: "How many", after: "do you have?", answer: "bags" },
+            { before: "I", after: "my teeth at night.", answer: "brush" },
+            { before: "My toy is", after: ".", answer: "yellow" }
+          ]
+        },
+        q4: [
+          { display: "si_ter", full: "sister", missing: "s", img: "sister", choices: ["s", "c", "t", "z"] },
+          { display: "ta_le", full: "table", missing: "b", img: "table", choices: ["b", "p", "d", "l"] },
+          { display: "wat_h", full: "watch", missing: "c", img: "watch", choices: ["c", "s", "t", "k"] },
+          { display: "_lue", full: "blue", missing: "b", img: "blue", choices: ["b", "p", "d", "g"] }
+        ],
+        q5: [
+          { prompt: "This / eraser", img: "eraser", model: "This is an eraser.", valid: ["this is an eraser"] },
+          { prompt: "sit / chair", img: "chair", model: "I sit on a chair.", valid: ["i sit on a chair", "i sit on the chair"] },
+          { prompt: "play / friends", img: "play with friends", model: "I play with my friends.", valid: ["i play with my friends", "i play with friends"] },
+          { prompt: "It / circle", img: "circle", model: "It is a circle.", valid: ["it is a circle", "it's a circle"] }
+        ],
+        q6: "What color is this?"
+      },
+
+      // -------------------- SAMPLE TEST 14 (GENERAL) --------------------
+      {
+        id: 14,
+        title: "Sample Test 14",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["fan", "man"], answer: "man" },
+          { options: ["door", "draw"], answer: "door" },
+          { options: ["snake", "cave"], answer: "snake" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I have three pencils.", matchId: "p1" },
+            { id: "s2", text: "This is my grandfather.", matchId: "p2" },
+            { id: "s3", text: "She cooks dinner.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "cooking dinner", label: "cooks dinner" },
+            { id: "p1", img: "3 pencils", label: "three pencils" },
+            { id: "p2", img: "grandfather", label: "grandfather" }
+          ]
+        },
+        q3: {
+          bank: ["name", "sleep", "three"],
+          items: [
+            { before: "At 9 o'clock, we", after: ".", answer: "sleep" },
+            { before: "I have", after: "bags.", answer: "three" },
+            { before: "My", after: "is Amira.", answer: "name" }
+          ]
+        },
+        q4: [
+          { display: "de_k", full: "desk", missing: "s", img: "desk", choices: ["s", "c", "z", "t"] },
+          { display: "c_eese", full: "cheese", missing: "h", img: "cheese", choices: ["h", "s", "k", "t"] },
+          { display: "_late", full: "plate", missing: "p", img: "plate", choices: ["p", "b", "f", "g"] },
+          { display: "wa_e up", full: "wake up", missing: "k", img: "wake up", choices: ["k", "c", "t", "g"] }
+        ],
+        q5: [
+          { prompt: "write / notebook", img: "notebook", model: "I write in my notebook.", valid: ["i write in my notebook", "i write in the notebook"] },
+          { prompt: "There / chairs", img: "two chairs", model: "There are two chairs.", valid: ["there are two chairs", "there are chairs"] },
+          { prompt: "have / nose", img: "nose", model: "I have one nose.", valid: ["i have one nose", "i have a nose"] },
+          { prompt: "brush / teeth", img: "brushing teeth", model: "I brush my teeth.", valid: ["i brush my teeth"] }
+        ],
+        q6: "My sister watches TV."
+      },
+
+      // -------------------- SAMPLE TEST 15 (GENERAL) --------------------
+      {
+        id: 15,
+        title: "Sample Test 15",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["hen", "ten"], answer: "ten" },
+          { options: ["thunder", "thumb"], answer: "thunder" },
+          { options: ["rose", "nose"], answer: "rose" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I stand up.", matchId: "p1" },
+            { id: "s2", text: "This is my mom.", matchId: "p2" },
+            { id: "s3", text: "I play after school.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "mom", label: "mom" },
+            { id: "p3", img: "playing after school", label: "play" },
+            { id: "p1", img: "standing up", label: "stand up" }
+          ]
+        },
+        q3: {
+          bank: ["sleep", "math", "window"],
+          items: [
+            { before: "He is a", after: "teacher.", answer: "math" },
+            { before: "Open the", after: ", please.", answer: "window" },
+            { before: "I", after: "at night.", answer: "sleep" }
+          ]
+        },
+        q4: [
+          { display: "gree_", full: "green", missing: "n", img: "green", choices: ["n", "m", "d", "t"] },
+          { display: "cu_", full: "cup", missing: "p", img: "cup", choices: ["p", "b", "t", "d"] },
+          { display: "bal_ony", full: "balcony", missing: "c", img: "balcony", choices: ["c", "k", "s", "g"] },
+          { display: "ca_", full: "cat", missing: "t", img: "cat", choices: ["t", "p", "r", "n"] }
+        ],
+        q5: [
+          { prompt: "say / goodbye", img: "say goodbye", model: "Say goodbye.", valid: ["say goodbye", "i say goodbye"] },
+          { prompt: "Close / book", img: "book", model: "Close your book.", valid: ["close your book", "close the book", "i close my book"] },
+          { prompt: "boy / reading", img: "reading", model: "The boy is reading.", valid: ["the boy is reading", "a boy is reading"] },
+          { prompt: "There / living room", img: "living room", model: "There is a living room.", valid: ["there is a living room"] }
+        ],
+        q6: "That is a fridge."
+      },
+
+      // -------------------- SAMPLE TEST 16 (GENERAL) --------------------
+      {
+        id: 16,
+        title: "Sample Test 16",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["that", "this"], answer: "this" },
+          { options: ["cake", "snake"], answer: "cake" },
+          { options: ["draw", "door"], answer: "draw" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I draw a picture.", matchId: "p1" },
+            { id: "s2", text: "This is a bag.", matchId: "p2" },
+            { id: "s3", text: "It is a square.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "square", label: "square" },
+            { id: "p1", img: "draw", label: "draw" },
+            { id: "p2", img: "bag", label: "bag" }
+          ]
+        },
+        q3: {
+          bank: ["two", "breakfast", "chair"],
+          items: [
+            { before: "I have", after: "pencils.", answer: "two" },
+            { before: "I sit on a", after: ".", answer: "chair" },
+            { before: "I eat", after: ".", answer: "breakfast" }
+          ]
+        },
+        q4: [
+          { display: "twen_y", full: "twenty", missing: "t", img: "twenty", choices: ["t", "d", "l", "k"] },
+          { display: "clea_", full: "clean", missing: "n", img: "clean", choices: ["n", "m", "d", "r"] },
+          { display: "mo_her", full: "mother", missing: "t", img: "mother", choices: ["t", "d", "s", "k"] },
+          { display: "p_ay", full: "play", missing: "l", img: "play", choices: ["l", "r", "n", "t"] }
+        ],
+        q5: [
+          { prompt: "There / books", img: "three books", model: "There are three books.", valid: ["there are three books", "there are books"] },
+          { prompt: "This / toy", img: "toy", model: "This is a toy.", valid: ["this is a toy", "this is my toy"] },
+          { prompt: "There / kitchen", img: "kitchen", model: "There is a kitchen.", valid: ["there is a kitchen"] },
+          { prompt: "see / man", img: "man", model: "I see a man.", valid: ["i see a man"] }
+        ],
+        q6: "There are cups."
+      },
+
+      // -------------------- SAMPLE TEST 17 (GENERAL) --------------------
+      {
+        id: 17,
+        title: "Sample Test 17",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["gate", "lake"], answer: "lake" },
+          { options: ["clean", "clap"], answer: "clap" },
+          { options: ["father", "mother"], answer: "father" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is my bedroom.", matchId: "p1" },
+            { id: "s2", text: "He eats lunch.", matchId: "p2" },
+            { id: "s3", text: "This is one balloon.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "eating lunch", label: "eats lunch" },
+            { id: "p3", img: "1 balloon", label: "one balloon" },
+            { id: "p1", img: "bedroom", label: "bedroom" }
+          ]
+        },
+        q3: {
+          bank: ["chair", "sleeps", "pencil"],
+          items: [
+            { before: "I write with a", after: ".", answer: "pencil" },
+            { before: "I sit on a", after: ".", answer: "chair" },
+            { before: "She", after: "early.", answer: "sleeps" }
+          ]
+        },
+        q4: [
+          { display: "_ake up", full: "wake up", missing: "w", img: "wake up", choices: ["w", "m", "t", "b"] },
+          { display: "w_ite", full: "write", missing: "r", img: "write", choices: ["r", "l", "h", "n"] },
+          { display: "eigh_", full: "eight", missing: "t", img: "eight", choices: ["t", "d", "k", "p"] },
+          { display: "m_m", full: "mom", missing: "o", img: "mom", choices: ["o", "a", "u", "e"] }
+        ],
+        q5: [
+          { prompt: "sing / song", img: "sing", model: "I sing a song.", valid: ["i sing a song", "we sing a song"] },
+          { prompt: "red / circle", img: "red circle", model: "This is a red circle.", valid: ["this is a red circle", "it is a red circle"] },
+          { prompt: "teacher / kind", img: "teacher", model: "My teacher is kind.", valid: ["my teacher is kind", "the teacher is kind"] },
+          { prompt: "This / grandfather", img: "grandfather", model: "This is my grandfather.", valid: ["this is my grandfather"] }
+        ],
+        q6: "There are five bags."
+      },
+
+      // -------------------- SAMPLE TEST 18 (GENERAL) --------------------
+      {
+        id: 18,
+        title: "Sample Test 18",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["thunder", "thumb"], answer: "thunder" },
+          { options: ["cheese", "chicken"], answer: "cheese" },
+          { options: ["fan", "cap"], answer: "cap" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "It's blue.", matchId: "p1" },
+            { id: "s2", text: "Raise your hand.", matchId: "p2" },
+            { id: "s3", text: "I clean my desk.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "cleaning desk", label: "clean desk" },
+            { id: "p1", img: "blue", label: "blue" },
+            { id: "p2", img: "raising hand", label: "raise hand" }
+          ]
+        },
+        q3: {
+          bank: ["draws", "morning", "name"],
+          items: [
+            { before: "He", after: "a circle.", answer: "draws" },
+            { before: "My", after: "is Amira.", answer: "name" },
+            { before: "I wake up in the", after: ".", answer: "morning" }
+          ]
+        },
+        q4: [
+          { display: "sle_p", full: "sleep", missing: "e", img: "sleep", choices: ["e", "a", "o", "i"] },
+          { display: "gar_en", full: "garden", missing: "d", img: "garden", choices: ["d", "t", "b", "g"] },
+          { display: "_ate", full: "gate", missing: "g", img: "gate", choices: ["g", "k", "c", "d"] },
+          { display: "_oard", full: "board", missing: "b", img: "board", choices: ["b", "p", "d", "g"] }
+        ],
+        q5: [
+          { prompt: "This / window", img: "window", model: "This is a window.", valid: ["this is a window"] },
+          { prompt: "play / friends", img: "play with friends", model: "I play with my friends.", valid: ["i play with my friends", "i play with friends"] },
+          { prompt: "write / notebook", img: "notebook", model: "I write in my notebook.", valid: ["i write in my notebook", "i write in the notebook"] },
+          { prompt: "This / eraser", img: "eraser", model: "This is an eraser.", valid: ["this is an eraser"] }
+        ],
+        q6: "This is my grandmother."
+      },
+
+      // -------------------- SAMPLE TEST 19 (GENERAL) --------------------
+      {
+        id: 19,
+        title: "Sample Test 19",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["rose", "nose"], answer: "rose" },
+          { options: ["fish", "brush"], answer: "brush" },
+          { options: ["math", "teeth"], answer: "teeth" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "I walk to school.", matchId: "p1" },
+            { id: "s2", text: "There is a shower.", matchId: "p2" },
+            { id: "s3", text: "My mother cooks dinner.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "shower", label: "shower" },
+            { id: "p3", img: "cooking dinner", label: "cooks dinner" },
+            { id: "p1", img: "walking to school", label: "walk to school" }
+          ]
+        },
+        q3: {
+          bank: ["eraser", "next", "help"],
+          items: [
+            { before: "I", after: "my father clean.", answer: "help" },
+            { before: "The ball is", after: "to the chair.", answer: "next" },
+            { before: "This is an", after: ".", answer: "eraser" }
+          ]
+        },
+        q4: [
+          { display: "oran_e", full: "orange", missing: "g", img: "orange", choices: ["g", "j", "c", "k"] },
+          { display: "_raw", full: "draw", missing: "d", img: "draw", choices: ["d", "t", "b", "g"] },
+          { display: "si_ter", full: "sister", missing: "s", img: "sister", choices: ["s", "c", "t", "z"] },
+          { display: "de_k", full: "desk", missing: "s", img: "desk", choices: ["s", "c", "z", "t"] }
+        ],
+        q5: [
+          { prompt: "This / square", img: "square", model: "This is a square.", valid: ["this is a square"] },
+          { prompt: "There / books", img: "two books", model: "There are two books.", valid: ["there are two books", "there are three books", "there are books"] },
+          { prompt: "This / balcony", img: "balcony", model: "This is a balcony.", valid: ["this is a balcony", "this is my balcony"] },
+          { prompt: "wash / face", img: "washing face", model: "I wash my face.", valid: ["i wash my face"] }
+        ],
+        q6: "The lamp is on the table."
+      },
+
+      // -------------------- SAMPLE TEST 20 (GENERAL) --------------------
+      {
+        id: 20,
+        title: "Sample Test 20",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["dog", "fox"], answer: "dog" },
+          { options: ["door", "draw"], answer: "door" },
+          { options: ["fig", "bin"], answer: "bin" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "This is a square.", matchId: "p1" },
+            { id: "s2", text: "The boy is reading.", matchId: "p2" },
+            { id: "s3", text: "This is my grandfather.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p3", img: "grandfather", label: "grandfather" },
+            { id: "p1", img: "square", label: "square" },
+            { id: "p2", img: "reading", label: "reading" }
+          ]
+        },
+        q3: {
+          bank: ["notebook", "breakfast", "watch"],
+          items: [
+            { before: "I eat", after: ".", answer: "breakfast" },
+            { before: "I write in my", after: ".", answer: "notebook" },
+            { before: "I", after: "TV.", answer: "watch" }
+          ]
+        },
+        q4: [
+          { display: "shee_", full: "sheep", missing: "p", img: "sheep", choices: ["p", "b", "t", "d"] },
+          { display: "_reen", full: "green", missing: "g", img: "green", choices: ["g", "k", "c", "d"] },
+          { display: "bath_oom", full: "bathroom", missing: "r", img: "bathroom", choices: ["r", "l", "n", "m"] },
+          { display: "a_ple", full: "apple", missing: "p", img: "apple", choices: ["p", "b", "t", "l"] }
+        ],
+        q5: [
+          { prompt: "This / family", img: "family", model: "This is my family.", valid: ["this is my family"] },
+          { prompt: "brush / teeth", img: "brushing teeth", model: "I brush my teeth.", valid: ["i brush my teeth"] },
+          { prompt: "color / picture", img: "coloring picture", model: "I color a picture.", valid: ["i color a picture", "i color the picture"] },
+          { prompt: "This / kitchen", img: "kitchen", model: "This is a kitchen.", valid: ["this is a kitchen", "this is the kitchen", "this is my kitchen"] }
+        ],
+        q6: "Where do you sit?"
+      },
+
+      // -------------------- SAMPLE TEST 21 (GENERAL) --------------------
+      {
+        id: 21,
+        title: "Sample Test 21",
+        subtitle: "General Revision",
+        category: "اختبار عام شامل (SB & AB)",
+        group: "general",
+        q1: [
+          { options: ["cube", "glue"], answer: "glue" },
+          { options: ["cup", "bun"], answer: "cup" },
+          { options: ["beach", "lunch"], answer: "beach" }
+        ],
+        q2: {
+          sentences: [
+            { id: "s1", text: "There is a bed.", matchId: "p1" },
+            { id: "s2", text: "I have one pencil.", matchId: "p2" },
+            { id: "s3", text: "This is a blue square.", matchId: "p3" }
+          ],
+          pictures: [
+            { id: "p2", img: "1 pencil", label: "one pencil" },
+            { id: "p3", img: "blue square", label: "blue square" },
+            { id: "p1", img: "bed", label: "bed" }
+          ]
+        },
+        q3: {
+          bank: ["wash", "garden", "four"],
+          items: [
+            { before: "I play in the", after: ".", answer: "garden" },
+            { before: "I", after: "my face.", answer: "wash" },
+            { before: "There are", after: "cats.", answer: "four" }
+          ]
+        },
+        q4: [
+          { display: "lam_", full: "lamp", missing: "p", img: "lamp", choices: ["p", "b", "m", "t"] },
+          { display: "fath_r", full: "father", missing: "e", img: "father", choices: ["e", "a", "o", "i"] },
+          { display: "_ello", full: "hello", missing: "h", img: "hello", choices: ["h", "b", "w", "t"] },
+          { display: "ca_", full: "car", missing: "r", img: "car", choices: ["r", "t", "n", "l"] }
+        ],
+        q5: [
+          { prompt: "sleep / bedroom", img: "bedroom", model: "I sleep in my bedroom.", valid: ["i sleep in my bedroom", "i sleep in the bedroom"] },
+          { prompt: "I / TV", img: "watching TV", model: "I watch TV.", valid: ["i watch tv"] },
+          { prompt: "There / chairs", img: "chairs", model: "There are chairs.", valid: ["there are chairs", "there are two chairs"] },
+          { prompt: "This / fox", img: "fox", model: "This is a fox.", valid: ["this is a fox"] }
+        ],
+        q6: "She is cleaning the desk."
+      }
+    ];
+
+    // =========================================================================
+    // 5. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = 'dars_english_pri2_2027_progress_v1';
+    let currentTestId = 1;
+    let allProgress = {};
+    let showTeacherScript = false;
+
+    // Temporary UI selection states for Q2 matching & Q3 active blank
+    let selectedSentenceId = null;
+    let selectedPictureId = null;
+    let activeBlankIndex = 0;
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) allProgress = JSON.parse(raw);
+      } catch (e) {
+        allProgress = {};
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(allProgress));
+      } catch (e) {}
+    }
+
+    function getTestState(testId) {
+      if (!allProgress[testId]) {
+        allProgress[testId] = {
+          q1: {}, // idx -> { chosen, correct }
+          q2: {}, // sentenceId -> pictureId (matched pairs)
+          q3: { slots: [null, null, null], checked: false, results: [null, null, null] },
+          q4: {}, // idx -> { val, correct }
+          q5: {}, // idx -> { text, correct, revealed }
+          q6: { text: "", correct: null }
+        };
+      }
+      return allProgress[testId];
+    }
+
+    function calculateTestScore(testId) {
+      const test = ALL_TESTS.find(t => t.id === testId);
+      const st = getTestState(testId);
+      let score = 0;
+      let answered = 0;
+      const total = 18; // Q1(3) + Q2(3) + Q3(3) + Q4(4) + Q5(4) + Q6(1) = 18 items (scaled or exact 18/18 -> 20 pts)
+
+      // Q1 (3 pts)
+      for (let i = 0; i < 3; i++) {
+        if (st.q1[i]) {
+          answered++;
+          if (st.q1[i].correct) score++;
+        }
+      }
+      // Q2 (3 pts)
+      const matchedCount = Object.keys(st.q2).length;
+      answered += matchedCount;
+      score += matchedCount;
+
+      // Q3 (3 pts)
+      if (st.q3.checked) {
+        for (let i = 0; i < 3; i++) {
+          answered++;
+          if (st.q3.results[i]) score++;
+        }
+      }
+      // Q4 (4 pts)
+      for (let i = 0; i < 4; i++) {
+        if (st.q4[i]) {
+          answered++;
+          if (st.q4[i].correct) score++;
+        }
+      }
+      // Q5 (4 pts)
+      for (let i = 0; i < 4; i++) {
+        if (st.q5[i] && st.q5[i].correct !== null) {
+          answered++;
+          if (st.q5[i].correct) score++;
+        }
+      }
+      // Q6 (1 pt)
+      if (st.q6.correct !== null) {
+        answered++;
+        if (st.q6.correct) score++;
+      }
+
+      return { score, answered, total };
+    }
+
+    function updateGlobalUIStats() {
+      const { score, answered, total } = calculateTestScore(currentTestId);
+      const pct = Math.round((answered / total) * 100);
+
+      document.getElementById('header-score').textContent = `${score} / ${total}`;
+      document.getElementById('header-progress-pct').textContent = `${pct}%`;
+      document.getElementById('header-progress-bar').style.width = `${pct}%`;
+
+      document.getElementById('banner-answered').textContent = `${answered} / ${total}`;
+      document.getElementById('banner-score').textContent = `${score} / ${total}`;
+
+      // Count completed tests across all 21
+      let completedTests = 0;
+      ALL_TESTS.forEach(t => {
+        const s = calculateTestScore(t.id);
+        if (s.answered === s.total) completedTests++;
+      });
+      document.getElementById('overall-stats-badge').textContent = `الاختبارات المكتملة: ${completedTests} / 21`;
+    }
+
+    // =========================================================================
+    // 6. RENDER TEST SELECTOR TABS / GRID
+    // =========================================================================
+    function renderTestSelector() {
+      const unitGrid = document.getElementById('unit-tests-grid');
+      const genGrid = document.getElementById('general-tests-grid');
+      unitGrid.innerHTML = '';
+      genGrid.innerHTML = '';
+
+      ALL_TESTS.forEach(test => {
+        const isActive = test.id === currentTestId;
+        const { score, answered, total } = calculateTestScore(test.id);
+        const isDone = answered === total;
+        const hasStarted = answered > 0;
+
+        const btn = document.createElement('button');
+        btn.onclick = () => selectTest(test.id);
+
+        if (test.group === 'units') {
+          btn.className = `p-2.5 rounded-2xl border-2 text-right transition flex flex-col justify-between relative ${
+            isActive
+              ? 'bg-darsCrimson text-white border-darsCrimson shadow-md scale-[1.02]'
+              : isDone
+                ? 'bg-emerald-50 text-emerald-900 border-emerald-400 hover:bg-emerald-100'
+                : 'bg-slate-50 text-slate-800 border-slate-200 hover:border-darsCrimson/50 hover:bg-white'
+          }`;
+          btn.innerHTML = `
+            <div class="flex items-center justify-between w-full mb-1">
+              <span class="en-text font-black text-xs sm:text-sm">Test ${test.id}</span>
+              <span class="text-xs">${isDone ? '✅' : hasStarted ? '⏳' : '📝'}</span>
+            </div>
+            <div class="text-[11px] font-bold ${isActive ? 'text-rose-100' : 'text-slate-500'}">Unit ${test.id}</div>
+            <div class="mt-1.5 text-[10px] font-extrabold px-2 py-0.5 rounded-full self-start ${
+              isActive ? 'bg-white/20 text-white' : isDone ? 'bg-emerald-200 text-emerald-900' : 'bg-slate-200 text-slate-700'
+            }">${score}/${total}</div>
+          `;
+          unitGrid.appendChild(btn);
+        } else {
+          btn.className = `p-2 rounded-2xl border-2 text-center transition flex flex-col items-center justify-center ${
+            isActive
+              ? 'bg-darsNavy text-white border-darsNavy shadow-md scale-[1.03]'
+              : isDone
+                ? 'bg-emerald-50 text-emerald-900 border-emerald-400 hover:bg-emerald-100'
+                : 'bg-slate-50 text-slate-800 border-slate-200 hover:border-darsNavy/50 hover:bg-white'
+          }`;
+          btn.innerHTML = `
+            <div class="flex items-center gap-1">
+              <span class="en-text font-black text-xs sm:text-sm">Test ${test.id}</span>
+              <span class="text-[11px]">${isDone ? '✅' : ''}</span>
+            </div>
+            <span class="text-[10px] font-extrabold mt-0.5 ${isActive ? 'text-amber-300' : 'text-slate-500'}">${score}/${total}</span>
+          `;
+          genGrid.appendChild(btn);
+        }
+      });
+    }
+
+    function selectTest(testId) {
+      currentTestId = testId;
+      selectedSentenceId = null;
+      selectedPictureId = null;
+      activeBlankIndex = 0;
+      playSound('pop');
+      renderAll();
+      document.getElementById('active-exam-header').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function navigateTest(delta) {
+      const next = currentTestId + delta;
+      if (next >= 1 && next <= ALL_TESTS.length) {
+        selectTest(next);
+      }
+    }
+
+    // =========================================================================
+    // 7. RENDER ACTIVE TEST & ALL 6 INTERACTIVE QUESTION TYPES
+    // =========================================================================
+    function renderAll() {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+
+      // Update Banner & Nav Buttons
+      document.getElementById('test-category-badge').textContent = test.category;
+      document.getElementById('test-main-title').textContent = `${test.title} (${test.subtitle})`;
+      document.getElementById('btn-prev-test').disabled = currentTestId === 1;
+      document.getElementById('btn-prev-test').classList.toggle('opacity-40', currentTestId === 1);
+      document.getElementById('btn-next-test').disabled = currentTestId === ALL_TESTS.length;
+      document.getElementById('btn-next-test').classList.toggle('opacity-40', currentTestId === ALL_TESTS.length);
+
+      renderTestSelector();
+      updateGlobalUIStats();
+
+      const container = document.getElementById('exam-questions-container');
+      container.innerHTML = `
+        ${renderQ1(test, st)}
+        ${renderQ2(test, st)}
+        ${renderQ3(test, st)}
+        ${renderQ4(test, st)}
+        ${renderQ5(test, st)}
+        ${renderQ6(test, st)}
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 1: Listen and circle the word you hear
+    // -------------------------------------------------------------------------
+    function renderQ1(test, st) {
+      const itemsHtml = test.q1.map((item, idx) => {
+        const res = st.q1[idx]; // { chosen, correct }
+        const cardsHtml = item.options.map(opt => {
+          let cardStyle = "bg-white border-slate-200 hover:border-amber-400 hover:bg-amber-50/40 text-slate-800";
+          let badge = "";
+
+          if (res) {
+            if (opt === item.answer) {
+              cardStyle = "bg-[#DCFCE7] border-[#16A34A] text-emerald-950 ring-2 ring-[#16A34A]/30";
+              badge = `<span class="absolute top-2 left-2 text-lg">✅</span>`;
+            } else if (opt === res.chosen && !res.correct) {
+              cardStyle = "bg-[#FEE2E2] border-[#DC2626] text-rose-950 animate-shake";
+              badge = `<span class="absolute top-2 left-2 text-lg">❌</span>`;
+            }
+          }
+
+          return `
+            <button onclick="handleQ1Select(${idx}, '${opt}')" class="relative flex-1 p-3.5 rounded-2xl border-2 transition transform active:scale-95 flex flex-col items-center justify-center gap-1.5 shadow-sm ${cardStyle}">
+              ${badge}
+              <div class="h-12 flex items-center justify-center">${getIllustration(opt)}</div>
+              <span class="en-text text-xl sm:text-2xl font-black tracking-wide">${opt}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="bg-slate-50/90 rounded-2xl p-4 border border-slate-200 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-8 h-8 rounded-full bg-darsNavy text-white font-black flex items-center justify-center text-sm">${idx + 1}</span>
+              <button onclick="speakWord('${item.answer}', this)" class="flex-1 py-2.5 px-4 rounded-2xl bg-gradient-to-l from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center justify-center gap-2 active:scale-95">
+                <span class="text-xl">🔊</span>
+                <span>استمع للكلمة (${idx + 1})</span>
+              </button>
+              ${res && !res.correct ? `<button onclick="resetQ1Item(${idx})" class="px-3 py-2 rounded-xl bg-rose-100 text-darsCrimson text-xs font-extrabold hover:bg-rose-200">أعد المحاولة</button>` : ''}
+            </div>
+            <div class="flex items-stretch gap-3">
+              ${cardsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const teacherBox = showTeacherScript
+        ? `<div class="mt-3 p-3 rounded-2xl bg-amber-50 border border-amber-300 text-xs sm:text-sm font-bold text-amber-900 flex flex-wrap items-center gap-3">
+            <span>📋 نص الاستماع للمعلم / ولي الأمر:</span>
+            ${test.q1.map((q, i) => `<span class="en-text bg-white px-2.5 py-1 rounded-xl border border-amber-200 font-black">${i + 1}. ${q.answer}</span>`).join('')}
+           </div>`
+        : '';
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="px-3 py-1 rounded-xl bg-amber-100 text-amber-800 font-black text-sm en-text">Question 1</span>
+                <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Listen and circle the word you hear.</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">استمع للكلمة ثم اضغط على البطاقة الصحيحة</p>
+            </div>
+            <button onclick="toggleTeacherScript()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-extrabold transition">
+              👁️ ${showTeacherScript ? 'إخفاء نص الاستماع' : 'نص الاستماع للمعلم'}
+            </button>
+          </div>
+          ${teacherBox}
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3">
+            ${itemsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function handleQ1Select(idx, chosen) {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      const item = test.q1[idx];
+      const isCorrect = chosen === item.answer;
+
+      st.q1[idx] = { chosen, correct: isCorrect };
+      playSound(isCorrect ? 'correct' : 'wrong');
+      saveProgress();
+      renderAll();
+    }
+
+    function resetQ1Item(idx) {
+      const st = getTestState(currentTestId);
+      delete st.q1[idx];
+      saveProgress();
+      renderAll();
+    }
+
+    function toggleTeacherScript() {
+      showTeacherScript = !showTeacherScript;
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 2: Match the sentence with the correct picture
+    // -------------------------------------------------------------------------
+    function renderQ2(test, st) {
+      const sentencesHtml = test.q2.sentences.map((s, idx) => {
+        const isMatched = Boolean(st.q2[s.id]);
+        const isSelected = selectedSentenceId === s.id;
+
+        let style = "bg-slate-50 border-slate-200 hover:border-blue-400 text-slate-800";
+        if (isMatched) style = "bg-[#DCFCE7] border-[#16A34A] text-emerald-950";
+        else if (isSelected) style = "bg-blue-100 border-blue-600 text-blue-950 ring-4 ring-blue-300/50 scale-[1.02]";
+
+        return `
+          <button onclick="handleQ2SentenceClick('${s.id}')" class="w-full p-3.5 sm:p-4 rounded-2xl border-2 transition flex items-center justify-between gap-3 text-left ${style}">
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-7 rounded-full ${isMatched ? 'bg-emerald-600' : 'bg-darsNavy'} text-white font-black text-xs flex items-center justify-center flex-shrink-0">${idx + 1}</span>
+              <span class="en-text text-base sm:text-lg font-extrabold">${s.text}</span>
+            </div>
+            <div class="flex items-center gap-1.5 flex-shrink-0">
+              <span onclick="event.stopPropagation(); speakWord('${s.text.replace(/'/g, "\\'")}')" class="p-1.5 rounded-xl bg-white/80 hover:bg-white text-sm shadow-sm" title="استمع للجملة">🔊</span>
+              <span class="text-lg">${isMatched ? '✅' : isSelected ? '👈' : '⚪'}</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      const picturesHtml = test.q2.pictures.map(p => {
+        const isMatched = Object.values(st.q2).includes(p.id);
+        const isSelected = selectedPictureId === p.id;
+
+        let style = "bg-white border-slate-200 hover:border-blue-400";
+        if (isMatched) style = "bg-[#DCFCE7] border-[#16A34A]";
+        else if (isSelected) style = "bg-blue-100 border-blue-600 ring-4 ring-blue-300/50 scale-[1.03]";
+
+        return `
+          <button id="q2-pic-${p.id}" onclick="handleQ2PictureClick('${p.id}')" class="p-3 rounded-2xl border-2 transition flex flex-col items-center justify-center gap-1.5 shadow-sm relative ${style}">
+            ${isMatched ? '<span class="absolute top-1.5 left-1.5 text-base">✅</span>' : ''}
+            <div class="h-16 flex items-center justify-center">${getIllustration(p.img)}</div>
+          </button>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="mb-4 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-xl bg-blue-100 text-blue-800 font-black text-sm en-text">Question 2</span>
+              <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Match the sentence with the correct picture.</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">اضغط على الجملة ثم اضغط على الصورة المناسبة لها</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+            <div class="md:col-span-7 space-y-3" dir="ltr">
+              ${sentencesHtml}
+            </div>
+            <div class="md:col-span-5 grid grid-cols-3 md:grid-cols-1 gap-3">
+              ${picturesHtml}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function handleQ2SentenceClick(sId) {
+      const st = getTestState(currentTestId);
+      if (st.q2[sId]) return; // Already matched
+      playSound('pop');
+      selectedSentenceId = (selectedSentenceId === sId) ? null : sId;
+      checkQ2Pair();
+      renderAll();
+    }
+
+    function handleQ2PictureClick(pId) {
+      const st = getTestState(currentTestId);
+      if (Object.values(st.q2).includes(pId)) return; // Already matched
+      playSound('pop');
+      selectedPictureId = (selectedPictureId === pId) ? null : pId;
+      checkQ2Pair();
+      renderAll();
+    }
+
+    function checkQ2Pair() {
+      if (!selectedSentenceId || !selectedPictureId) return;
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      const sentence = test.q2.sentences.find(s => s.id === selectedSentenceId);
+
+      if (sentence && sentence.matchId === selectedPictureId) {
+        st.q2[selectedSentenceId] = selectedPictureId;
+        playSound('correct');
+        saveProgress();
+      } else {
+        playSound('wrong');
+        const picEl = document.getElementById(`q2-pic-${selectedPictureId}`);
+        if (picEl) {
+          picEl.classList.add('bg-[#FEE2E2]', 'border-[#DC2626]', 'animate-shake');
+          setTimeout(() => renderAll(), 450);
+        }
+      }
+      selectedSentenceId = null;
+      selectedPictureId = null;
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 3: Complete the sentences with words in the box
+    // -------------------------------------------------------------------------
+    function renderQ3(test, st) {
+      const usedWords = st.q3.slots.filter(Boolean);
+
+      const bankHtml = test.q3.bank.map(word => {
+        const isUsed = usedWords.includes(word);
+        return `
+          <button onclick="handleQ3BankClick('${word.replace(/'/g, "\\'")}')" ${isUsed ? 'disabled' : ''} class="en-text px-5 py-2.5 rounded-2xl font-black text-base sm:text-lg border-2 transition ${
+            isUsed
+              ? 'bg-slate-100 text-slate-300 border-slate-200 cursor-not-allowed line-through'
+              : 'bg-amber-50 hover:bg-amber-100 text-darsNavy border-amber-400 shadow-sm active:scale-95 cursor-pointer'
+          }">
+            ${word}
+          </button>
+        `;
+      }).join('');
+
+      const sentencesHtml = test.q3.items.map((item, idx) => {
+        const filledWord = st.q3.slots[idx];
+        const isChecked = st.q3.checked;
+        const isCorrect = st.q3.results[idx];
+        const isTargetBlank = !isChecked && activeBlankIndex === idx;
+
+        let rowStyle = "bg-slate-50 border-slate-200";
+        if (isChecked) {
+          rowStyle = isCorrect ? "bg-[#DCFCE7] border-[#16A34A]" : "bg-[#FEE2E2] border-[#DC2626]";
+        } else if (isTargetBlank) {
+          rowStyle = "bg-indigo-50/60 border-indigo-400";
+        }
+
+        let slotStyle = filledWord
+          ? "bg-white border-darsNavy text-darsCrimson font-black px-4 py-1"
+          : isTargetBlank
+            ? "bg-indigo-100 border-dashed border-indigo-500 text-indigo-700 px-6 py-1 animate-pulse"
+            : "bg-white border-dashed border-slate-400 text-slate-400 px-6 py-1";
+
+        return `
+          <div class="p-3.5 sm:p-4 rounded-2xl border-2 transition flex flex-wrap items-center justify-between gap-2 ${rowStyle}">
+            <div class="flex flex-wrap items-center gap-2 en-text text-base sm:text-lg font-bold text-slate-800" dir="ltr">
+              <span class="w-7 h-7 rounded-full bg-darsNavy text-white font-black text-xs flex items-center justify-center mr-1">${idx + 1}</span>
+              ${item.before ? `<span>${item.before}</span>` : ''}
+              <button onclick="handleQ3SlotClick(${idx})" class="rounded-xl border-2 min-w-[95px] text-center transition ${slotStyle}">
+                ${filledWord || '......'}
+              </button>
+              ${item.after ? `<span>${item.after}</span>` : ''}
+            </div>
+            <div class="flex items-center gap-2">
+              ${isChecked ? (isCorrect ? '<span class="text-lg">✅</span>' : `<span class="text-xs font-extrabold text-rose-700 en-text bg-white px-2.5 py-1 rounded-xl border border-rose-300">الصحيح: ${item.answer}</span>`) : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="mb-4 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-xl bg-purple-100 text-purple-800 font-black text-sm en-text">Question 3</span>
+              <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Complete the sentences with words in the box.</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">اضغط على الكلمة من المربع لوضعها في الفراغ المناسب (اضغط على الفراغ لإرجاع الكلمة)</p>
+          </div>
+
+          <!-- Word Bank Box -->
+          <div class="bg-gradient-to-r from-amber-50 via-yellow-50 to-amber-50 border-2 border-amber-300 rounded-2xl p-3.5 mb-4 flex flex-wrap items-center justify-center gap-3" dir="ltr">
+            ${bankHtml}
+          </div>
+
+          <!-- Sentences -->
+          <div class="space-y-3">
+            ${sentencesHtml}
+          </div>
+
+          <div class="mt-4 flex items-center justify-end gap-3">
+            ${st.q3.checked ? `<button onclick="resetQ3()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs sm:text-sm">إعادة المحاولة 🔄</button>` : ''}
+            <button onclick="checkQ3()" class="px-6 py-2.5 rounded-2xl bg-darsNavy hover:bg-blue-900 text-white font-extrabold text-sm shadow transition active:scale-95">
+              تحقق من الإجابات ✔️
+            </button>
+          </div>
+        </section>
+      `;
+    }
+
+    function handleQ3BankClick(word) {
+      const st = getTestState(currentTestId);
+      if (st.q3.checked) return;
+      playSound('pop');
+
+      // Place in activeBlankIndex if empty, otherwise first empty slot
+      let target = activeBlankIndex;
+      if (st.q3.slots[target] !== null) {
+        target = st.q3.slots.findIndex(s => s === null);
+      }
+      if (target !== -1) {
+        st.q3.slots[target] = word;
+        const nextEmpty = st.q3.slots.findIndex(s => s === null);
+        if (nextEmpty !== -1) activeBlankIndex = nextEmpty;
+        saveProgress();
+        renderAll();
+      }
+    }
+
+    function handleQ3SlotClick(idx) {
+      const st = getTestState(currentTestId);
+      if (st.q3.checked) return;
+      playSound('pop');
+      if (st.q3.slots[idx] !== null) {
+        st.q3.slots[idx] = null;
+      }
+      activeBlankIndex = idx;
+      saveProgress();
+      renderAll();
+    }
+
+    function checkQ3() {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      let allRight = true;
+      st.q3.results = test.q3.items.map((item, idx) => {
+        const ok = (st.q3.slots[idx] || '').trim().toLowerCase() === item.answer.trim().toLowerCase();
+        if (!ok) allRight = false;
+        return ok;
+      });
+      st.q3.checked = true;
+      playSound(allRight ? 'correct' : 'wrong');
+      saveProgress();
+      renderAll();
+    }
+
+    function resetQ3() {
+      const st = getTestState(currentTestId);
+      st.q3 = { slots: [null, null, null], checked: false, results: [null, null, null] };
+      activeBlankIndex = 0;
+      saveProgress();
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 4: Fill the missing letter
+    // -------------------------------------------------------------------------
+    function renderQ4(test, st) {
+      const cardsHtml = test.q4.map((item, idx) => {
+        const res = st.q4[idx]; // { val, correct }
+        const parts = item.display.split('_');
+
+        let cardStyle = "bg-slate-50 border-slate-200";
+        if (res) {
+          cardStyle = res.correct ? "bg-[#DCFCE7] border-[#16A34A]" : "bg-[#FEE2E2] border-[#DC2626]";
+        }
+
+        const choicesHtml = item.choices.map(ch => {
+          let btnStyle = "bg-white hover:bg-amber-100 border-slate-300 text-darsNavy";
+          if (res) {
+            if (ch === item.missing) btnStyle = "bg-[#16A34A] border-[#16A34A] text-white";
+            else if (ch === res.val && !res.correct) btnStyle = "bg-[#DC2626] border-[#DC2626] text-white";
+          }
+          return `
+            <button onclick="handleQ4Select(${idx}, '${ch}')" class="en-text w-9 h-9 sm:w-10 sm:h-10 rounded-xl border-2 font-black text-base sm:text-lg transition active:scale-90 ${btnStyle}">
+              ${ch}
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="rounded-2xl p-4 border-2 transition flex flex-col items-center justify-between gap-3 relative ${cardStyle}">
+            <span class="absolute top-2.5 right-2.5 w-6 h-6 rounded-full bg-darsNavy text-white text-xs font-black flex items-center justify-center">${idx + 1}</span>
+            ${res ? `<span class="absolute top-2 left-2.5 text-lg">${res.correct ? '✅' : '❌'}</span>` : ''}
+
+            <div class="h-16 flex items-center justify-center mt-1">${getIllustration(item.img)}</div>
+
+            <!-- Incomplete Word Display -->
+            <div class="en-text text-xl sm:text-2xl font-black tracking-wider text-slate-900 bg-white px-4 py-1.5 rounded-xl border border-slate-200 shadow-inner" dir="ltr">
+              <span>${parts[0]}</span><span class="inline-block min-w-[22px] text-center border-b-4 ${res ? (res.correct ? 'text-emerald-600 border-emerald-600' : 'text-rose-600 border-rose-600') : 'text-darsCrimson border-darsCrimson'}">${res ? res.val : '_'}</span><span>${parts[1] || ''}</span>
+            </div>
+
+            <!-- Quick-Tap Letter Chips -->
+            <div class="flex items-center justify-center gap-1.5" dir="ltr">
+              ${choicesHtml}
+            </div>
+
+            ${res && !res.correct ? `<div class="text-xs font-extrabold text-rose-700 en-text">الكلمة: ${item.full} <button onclick="resetQ4Item(${idx})" class="underline mr-1 text-darsNavy font-arabic">أعد المحاولة</button></div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="mb-4 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-xl bg-teal-100 text-teal-800 font-black text-sm en-text">Question 4</span>
+              <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Fill the missing letter.</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">انظر إلى الصورة واختر الحرف الناقص لإكمال الكلمة</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            ${cardsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function handleQ4Select(idx, letter) {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      const item = test.q4[idx];
+      const isCorrect = letter.toLowerCase() === item.missing.toLowerCase();
+
+      st.q4[idx] = { val: letter, correct: isCorrect };
+      playSound(isCorrect ? 'correct' : 'wrong');
+      if (isCorrect) speakWord(item.full);
+      saveProgress();
+      renderAll();
+    }
+
+    function resetQ4Item(idx) {
+      const st = getTestState(currentTestId);
+      delete st.q4[idx];
+      saveProgress();
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 5: Look and write a sentence
+    // -------------------------------------------------------------------------
+    function getShuffledWords(sentence) {
+      const words = sentence.replace(/([.?])/g, ' $1').trim().split(/\s+/);
+      // Deterministic gentle shuffle so kids can tap words to build the sentence
+      if (words.length <= 1) return words;
+      return [...words.slice(1), words[0]];
+    }
+
+    function renderQ5(test, st) {
+      const cardsHtml = test.q5.map((item, idx) => {
+        const res = st.q5[idx] || { text: "", correct: null, revealed: false };
+        const helperWords = getShuffledWords(item.model);
+
+        let cardStyle = "bg-slate-50 border-slate-200";
+        if (res.correct === true) cardStyle = "bg-[#DCFCE7] border-[#16A34A]";
+        else if (res.correct === false) cardStyle = "bg-[#FEE2E2] border-[#DC2626]";
+
+        const chipsHtml = helperWords.map(w => `
+          <button type="button" onclick="appendQ5Word(${idx}, '${w.replace(/'/g, "\\'")}')" class="en-text px-2.5 py-1 rounded-xl bg-white hover:bg-indigo-50 border border-slate-300 text-xs sm:text-sm font-extrabold text-darsNavy shadow-sm active:scale-95 transition">
+            ${w}
+          </button>
+        `).join('');
+
+        return `
+          <div class="rounded-2xl p-4 border-2 transition flex flex-col justify-between gap-3 ${cardStyle}">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-full bg-darsNavy text-white font-black text-xs flex items-center justify-center flex-shrink-0">${idx + 1}</span>
+              <div class="w-16 h-16 bg-white rounded-2xl border border-slate-200 flex items-center justify-center flex-shrink-0 shadow-sm">
+                ${getIllustration(item.img)}
+              </div>
+              <div class="flex-1">
+                <div class="text-[11px] font-bold text-slate-400">الكلمات المساعدة:</div>
+                <div class="en-text text-base sm:text-lg font-black text-darsCrimson bg-white px-3 py-1 rounded-xl border border-slate-200 inline-block mt-0.5" dir="ltr">
+                  ${item.prompt}
+                </div>
+              </div>
+              ${res.correct === true ? '<span class="text-2xl">✅</span>' : res.correct === false ? '<span class="text-2xl">❌</span>' : ''}
+            </div>
+
+            <!-- Interactive Word Chips Helper -->
+            <div class="flex flex-wrap items-center gap-1.5 bg-white/70 p-2 rounded-xl border border-slate-200/80" dir="ltr">
+              <span class="text-[10px] font-arabic font-bold text-slate-400 ml-1">اضغط لترتيب الجملة:</span>
+              ${chipsHtml}
+              <button type="button" onclick="clearQ5Input(${idx})" class="text-[11px] font-arabic font-bold text-rose-600 hover:underline ml-auto">مسح</button>
+            </div>
+
+            <!-- Text Input -->
+            <div class="flex flex-col sm:flex-row gap-2" dir="ltr">
+              <input
+                id="q5-input-${idx}"
+                type="text"
+                value="${res.text.replace(/"/g, '&quot;')}"
+                oninput="updateQ5Text(${idx}, this.value)"
+                onkeydown="if(event.key==='Enter') checkQ5Item(${idx})"
+                placeholder="Write a sentence..."
+                class="en-text flex-1 px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-darsNavy focus:outline-none font-bold text-base bg-white"
+              />
+              <button onclick="checkQ5Item(${idx})" class="font-arabic px-4 py-2 rounded-xl bg-darsNavy hover:bg-blue-900 text-white font-extrabold text-xs sm:text-sm transition active:scale-95">
+                تحقق ✔️
+              </button>
+            </div>
+
+            <!-- Model Answer Reveal -->
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <button onclick="revealQ5Model(${idx})" class="text-indigo-700 hover:text-indigo-900 font-extrabold underline">
+                💡 إظهار الإجابة النموذجية
+              </button>
+              ${res.revealed || res.correct !== null ? `
+                <div class="flex items-center gap-1.5 bg-white px-2.5 py-1 rounded-xl border border-emerald-300">
+                  <span class="en-text font-black text-emerald-800">${item.model}</span>
+                  <button onclick="speakWord('${item.model.replace(/'/g, "\\'")}')" title="استمع">🔊</button>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="mb-4 pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-xl bg-rose-100 text-darsCrimson font-black text-sm en-text">Question 5</span>
+              <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Look and write a sentence.</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">انظر إلى الصورة واكتب جملة صحيحة (يمكنك الكتابة أو الضغط على الكلمات المساعدة)</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${cardsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function updateQ5Text(idx, val) {
+      const st = getTestState(currentTestId);
+      if (!st.q5[idx]) st.q5[idx] = { text: "", correct: null, revealed: false };
+      st.q5[idx].text = val;
+      saveProgress();
+    }
+
+    function appendQ5Word(idx, word) {
+      playSound('pop');
+      const input = document.getElementById(`q5-input-${idx}`);
+      if (!input) return;
+      let cur = input.value.trim();
+      if (word === '.' || word === '?') {
+        cur = cur + word;
+      } else {
+        cur = cur ? `${cur} ${word}` : word;
+      }
+      input.value = cur;
+      updateQ5Text(idx, cur);
+    }
+
+    function clearQ5Input(idx) {
+      const st = getTestState(currentTestId);
+      st.q5[idx] = { text: "", correct: null, revealed: false };
+      saveProgress();
+      renderAll();
+    }
+
+    function normalizeSentence(str) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[.!?]+$/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function checkQ5Item(idx) {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      const item = test.q5[idx];
+      const input = document.getElementById(`q5-input-${idx}`);
+      const rawText = input ? input.value : (st.q5[idx]?.text || "");
+      const norm = normalizeSentence(rawText);
+
+      const isOk = item.valid.some(v => normalizeSentence(v) === norm) || normalizeSentence(item.model) === norm;
+      st.q5[idx] = { text: rawText, correct: isOk, revealed: true };
+      playSound(isOk ? 'correct' : 'wrong');
+      if (isOk) speakWord(item.model);
+      saveProgress();
+      renderAll();
+    }
+
+    function revealQ5Model(idx) {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      if (!st.q5[idx]) st.q5[idx] = { text: "", correct: null, revealed: true };
+      else st.q5[idx].revealed = true;
+      speakWord(test.q5[idx].model);
+      saveProgress();
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // QUESTION 6: Copy the following sentence
+    // -------------------------------------------------------------------------
+    function renderQ6(test, st) {
+      const res = st.q6;
+      let boxStyle = "bg-slate-50 border-slate-200";
+      if (res.correct === true) boxStyle = "bg-[#DCFCE7] border-[#16A34A]";
+      else if (res.correct === false) boxStyle = "bg-[#FEE2E2] border-[#DC2626]";
+
+      return `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200/80">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-4 pb-3 border-b border-slate-100">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 font-black text-sm en-text">Question 6</span>
+                <h3 class="en-text text-lg sm:text-xl font-black text-darsNavy">Copy the following sentence.</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-500 font-bold mt-1">انسخ الجملة بخط جميل مع مراعاة الحرف الكبير في البداية وعلامة الترقيم في النهاية</p>
+            </div>
+            <button onclick="speakWord('${test.q6.replace(/'/g, "\\'")}')" class="px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+              <span>🔊</span>
+              <span>استمع للجملة</span>
+            </button>
+          </div>
+
+          <div class="rounded-2xl p-4 sm:p-5 border-2 space-y-4 ${boxStyle}">
+            <!-- Ruled Handwriting Guide -->
+            <div class="bg-white rounded-2xl px-4 py-2 border-2 border-blue-200 handwriting-lines shadow-inner" dir="ltr">
+              <div class="en-text text-2xl sm:text-3xl font-extrabold text-darsNavy tracking-wide">
+                ${test.q6}
+              </div>
+            </div>
+
+            <!-- Student Copy Input -->
+            <div class="flex flex-col sm:flex-row gap-3" dir="ltr">
+              <input
+                id="q6-input"
+                type="text"
+                value="${(res.text || '').replace(/"/g, '&quot;')}"
+                oninput="updateQ6Text(this.value)"
+                onkeydown="if(event.key==='Enter') checkQ6()"
+                placeholder="Type the exact sentence here..."
+                class="en-text flex-1 px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-darsNavy focus:outline-none text-xl sm:text-2xl font-bold bg-white"
+              />
+              <button onclick="checkQ6()" class="font-arabic px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base shadow transition active:scale-95">
+                تحقق من النسخ ✔️
+              </button>
+            </div>
+
+            ${res.correct === true ? `
+              <div class="text-sm font-black text-emerald-800 flex items-center gap-2">
+                <span>🌟</span>
+                <span>رائع! نسخت الجملة بدقة 100% مع الحروف الكبيرة وعلامة الترقيم.</span>
+              </div>
+            ` : res.correct === false ? `
+              <div class="text-xs sm:text-sm font-extrabold text-rose-700">
+                ⚠️ تأكد من كتابة الحرف الأول كبيراً (Capital) ووضع علامة الترقيم في النهاية (<span class="en-text font-black">${test.q6.slice(-1)}</span>).
+              </div>
+            ` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function updateQ6Text(val) {
+      const st = getTestState(currentTestId);
+      st.q6.text = val;
+      saveProgress();
+    }
+
+    function checkQ6() {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const st = getTestState(currentTestId);
+      const input = document.getElementById('q6-input');
+      const val = (input ? input.value : st.q6.text).trim().replace(/\s+/g, ' ');
+
+      const isExact = val === test.q6;
+      st.q6 = { text: val, correct: isExact };
+      playSound(isExact ? 'correct' : 'wrong');
+      if (isExact) speakWord(test.q6);
+      saveProgress();
+      renderAll();
+    }
+
+    // =========================================================================
+    // 8. DIALOGS & CELEBRATORY SUMMARY MODAL
+    // =========================================================================
+    function confirmResetTest() {
+      const modal = document.getElementById('custom-dialog-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.getElementById('dialog-confirm-btn').onclick = () => {
+        delete allProgress[currentTestId];
+        selectedSentenceId = null;
+        selectedPictureId = null;
+        activeBlankIndex = 0;
+        saveProgress();
+        closeCustomDialog();
+        renderAll();
+      };
+    }
+
+    function closeCustomDialog() {
+      const modal = document.getElementById('custom-dialog-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openSummaryModal() {
+      const test = ALL_TESTS.find(t => t.id === currentTestId);
+      const { score, total } = calculateTestScore(currentTestId);
+      const pct = Math.round((score / total) * 100);
+
+      playSound('fanfare');
+
+      let heading = "ممتاز يا بطل! 🎉";
+      let trophy = "🏆";
+      let stars = "⭐⭐⭐⭐⭐";
+
+      if (pct < 50) {
+        heading = "محاولة جيدة! هيا نراجع معاً 💪";
+        trophy = "🌟";
+        stars = "⭐⭐";
+      } else if (pct < 85) {
+        heading = "أحسنت يا نجم! 👏";
+        trophy = "🥈";
+        stars = "⭐⭐⭐⭐";
+      }
+
+      document.getElementById('summary-trophy').textContent = trophy;
+      document.getElementById('summary-heading').textContent = heading;
+      document.getElementById('summary-subtitle').textContent = `لقد أنهيت ${test.title} (${test.subtitle})`;
+      document.getElementById('summary-score-display').textContent = `${score} / ${total}`;
+      document.getElementById('summary-stars').textContent = stars;
+
+      const st = getTestState(currentTestId);
+      const q1Pts = [0,1,2].filter(i => st.q1[i]?.correct).length;
+      const q2Pts = Object.keys(st.q2).length;
+      const q3Pts = st.q3.checked ? st.q3.results.filter(Boolean).length : 0;
+      const q4Pts = [0,1,2,3].filter(i => st.q4[i]?.correct).length;
+      const q5Pts = [0,1,2,3].filter(i => st.q5[i]?.correct).length;
+      const q6Pts = st.q6.correct ? 1 : 0;
+
+      document.getElementById('summary-breakdown').innerHTML = `
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q1 Listen: <span class="text-darsNavy font-black">${q1Pts}/3</span></div>
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q2 Match: <span class="text-darsNavy font-black">${q2Pts}/3</span></div>
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q3 Box: <span class="text-darsNavy font-black">${q3Pts}/3</span></div>
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q4 Letters: <span class="text-darsNavy font-black">${q4Pts}/4</span></div>
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q5 Write: <span class="text-darsNavy font-black">${q5Pts}/4</span></div>
+        <div class="bg-slate-50 p-2 rounded-xl border border-slate-200">Q6 Copy: <span class="text-darsNavy font-black">${q6Pts}/1</span></div>
+      `;
+
+      const nextBtn = document.getElementById('summary-next-btn');
+      nextBtn.style.display = currentTestId < ALL_TESTS.length ? 'inline-flex' : 'none';
+
+      const modal = document.getElementById('summary-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSummaryModal() {
+      const modal = document.getElementById('summary-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function goNextFromSummary() {
+      closeSummaryModal();
+      if (currentTestId < ALL_TESTS.length) {
+        selectTest(currentTestId + 1);
+      }
+    }
+
+    // =========================================================================
+    // 9. INITIALIZATION ON WINDOW LOAD
+    // =========================================================================
+    window.onload = function () {
+      loadProgress();
+      renderAll();
+    };
+  </script>
+</body>
+</html>

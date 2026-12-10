@@ -1,0 +1,2599 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس إنجليزي | الاختبارات التفاعلية للصف الرابع الابتدائي (2026 - 2027)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1E40',
+              light: '#163263',
+              dark: '#061229'
+            },
+            crimson: {
+              DEFAULT: '#C8102E',
+              light: '#E11D48',
+              dark: '#9F0B23'
+            },
+            surface: '#F8FAFC'
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    .en-box {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+      text-align: left;
+    }
+    /* Custom scrollbar for exam selector */
+    .exam-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+    .exam-scroll::-webkit-scrollbar-track {
+      background: #E2E8F0;
+      border-radius: 9999px;
+    }
+    .exam-scroll::-webkit-scrollbar-thumb {
+      background: #0B1E40;
+      border-radius: 9999px;
+    }
+    @keyframes pulsePop {
+      0% { transform: scale(0.97); }
+      50% { transform: scale(1.015); }
+      100% { transform: scale(1); }
+    }
+    .animate-pop {
+      animation: pulsePop 0.25s ease-out;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#F8FAFC] select-none sm:select-auto">
+
+  <!-- Sticky Header with Dars English Brand Logo & Controls -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-[#0B1E40]/10 shadow-sm">
+    <div class="w-full max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      
+      <!-- Brand Identity & Inline SVG Logo -->
+      <div class="flex items-center gap-3">
+        <div class="flex-shrink-0 bg-[#F8FAFC] p-1.5 rounded-2xl border border-slate-200 shadow-sm">
+          <!-- Crisp Inline SVG Logo for Dars English -->
+          <svg width="56" height="48" viewBox="0 0 140 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار درس إنجليزي">
+            <!-- Navy Speech Bubble -->
+            <path d="M16 14C16 8.47715 20.4772 4 26 4H114C119.523 4 124 8.47715 124 14V66C124 71.5228 119.523 76 114 76H52L30 92V76H26C20.4772 76 16 71.5228 16 66V14Z" fill="#0B1E40"/>
+            <!-- Inner Light Card -->
+            <rect x="22" y="10" width="96" height="60" rx="8" fill="#FFFFFF"/>
+            <!-- Circular UK Flag Badge -->
+            <g transform="translate(38, 28)">
+              <circle cx="0" cy="0" r="13" fill="#012169"/>
+              <path d="M-9 -9L9 9M9 -9L-9 9" stroke="#FFFFFF" stroke-width="3.5"/>
+              <path d="M-9 -9L9 9M9 -9L-9 9" stroke="#C8102E" stroke-width="1.8"/>
+              <path d="M0 -13V13M-13 0H13" stroke="#FFFFFF" stroke-width="4.5"/>
+              <path d="M0 -13V13M-13 0H13" stroke="#C8102E" stroke-width="2.6"/>
+              <circle cx="0" cy="0" r="13" stroke="#0B1E40" stroke-width="1.5"/>
+            </g>
+            <!-- Big Ben Silhouette -->
+            <g transform="translate(103, 14)" fill="#0B1E40">
+              <polygon points="6,0 2,10 10,10"/>
+              <rect x="2" y="10" width="8" height="44" rx="1"/>
+              <circle cx="6" cy="20" r="3" fill="#FFFFFF"/>
+              <circle cx="6" cy="20" r="1.8" fill="#C8102E"/>
+            </g>
+            <!-- ENGLISH Text -->
+            <text x="74" y="34" font-family="Inter, sans-serif" font-weight="800" font-size="13" fill="#C8102E" text-anchor="middle" letter-spacing="0.5">ENGLISH</text>
+            <!-- Open Book Accent -->
+            <path d="M56 54C64 50 70 52 74 56C78 52 84 50 92 54V63C84 59 78 61 74 65C70 61 64 59 56 63V54Z" fill="#0B1E40"/>
+            <!-- Bottom Red Ribbon with YouTube Icon -->
+            <rect x="24" y="88" width="92" height="24" rx="12" fill="#C8102E"/>
+            <rect x="33" y="94" width="18" height="12" rx="3" fill="#FFFFFF"/>
+            <polygon points="40,97 40,103 46,100" fill="#C8102E"/>
+            <text x="82" y="104" font-family="Cairo, sans-serif" font-weight="800" font-size="11" fill="#FFFFFF" text-anchor="middle">درس إنجليزي</text>
+          </svg>
+        </div>
+
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-lg sm:text-xl font-black text-[#0B1E40] leading-tight">درس إنجليزي <span class="text-xs font-bold text-[#C8102E] bg-red-50 px-2 py-0.5 rounded-full border border-red-200 hidden sm:inline-block">Dars English</span></h1>
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-[#C8102E] tracking-wide">• تعلم الإنجليزية .. بثقة وسهولة •</p>
+          <p class="text-[11px] text-slate-500 font-semibold hidden md:block">المراجعة النهائية للصف الرابع الابتدائي - الترم الأول (2026 - 2027) | 20 نموذج امتحان</p>
+        </div>
+      </div>
+
+      <!-- Live Score & Utility Controls -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <!-- Score Counter -->
+        <div class="flex items-center gap-2 bg-[#0B1E40] text-white px-3.5 py-2 rounded-2xl shadow-sm">
+          <span class="text-xs text-slate-300 font-semibold">النتيجة:</span>
+          <span id="live-score" class="text-base sm:text-lg font-black text-amber-300 en-box">0</span>
+          <span class="text-xs text-slate-300">/</span>
+          <span id="total-possible" class="text-sm font-bold text-white en-box">30</span>
+        </div>
+
+        <!-- Sound Toggle -->
+        <button id="btn-sound" onclick="toggleSound()" title="تشغيل / كتم المؤثرات الصوتية" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] border border-slate-200 transition active:scale-95" aria-label="المؤثرات الصوتية">
+          <span id="sound-icon" class="text-base">🔊</span>
+        </button>
+
+        <!-- Shuffle Questions Toggle -->
+        <button id="btn-shuffle" onclick="toggleShuffle()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 text-[#0B1E40] border border-slate-200 transition active:scale-95">
+          <span>🔀</span>
+          <span id="shuffle-label">خلط الأسئلة: إيقاف</span>
+        </button>
+
+        <!-- Reset Current Exam -->
+        <button onclick="resetCurrentExam()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-red-50 hover:bg-red-100 text-[#C8102E] border border-red-200 transition active:scale-95">
+          <span>🔄</span>
+          <span>إعادة البدء</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="w-full bg-slate-200 h-2">
+      <div id="exam-progress-bar" class="bg-gradient-to-l from-[#C8102E] to-[#0B1E40] h-2 transition-all duration-300" style="width: 0%"></div>
+    </div>
+  </header>
+
+  <!-- Exam Selector Navigation Bar (All 20 Tests) -->
+  <section class="bg-white border-b border-slate-200 shadow-xs">
+    <div class="w-full max-w-7xl mx-auto px-3 sm:px-6 py-3">
+      <div class="flex items-center justify-between mb-2">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#C8102E]"></span>
+          <h2 class="text-sm sm:text-base font-extrabold text-[#0B1E40]">اختر النموذج الامتحاني (20 اختباراً شاملاً):</h2>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-bold">
+          <span class="px-2 py-0.5 rounded-md bg-blue-50 text-[#0B1E40] border border-blue-200">1–5: اختبارات الوحدات</span>
+          <span class="px-2 py-0.5 rounded-md bg-red-50 text-[#C8102E] border border-red-200">6–20: اختبارات عامة</span>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable / Responsive Grid of 20 Exam Pills -->
+      <div id="exam-selector-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-10 gap-2 pt-1">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Exam Workspace -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-3 sm:px-6 py-6 space-y-6">
+    
+    <!-- Current Exam Banner -->
+    <div class="bg-gradient-to-l from-[#0B1E40] to-[#163263] text-white rounded-3xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b-4 border-[#C8102E]">
+      <div>
+        <div class="flex items-center gap-2 mb-1">
+          <span id="exam-badge-type" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#C8102E] text-white">اختبار وحدة</span>
+          <span class="text-xs text-slate-300 font-semibold">الصف الرابع الابتدائي - الترم الأول</span>
+        </div>
+        <h2 id="exam-main-title" class="text-xl sm:text-2xl font-black tracking-tight">Sample Test 1 (On Unit 1)</h2>
+        <p id="exam-subtitle" class="text-xs sm:text-sm text-slate-200 mt-1">أجب عن جميع الأسئلة السبعة التالية للحصول على التقييم الفوري والدرجة النهائية.</p>
+      </div>
+      <div class="flex items-center gap-3 self-end sm:self-center">
+        <button onclick="finishAndShowSummary()" class="px-5 py-3 rounded-2xl bg-[#C8102E] hover:bg-[#9F0B23] text-white font-extrabold text-sm shadow-lg transition transform active:scale-95 flex items-center gap-2">
+          <span>🏆</span>
+          <span>إنهاء وعرض النتيجة</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Container for all 7 Question Sections -->
+    <div id="questions-container" class="space-y-6">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Bottom Exam Navigation -->
+    <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+      <button id="btn-prev-exam" onclick="navigateExam(-1)" class="px-4 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-sm transition disabled:opacity-40">
+        → الاختبار السابق
+      </button>
+
+      <button onclick="finishAndShowSummary()" class="px-6 py-3 rounded-2xl bg-[#0B1E40] hover:bg-[#163263] text-white font-extrabold text-sm shadow-md transition flex items-center gap-2">
+        <span>📊</span>
+        <span>ملخص درجات هذا الاختبار</span>
+      </button>
+
+      <button id="btn-next-exam" onclick="navigateExam(1)" class="px-4 py-2.5 rounded-2xl bg-[#C8102E] hover:bg-[#9F0B23] text-white font-bold text-sm transition disabled:opacity-40">
+        الاختبار التالي ←
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1E40] text-slate-300 text-center py-5 px-4 mt-10 border-t-4 border-[#C8102E]">
+    <p class="font-extrabold text-white text-sm sm:text-base">منصة درس إنجليزي (Dars English) — • تعلم الإنجليزية .. بثقة وسهولة •</p>
+    <p class="text-xs text-slate-400 mt-1">مراجعة كتاب المعاصر النهائية للصف الرابع الابتدائي (الفصل الدراسي الأول ٢٠٢٦ - ٢٠٢٧) - جميع النماذج العشرون</p>
+  </footer>
+
+  <!-- Toast / Message Box (Replaces alert) -->
+  <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl shadow-xl font-bold text-sm text-white bg-[#0B1E40] border-2 border-[#C8102E] transition-all"></div>
+
+  <!-- Exam Summary Modal -->
+  <div id="summary-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-t-8 border-[#C8102E] text-center space-y-5 animate-pop">
+      <div id="summary-stars" class="text-4xl sm:text-5xl tracking-widest">⭐⭐⭐</div>
+      <h3 class="text-2xl font-black text-[#0B1E40]" id="summary-heading">أحسنت يا بطل!</h3>
+      <p class="text-sm text-slate-600 font-semibold" id="summary-exam-name">Sample Test 1</p>
+
+      <div class="bg-[#F8FAFC] rounded-2xl p-4 border border-slate-200 flex items-center justify-around">
+        <div>
+          <p class="text-xs text-slate-500 font-bold">درجتك</p>
+          <p class="text-2xl font-black text-[#0B1E40] en-box"><span id="modal-score">0</span> / <span id="modal-total">30</span></p>
+        </div>
+        <div class="h-10 w-px bg-slate-200"></div>
+        <div>
+          <p class="text-xs text-slate-500 font-bold">النسبة المئوية</p>
+          <p class="text-2xl font-black text-[#C8102E] en-box" id="modal-percent">0%</p>
+        </div>
+      </div>
+
+      <p id="summary-feedback-msg" class="text-sm font-bold text-slate-700 leading-relaxed"></p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2">
+        <button onclick="closeSummaryModal()" class="px-4 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-xs sm:text-sm transition">
+          مراجعة الإجابات
+        </button>
+        <button onclick="closeSummaryModal(); resetCurrentExam();" class="px-4 py-3 rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-bold text-xs sm:text-sm transition">
+          🔄 إعادة الاختبار
+        </button>
+        <button onclick="closeSummaryModal(); navigateExam(1);" class="px-4 py-3 rounded-2xl bg-[#C8102E] hover:bg-[#9F0B23] text-white font-bold text-xs sm:text-sm transition">
+          الاختبار التالي ←
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE VERIFIED DATASET FOR ALL 20 SAMPLE TESTS (VERBATIM FROM PDF)
+    // =========================================================================
+    const EXAMS_DATA = [
+      // -------------------- SAMPLE TEST 1 --------------------
+      {
+        id: 1,
+        title: "Sample Test 1",
+        subtitle: "On Unit 1 — The Five Senses",
+        isUnitTest: true,
+        listen: {
+          script: "Sarah is a healthy girl. She wakes up early every day. She eats eggs and brown bread for breakfast. At school, she drinks plenty of water. In the evening, she goes to bed at 9:30 p.m. Sarah's healthy habits help her feel good and do well at school.",
+          items: [
+            { q: "Sarah wakes up late every day.", ans: false },
+            { q: "She eats eggs and brown bread for breakfast.", ans: true },
+            { q: "She drinks plenty of water at school.", ans: true },
+            { q: "She goes to bed at 10:00 p.m.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "I always _______ my teeth before I go to bed.", opts: ["brush", "brushing", "brushes", "brushed"], ans: 0 },
+          { q: "I can _______ the soup with my tongue.", opts: ["smell", "hear", "taste", "watch"], ans: 2 },
+          { q: "We _______ the teacher's voice in class.", opts: ["hear", "see", "taste", "smell"], ans: 0 },
+          { q: "Sama went to the _______ to have chicken and pasta.", opts: ["factory", "hospital", "restaurant", "museum"], ans: 2 },
+          { q: "A farmer _______ a lot of vegetables every year.", opts: ["growing", "grew", "grow", "grows"], ans: 3 },
+          { q: "Heba _______ the park every day.", opts: ["clean", "cleans", "cleaned", "to clean"], ans: 1 }
+        ],
+        complete: {
+          box: ["coins", "restaurant", "owner", "smelled", "money"],
+          textParts: [
+            "Goha walked to the market. He ",
+            " something delicious. He stopped near the ",
+            " window and closed his eyes. The smell made him feel full. When the ",
+            " came, Goha gave him the sound of ",
+            " instead of real money."
+          ],
+          answers: ["smelled", "restaurant", "owner", "coins"]
+        },
+        passage: {
+          text: "Healthy lunch helps children feel strong and happy. A good lunch may have rice, chicken, vegetables, and fruits. Drinking water is also important. You shouldn't eat too many sweets or fried food. If you eat well, you will be able to run, play and study better. Some children bring lunch from home, while others eat at school. Try to choose healthy food every day to keep your body and mind strong.",
+          mcqs: [
+            { q: "A healthy lunch may have chicken, vegetables, fruits, and _______.", opts: ["water", "pizza", "rice", "candy"], ans: 2 },
+            { q: "A healthy lunch helps children feel _______.", opts: ["strong", "sad", "tired", "sleepy"], ans: 0 }
+          ],
+          open: [
+            { q: "What shouldn't you eat too much of?", model: "You shouldn't eat too many sweets or fried food." },
+            { q: "How does healthy food help you at school?", model: "It helps you run, play, and study better." },
+            { q: "Is drinking water important?", model: "Yes, it is." }
+          ]
+        },
+        correctForm: [
+          { pre: "Salma and I ", bracket: "takes", post: " the school bus every morning.", ans: ["take"] },
+          { pre: "My grandfather ", bracket: "drink", post: " coffee in the morning.", ans: ["drinks"] },
+          { pre: "The nurse ", bracket: "help", post: " sick people.", ans: ["helps"] },
+          { pre: "Every morning, I ", bracket: "brushing", post: " my teeth.", ans: ["brush"] }
+        ],
+        punctuate: [
+          { raw: "it's important to go to bed early", ans: "It's important to go to bed early." },
+          { raw: "do you like healthy food", ans: "Do you like healthy food?" }
+        ],
+        paragraph: {
+          topic: "Your healthy routine",
+          words: ["important", "habits", "keep strong"],
+          model: "Having a daily routine is very important. I follow healthy habits every day to keep strong and healthy. First, I wake up early, wash my face, and eat a healthy breakfast. After school, I do my homework and sleep early."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 2 --------------------
+      {
+        id: 2,
+        title: "Sample Test 2",
+        subtitle: "On Unit 2 — My Community",
+        isUnitTest: true,
+        listen: {
+          script: "It's good to help our community. We can clean trash from the streets. We can also plant trees in the parks. We can feed the dogs and cats. We can volunteer at the community park. We can collect clothes and give them to people who need them.",
+          items: [
+            { q: "It is good to help our community.", ans: true },
+            { q: "We can feed the dogs and cats.", ans: true },
+            { q: "We can volunteer at the community park.", ans: true },
+            { q: "We can collect bottles and give them to people who need them.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "I _______ clothes and give them to people who need them.", opts: ["plant", "sleep", "collect", "help"], ans: 2 },
+          { q: "He _______ go to school by bus.", opts: ["isn't", "aren't", "doesn't", "do"], ans: 2 },
+          { q: "She _______ cats in the street.", opts: ["walks", "sleeps", "feeds", "waters"], ans: 2 },
+          { q: "Weaving carpets is one of the most important _______.", opts: ["rules", "outfits", "habits", "crafts"], ans: 3 },
+          { q: "We _______ go to school on Fridays.", opts: ["doesn't", "don't", "aren't", "isn't"], ans: 1 },
+          { q: "_______ Amira drink milk with her breakfast?", opts: ["Are", "Have", "Does", "Do"], ans: 2 }
+        ],
+        complete: {
+          box: ["galabeyas", "Upper", "sugar cane", "colorful", "kind"],
+          textParts: [
+            "Every summer, I travel to my grandfather. He lives in Luxor. It is a governorate in ",
+            " Egypt. Men there wear ",
+            " and women wear colorful dresses. Farmers grow ",
+            ". People there are very ",
+            "."
+          ],
+          answers: ["Upper", "galabeyas", "sugar cane", "kind"]
+        },
+        passage: {
+          text: "My name is Ahmed. I live in Cairo. I have a lot of problems in my community. One of these problems is traffic. There are many cars and buses on the roads. This makes traffic very slow. We wait for a long time in traffic. I am always late for work. The traffic is a very dangerous problem. My neighbors and I decided to use buses or bicycles instead of our private cars.",
+          mcqs: [
+            { q: "Ahmed lives in _______.", opts: ["Giza", "Luxor", "Cairo", "Sohag"], ans: 2 },
+            { q: "Ahmed is always _______ for work.", opts: ["busy", "late", "lazy", "slow"], ans: 1 }
+          ],
+          open: [
+            { q: "How did Ahmed and his neighbors solve traffic problem?", model: "They used buses or bicycles instead of their private cars." },
+            { q: "Do you have traffic problems in your community?", model: "Yes, I do. / No, I don't." },
+            { q: "What did Ahmed and his neighbors decide to do?", model: "They decided to use buses or bicycles instead of their private cars." }
+          ]
+        },
+        correctForm: [
+          { pre: "She doesn't ", bracket: "likes", post: " apples.", ans: ["like"] },
+          { pre: "", bracket: "Does", post: " they live near the school?", ans: ["Do"] },
+          { pre: "Nourhan doesn't ", bracket: "goes", post: " to the club after school.", ans: ["go"] },
+          { pre: "No, she doesn't ", bracket: "has", post: " any books.", ans: ["have"] }
+        ],
+        punctuate: [
+          { raw: "i feed the dogs and cats", ans: "I feed the dogs and cats." },
+          { raw: "does Ahmed like cats", ans: "Does Ahmed like cats?" }
+        ],
+        paragraph: {
+          topic: "Traffic problem",
+          words: ["schools", "walk", "buses"],
+          model: "Traffic is a big problem in our community, especially near schools. Cars move very slowly in the morning. To solve this problem, students can walk or cycle to school. People can also use buses instead of private cars."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 3 --------------------
+      {
+        id: 3,
+        title: "Sample Test 3",
+        subtitle: "On Unit 3 — Animals in Our World",
+        isUnitTest: true,
+        listen: {
+          script: "Pets need daily care from their owners. Dogs need exercise. Rabbits eat fresh vegetables, and they are healthier than other animals. Birds need cleaner cages than other animals.",
+          items: [
+            { q: "Pets need daily care from their owners.", ans: true },
+            { q: "Dogs need exercise.", ans: true },
+            { q: "Rabbits eat fresh meat.", ans: false },
+            { q: "Cats need cleaner cages than other animals.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "Rabbits eat fresh _______.", opts: ["fruits", "insects", "birds", "vegetables"], ans: 3 },
+          { q: "I take my dog to the _______ to check its health.", opts: ["vet", "nurse", "farmer", "teacher"], ans: 0 },
+          { q: "Giraffes eat green _______.", opts: ["fish", "leaves", "meat", "paper"], ans: 1 },
+          { q: "The dogs are _______ than the cats.", opts: ["fit", "fitter", "as fit", "fittest"], ans: 1 },
+          { q: "Elephants are _______ than cats.", opts: ["biggest", "bigger", "the big", "big"], ans: 1 },
+          { q: "My room is _______ than your room.", opts: ["clean", "as clean", "cleanest", "cleaner"], ans: 3 }
+        ],
+        complete: {
+          box: ["mistakes", "cave", "pretended", "sick", "come out"],
+          textParts: [
+            "The old lion ",
+            " to be very sick. Many animals came into the lion's ",
+            " to visit him but they didn't ",
+            ". The fox was very clever. He learned from the ",
+            " of others."
+          ],
+          answers: ["pretended", "cave", "come out", "mistakes"]
+        },
+        passage: {
+          text: "Many animals around the world are endangered. This means they are in danger of disappearing forever. Some animals are in danger because of cutting down trees, pollution and hunting animals. Examples of endangered animals are the Arabian Leopard, the Red Sea Dugong and giant panda. We can protect endangered animals by protecting their homes, planting trees, keeping environment clean and not hunting animals.",
+          mcqs: [
+            { q: "Some animals are in danger because of _______.", opts: ["planting trees", "cutting down trees", "hunting animals", "b & c together"], ans: 3 },
+            { q: "_______ is an example of endangered animals.", opts: ["Dog", "Cat", "Giant panda", "Rabbit"], ans: 2 }
+          ],
+          open: [
+            { q: "Where are many animals endangered?", model: "Around the world." },
+            { q: "How can we protect endangered animals?", model: "By protecting their homes, planting trees, keeping the environment clean, and not hunting animals." },
+            { q: "Write a suitable title for the passage.", model: "Endangered Animals" }
+          ]
+        },
+        correctForm: [
+          { pre: "Sama is ", bracket: "lazy", post: " than Hana.", ans: ["lazier"] },
+          { pre: "Oceans are larger ", bracket: "then", post: " seas.", ans: ["than"] },
+          { pre: "The music is ", bracket: "loud", post: " than the conversation.", ans: ["louder"] },
+          { pre: "Rami is taller ", bracket: "then", post: " Marwan.", ans: ["than"] }
+        ],
+        punctuate: [
+          { raw: "what do giraffes eat", ans: "What do giraffes eat?" },
+          { raw: "i am a student in grade four", ans: "I am a student in grade four." }
+        ],
+        paragraph: {
+          topic: "Your favorite animal",
+          words: ["monkey", "climbs trees", "animal"],
+          model: "My favorite animal is the monkey. It is a small and funny animal with a long tail. The monkey climbs trees very fast at the forest park. It loves eating bananas and playing with other monkeys."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 4 --------------------
+      {
+        id: 4,
+        title: "Sample Test 4",
+        subtitle: "On Unit 4 — Egypt My Homeland",
+        isUnitTest: true,
+        listen: {
+          script: "Siwa Oasis is an amazing place in Egypt. There are many interesting places to see there. You can swim in the Salt Lake. You can see the sunset in the desert. Siwa Oasis has sweet dates and olive oil. When you visit Siwa Oasis, you should wear a jacket during the night.",
+          items: [
+            { q: "You can swim in the desert.", ans: false },
+            { q: "You can see the sunset in the Salt Lake.", ans: false },
+            { q: "Siwa Oasis has sweet dates and olive oil.", ans: true },
+            { q: "You should wear a jacket during the day.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "A/An _______ is a place with water and trees in the desert.", opts: ["tower", "bazaar", "museum", "oasis"], ans: 3 },
+          { q: "The picture is _______ the wall.", opts: ["next", "on", "front", "in"], ans: 1 },
+          { q: "People buy _______ from the bazaar.", opts: ["gifts", "history", "packages", "oil"], ans: 0 },
+          { q: "You can see Cairo from the top of Cairo _______.", opts: ["Nile", "Museum", "Tower", "Oasis"], ans: 2 },
+          { q: "Salma is standing _______ the door. I can't see her.", opts: ["behind", "under", "in", "on"], ans: 0 },
+          { q: "My shoes are _______ to the bed.", opts: ["under", "on", "behind", "next"], ans: 3 }
+        ],
+        complete: {
+          box: ["colorful", "famous", "monastery", "top", "climb"],
+          textParts: [
+            "St. Catherine Mountain is in South Sinai. It is a ",
+            " place. People come to ",
+            " the mountain. They see ",
+            " rocks, green plants, and sometimes animals. When they reach the top, they visit the old ",
+            "."
+          ],
+          answers: ["famous", "climb", "colorful", "monastery"]
+        },
+        passage: {
+          text: "Sami went to the Cairo Tower on Friday. He went with his brother. They saw the whole city from the top. It is a very tall and famous place. There were many tourists and visitors. They took many pictures. They ate lunch at a very nice restaurant. They had a great time together.",
+          mcqs: [
+            { q: "Sami went to the Cairo _______ on Friday.", opts: ["Tower", "Museum", "River", "Hospital"], ans: 0 },
+            { q: "They saw the whole _______ from the top.", opts: ["desert", "bazaar", "city", "building"], ans: 2 }
+          ],
+          open: [
+            { q: "Who did Sami go with?", model: "He went with his brother." },
+            { q: "What did they do at the top of the tower?", model: "They saw the whole city and took many pictures." },
+            { q: "Summarize the text in one sentence.", model: "Sami and his brother visited the Cairo Tower on Friday and had a great time." }
+          ]
+        },
+        correctForm: [
+          { pre: "She stands ", bracket: "in", post: " of the board.", ans: ["in front", "front"] },
+          { pre: "The chair is ", bracket: "next", post: " the two beds.", ans: ["between"] },
+          { pre: "The flower is growing ", bracket: "on", post: " the pot.", ans: ["in"] },
+          { pre: "The bag is ", bracket: "behind", post: " to the door.", ans: ["next"] }
+        ],
+        punctuate: [
+          { raw: "we went to Siwa Oasis", ans: "We went to Siwa Oasis." },
+          { raw: "why do tourists go to Khan Al-Khalili", ans: "Why do tourists go to Khan Al-Khalili?" }
+        ],
+        paragraph: {
+          topic: "Climbing the mountain",
+          words: ["adventure", "colorful", "have fun"],
+          model: "Climbing St. Catherine Mountain is an amazing adventure. Tourists wake up early and wear warm clothes. Along the way, they see colorful rocks and small plants. People always have fun and take great pictures at the top."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 5 --------------------
+      {
+        id: 5,
+        title: "Sample Test 5",
+        subtitle: "On Units 5 & 6 — A Day at Work & The Story",
+        isUnitTest: true,
+        listen: {
+          script: "There are many special jobs around us. A mentor does very kind and helpful work. A mentor helps shy students become brave. A mentor feels so nice when students do well. A voice-over actor makes voices for cartoons. A voice-over actor can make high voices and low voices.",
+          items: [
+            { q: "A mentor does very kind and helpful work.", ans: true },
+            { q: "A mentor feels so sad when students do well.", ans: false },
+            { q: "A voice-over actor makes songs for cartoons.", ans: false },
+            { q: "A voice-over actor can make high voices and low voices.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "Sara is a doctor. She helps _______ people and checks their health.", opts: ["poor", "sick", "busy", "old"], ans: 1 },
+          { q: "Ali is an engineer. He _______ new buildings.", opts: ["cleans", "feeds", "designs", "paints"], ans: 2 },
+          { q: "A/An _______ works in a school and teaches lessons.", opts: ["engineer", "nurse", "teacher", "firefighter"], ans: 2 },
+          { q: "I think the teacher's job is _______ job.", opts: ["great", "great as", "greater", "the greatest"], ans: 3 },
+          { q: "The photographer took the _______ photos at the party.", opts: ["the nicest", "nicest", "nicer", "nice"], ans: 1 },
+          { q: "The fire station is the _______ building in our area.", opts: ["big", "bigger", "biggest", "big as"], ans: 2 }
+        ],
+        complete: {
+          box: ["hospital", "helmet", "patients", "white", "care"],
+          textParts: [
+            "Amr works in a hospital. He is a doctor who wears a ",
+            " coat. Every day, he gives ",
+            " to many sick children. He checks on the ",
+            " to make sure they feel better. He loves his job at the ",
+            "."
+          ],
+          answers: ["white", "care", "patients", "hospital"]
+        },
+        passage: {
+          text: "Sara is a voice-over actor. She likes her job very much. She makes voices for cartoons. She can make high and low voices. Also she can talk very fast or very slow. She can make little voices for small characters and loud voices for large ones. I want to be like Sara in the future.",
+          mcqs: [
+            { q: "Sara is a/an _______.", opts: ["nurse", "voice-over actor", "engineer", "vet"], ans: 1 },
+            { q: "Sara makes voices for _______.", opts: ["books", "stories", "cartoons", "cars"], ans: 2 }
+          ],
+          open: [
+            { q: "What is Sara's job?", model: "She is a voice-over actor." },
+            { q: "Does Sara like her job?", model: "Yes, she does." },
+            { q: "What do you want to be in the future?", model: "I want to be a voice-over actor / a doctor." }
+          ]
+        },
+        correctForm: [
+          { pre: "The firefighter is the ", bracket: "brave", post: " hero in our town.", ans: ["bravest"] },
+          { pre: "The engineer designed the ", bracket: "strong", post: " bridge in the city.", ans: ["strongest"] },
+          { pre: "The giraffe is the ", bracket: "tall", post: " animal in the zoo.", ans: ["tallest"] },
+          { pre: "Hany is the ", bracket: "kind", post: " one in the class.", ans: ["kindest"] }
+        ],
+        punctuate: [
+          { raw: "why does Sama like her job", ans: "Why does Sama like her job?" },
+          { raw: "sami repaired the house board by board", ans: "Sami repaired the house board by board." }
+        ],
+        paragraph: {
+          topic: "Wildlife photographers",
+          words: ["camera", "desert", "lion"],
+          model: "A wildlife photographer has an exciting job. He uses a special camera to take pictures of wild animals in nature. He travels to the desert and forests to find amazing animals. Sometimes, he waits a long time to take a photo of a lion."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 6 --------------------
+      {
+        id: 6,
+        title: "Sample Test 6",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "I am Hany. My favorite place in my school is the library. It is a quiet place where I can borrow many books. The library is behind my class. It is bigger than our old library.",
+          items: [
+            { q: "Hany's favorite place in his school is the library.", ans: true },
+            { q: "The library is a noisy place.", ans: false },
+            { q: "Hany can borrow many books from the library.", ans: true },
+            { q: "The library is next to Hany's class.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "We use our _______ to see the beautiful colors of the flowers.", opts: ["ears", "nose", "eyes", "hands"], ans: 2 },
+          { q: "The museum is _______ to my hotel, so I can walk there.", opts: ["in front", "on", "next", "between"], ans: 2 },
+          { q: "My car is _______ than your bike.", opts: ["fast", "fastest", "faster", "the fastest"], ans: 2 },
+          { q: "She _______ take the bus to work.", opts: ["don't", "doesn't", "isn't", "hasn't"], ans: 1 },
+          { q: "_______ people always want more than they need.", opts: ["Kind", "Brave", "Greedy", "Wise"], ans: 2 },
+          { q: "I follow the same _______ every day.", opts: ["snack", "sense", "routine", "sleep"], ans: 2 }
+        ],
+        complete: {
+          box: ["stores", "restaurants", "clothes", "teachers", "treasures"],
+          textParts: [
+            "Our city has many important places that help people every day. One important place is the shopping mall. The shopping mall has many ",
+            " for shopping. People buy ",
+            ", shoes, and toys from them. They eat in ",
+            " and spend happy time together. The museum is another important place. It has wonderful ",
+            " that teach us about our history."
+          ],
+          answers: ["stores", "clothes", "restaurants", "treasures"]
+        },
+        passage: {
+          text: "Omar loves spending time in the park near his house. Every Saturday, he and his friends clean trash from the ground. Sometimes, they plant small trees near the swings. Omar's sister also likes to help. She collects clothes at home and gives them to people who need them. Their neighbor, Mrs. Hoda, often feeds cats and dogs. Together, they all work hard to make their community better. Omar said, \"We can change our town if we all help.\"",
+          mcqs: [
+            { q: "The opposite of the underlined word \"near\" is \"_______\".", opts: ["lazy", "small", "big", "far"], ans: 3 },
+            { q: "Omar and his friends plant small _______ in the park.", opts: ["rice", "trees", "flowers", "houses"], ans: 1 }
+          ],
+          open: [
+            { q: "How do Omar and his friends help their community?", model: "They clean trash from the ground and plant small trees in the park." },
+            { q: "Give a suitable title to the text.", model: "Helping Our Community" },
+            { q: "Summarize the text in one sentence.", model: "Omar, his friends, his sister, and their neighbor work together to help their community." }
+          ]
+        },
+        correctForm: [
+          { pre: "My dog is ", bracket: "friendly", post: " than my cat.", ans: ["friendlier"] },
+          { pre: "He ", bracket: "go", post: " to the park on Fridays.", ans: ["goes"] },
+          { pre: "This is the ", bracket: "hot", post: " day of summer.", ans: ["hottest"] },
+          { pre: "They ", bracket: "not plant", post: " trees in the desert.", ans: ["don't plant", "do not plant"] }
+        ],
+        punctuate: [
+          { raw: "Does ali take the bus to school", ans: "Does Ali take the bus to school?" },
+          { raw: "my neighbor, Hossam is a firefighter", ans: "My neighbor, Hossam is a firefighter." }
+        ],
+        paragraph: {
+          topic: "Important jobs",
+          words: ["doctor", "firefighter", "help"],
+          model: "There are many important jobs in our community. A doctor works in a hospital and helps sick people feel better. A firefighter is very brave and saves people from fires. Every worker helps make our community safe and great."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 7 --------------------
+      {
+        id: 7,
+        title: "Sample Test 7",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Doaa has many healthy habits. Every morning, she eats eggs and drinks orange juice for breakfast. This gives her energy for school. She doesn't eat too many sweets because they are bad for her teeth. She always sleeps early.",
+          items: [
+            { q: "Doaa has many healthy habits.", ans: true },
+            { q: "Doaa eats pizza every morning.", ans: false },
+            { q: "Doaa doesn't eat too many sweets.", ans: true },
+            { q: "Doaa always sleeps early.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "\"_______\" means very good at doing something.", opts: ["Greedy", "Lazy", "Skilled", "Angry"], ans: 2 },
+          { q: "To keep your teeth clean, you must _______ them every day.", opts: ["swim", "exercise", "brush", "play"], ans: 2 },
+          { q: "Beds, tables, and chairs are types of _______.", opts: ["houses", "gifts", "furniture", "tools"], ans: 2 },
+          { q: "My new bag is _______ than my old one.", opts: ["heavy", "heavier", "heaviest", "the heaviest"], ans: 1 },
+          { q: "She _______ early every night.", opts: ["sleeping", "sleep", "slept", "sleeps"], ans: 3 },
+          { q: "Do you _______ how to solve this problem?", opts: ["knows", "knew", "know", "knowing"], ans: 2 }
+        ],
+        complete: {
+          box: ["borrow", "shopping mall", "library", "post office", "hunt"],
+          textParts: [
+            "I am Fatma. My favorite place in the city is the ",
+            ". I can ",
+            " many interesting books from there. Next to it is the ",
+            " where we send letters. Behind it, there is the ",
+            " where we buy things."
+          ],
+          answers: ["library", "borrow", "post office", "shopping mall"]
+        },
+        passage: {
+          text: "Nurses are kind people who work in hospitals. They take care of patients and help doctors. Nurses give medicine, check temperatures, and make sure patients feel comfortable. Being a nurse is not an easy job. They often work long hours, but they always smile and stay calm. Nurses wear blue uniforms and are always ready to help anyone in need. Their work is full of love and responsibility.",
+          mcqs: [
+            { q: "The main idea of the text is about \"_______\".", opts: ["Patients", "Schools", "Nurses", "Shops"], ans: 2 },
+            { q: "The underlined word \"calm\" means \"_______\".", opts: ["sad", "quiet", "safe", "busy"], ans: 1 }
+          ],
+          open: [
+            { q: "What do nurses give to patients?", model: "They give medicine to patients." },
+            { q: "Why is the nurse's job difficult?", model: "Because they often work long hours." },
+            { q: "Summarize the text in one sentence.", model: "Nurses do a kind and important job helping doctors and caring for patients in hospitals." }
+          ]
+        },
+        correctForm: [
+          { pre: "My bag is the ", bracket: "heavy", post: " bag in the class.", ans: ["heaviest"] },
+          { pre: "My sister is ", bracket: "tall", post: " than my brother.", ans: ["taller"] },
+          { pre: "The Sphinx is next ", bracket: "too", post: " the Pyramids.", ans: ["to"] },
+          { pre: "I ", bracket: "has", post: " lunch with my family every day.", ans: ["have"] }
+        ],
+        punctuate: [
+          { raw: "Why does sarah eat healthy food", ans: "Why does Sarah eat healthy food?" },
+          { raw: "we don't need to use cars every day", ans: "We don't need to use cars every day." }
+        ],
+        paragraph: {
+          topic: "My community",
+          words: ["help", "neighbor", "clean"],
+          model: "I love my community very much. Every weekend, I help my neighbor plant trees and feed street cats. My friends and I clean trash from the streets. When we work together, we keep our community clean and beautiful."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 8 --------------------
+      {
+        id: 8,
+        title: "Sample Test 8",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "My brother Ali works as an engineer. He designs new buildings and bridges. He wears a yellow helmet to protect his head at work. He says his job is interesting because he helps build the community.",
+          items: [
+            { q: "Ali is an engineer.", ans: true },
+            { q: "Ali designs new buildings and bridges.", ans: true },
+            { q: "Ali wears a green helmet.", ans: false },
+            { q: "Ali's job is interesting.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "People enjoy watching the ancient _______ in the Egyptian Museum.", opts: ["treasures", "toys", "animals", "restaurants"], ans: 0 },
+          { q: "A _______ is a person who builds things with wood.", opts: ["doctor", "carpenter", "vet", "teacher"], ans: 1 },
+          { q: "Omar's house is _______ than Ahmed's house.", opts: ["big", "bigger", "the biggest", "biggest"], ans: 1 },
+          { q: "She _______ go to school on foot.", opts: ["hasn't", "don't", "doesn't", "isn't"], ans: 2 },
+          { q: "There are many trees in front _______ the park.", opts: ["too", "to", "off", "of"], ans: 3 },
+          { q: "The _______ fox understands the lion's trick.", opts: ["healthy", "true", "wise", "clean"], ans: 2 }
+        ],
+        complete: {
+          box: ["truck", "alarm", "safe", "danger", "uniform"],
+          textParts: [
+            "My neighbor, Omar, is a firefighter at our local fire station. He wears a thick protective ",
+            " with bright yellow strips and a heavy helmet to keep him safe. Every day at the station, he checks his equipment and keeps the big red fire ",
+            " ready. He also makes sure everything is clean and in the right place. When the ",
+            " rings, he quickly puts on his equipment and rides the truck with his team to help people in ",
+            "."
+          ],
+          answers: ["uniform", "truck", "alarm", "danger"]
+        },
+        passage: {
+          text: "Khan Al-Khalili is a famous market in Cairo. It is full of colorful shops that sell souvenirs, perfumes, and jewelry. Tourists love walking through its narrow streets. Many people buy gifts for their friends and families. The market is also known for its old cafés, where people drink tea and watch the busy life around them.",
+          mcqs: [
+            { q: "The general idea of the text is about \"_______\".", opts: ["The Pyramids", "Khan Al Khalili", "Cairo", "Giza"], ans: 1 },
+            { q: "The underlined word \"known\" means \"_______\".", opts: ["unknown", "busy", "famous", "good"], ans: 2 }
+          ],
+          open: [
+            { q: "Who enjoy walking through the narrow streets?", model: "Tourists enjoy walking through the narrow streets." },
+            { q: "Why is Khan Al-Khalili a famous market?", model: "Because it has colorful shops that sell souvenirs, perfumes, and jewelry, and old cafés." },
+            { q: "Summarize the text in one sentence.", model: "Khan Al-Khalili is a famous market in Cairo where tourists buy gifts and enjoy old cafés." }
+          ]
+        },
+        correctForm: [
+          { pre: "Shaza ", bracket: "not clean", post: " her room.", ans: ["doesn't clean", "does not clean"] },
+          { pre: "Do your friends ", bracket: "speaking", post: " English?", ans: ["speak"] },
+          { pre: "The car is in front ", bracket: "on", post: " my house.", ans: ["of"] },
+          { pre: "This is the ", bracket: "tall", post: " building in the city.", ans: ["tallest"] }
+        ],
+        punctuate: [
+          { raw: "Hana and youssef collect clothes for poor people", ans: "Hana and Youssef collect clothes for poor people." },
+          { raw: "was the old lion very weak", ans: "Was the old lion very weak?" }
+        ],
+        paragraph: {
+          topic: "My senses",
+          words: ["sight", "touch", "safe"],
+          model: "We have five amazing senses that help us understand the world. We use our sense of sight to see colorful flowers and birds. We use our sense of touch to feel if things are hot or cold. Our senses also keep us safe from danger."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 9 --------------------
+      {
+        id: 9,
+        title: "Sample Test 9",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "I am Soha. Yesterday, I visited the forest park with my family. A guide told us that animals need special care to stay healthy. He said that lions eat a lot of food to stay strong and rabbits are healthier than other animals. They eat fresh vegetables.",
+          items: [
+            { q: "Soha visited the museum yesterday.", ans: false },
+            { q: "Animals need special care to stay healthy.", ans: true },
+            { q: "Lions eat a lot of food to stay strong.", ans: true },
+            { q: "Rabbits are bigger than other animals.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "_______ she drink milk with her breakfast?", opts: ["Is", "Does", "Do", "Have"], ans: 1 },
+          { q: "We should _______ our community to make it a better place.", opts: ["help", "leave", "hurt", "watch"], ans: 0 },
+          { q: "We use our sense of _______ to feel if something is hot or cold.", opts: ["sight", "hearing", "touch", "taste"], ans: 2 },
+          { q: "My room is the _______ room in our house.", opts: ["clean", "cleanest", "cleaner", "clean as"], ans: 1 },
+          { q: "_______ cars move quickly in the morning?", opts: ["Do", "Does", "Has", "Is"], ans: 0 },
+          { q: "_______ tells us about things from the past.", opts: ["English", "Math", "Music", "History"], ans: 3 }
+        ],
+        complete: {
+          box: ["photo", "photographer", "dangerous", "animals", "build"],
+          textParts: [
+            "This is my uncle, Amr. He takes pictures of wild ",
+            " in nature. He is a very smart wildlife ",
+            ". Everyone says that Amr's job is really ",
+            ", but he finds it quite interesting. Sometimes, he waits for a very long time to get the best ",
+            ". He likes wild animals and being in nature."
+          ],
+          answers: ["animals", "photographer", "dangerous", "photo"]
+        },
+        passage: {
+          text: "Animals need care to live well. Some animals live in zoos, others live in the wild or at home. Each one needs special care. Zoo animals need clean places and enough food. Wild animals need safe forests and clean water. Pets like dogs and cats need love and care from their owners. Rabbits eat fresh vegetables, and birds need clean cages. Vets check animals' health to keep them safe. When people take care of animals, they also learn to be kind and responsible.",
+          mcqs: [
+            { q: "The text is about \"_______\".", opts: ["Animals", "Jobs", "Foods", "Places"], ans: 0 },
+            { q: "The underlined word \"safe\" is the opposite of \"_______\".", opts: ["clean", "kind", "fresh", "dangerous"], ans: 3 }
+          ],
+          open: [
+            { q: "What do pets like dogs need from their owners?", model: "They need love and care from their owners." },
+            { q: "Who checks animals' health?", model: "Vets check animals' health." },
+            { q: "Summarize the text in one sentence.", model: "All animals need special care, clean places, and kindness to live well." }
+          ]
+        },
+        correctForm: [
+          { pre: "They ", bracket: "going", post: " to school in the mornings.", ans: ["go"] },
+          { pre: "Does she ", bracket: "volunteers", post: " at the community park?", ans: ["volunteer"] },
+          { pre: "A rabbit is ", bracket: "fastest", post: " than a turtle.", ans: ["faster"] },
+          { pre: "There are apples ", bracket: "between", post: " the fridge.", ans: ["in"] }
+        ],
+        punctuate: [
+          { raw: "khan Al-Khalili is a busy market", ans: "Khan Al-Khalili is a busy market." },
+          { raw: "Does nadia always go to the forest park", ans: "Does Nadia always go to the forest park?" }
+        ],
+        paragraph: {
+          topic: "A healthy day",
+          words: ["healthy", "sleep", "sports"],
+          model: "I like to have a healthy day every day. I wake up early and eat a healthy breakfast with milk and fruit. After school, I play sports with my friends for one hour. At night, I sleep for nine hours to stay strong."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 10 --------------------
+      {
+        id: 10,
+        title: "Sample Test 10",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "My uncle Amr is a wildlife photographer. He takes pictures of wild animals. Lions and monkeys are Amr's favorite animals. Lions are the strongest animals in the jungle. Monkeys are the funniest animals because they are always playing. Amr loves finding the biggest and smallest animals.",
+          items: [
+            { q: "Amr is an engineer.", ans: false },
+            { q: "Amr takes pictures of wild animals.", ans: true },
+            { q: "Monkeys are the funniest animals.", ans: true },
+            { q: "Amr loves finding the biggest and smallest treasures.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "_______ is a light, ringing sound.", opts: ["Clapping", "Traffic", "Buzzing", "Jingling"], ans: 3 },
+          { q: "They _______ at the community park to help their community.", opts: ["cry", "volunteer", "break", "fight"], ans: 1 },
+          { q: "August is the _______ month of the year.", opts: ["hotter", "hottest", "hot", "a hot"], ans: 1 },
+          { q: "Every night, Noha _______ her teeth before she goes to bed.", opts: ["brushed", "brushing", "brushes", "brush"], ans: 2 },
+          { q: "There is a picture of my family _______ the wall.", opts: ["between", "behind", "on", "in"], ans: 2 },
+          { q: "The _______ is the time and place of a story.", opts: ["beginning", "moral", "character", "setting"], ans: 3 }
+        ],
+        complete: {
+          box: ["trash", "trees", "dogs", "clothes", "traffic"],
+          textParts: [
+            "Amira and Adam like to help their community. Adam cleans ",
+            " from the streets every Saturday. He also plants ",
+            " in the park. Sometimes, he feeds ",
+            " and cats. Amira collects ",
+            " and gives them to people who need them."
+          ],
+          answers: ["trash", "trees", "dogs", "clothes"]
+        },
+        passage: {
+          text: "Mariam and her family went for a picnic in the park. They brought sandwiches, juice, and fruit. While they were eating, Mariam saw beautiful birds. She listened to their sweet voices. Her brother played football with friends, and her mother took photos. After eating, Mariam gave her little sister half of her sandwich. This made her happy because giving is caring.",
+          mcqs: [
+            { q: "The underlined word \"beautiful\" is the opposite of \"_______\".", opts: ["wonderful", "ugly", "sweet", "sad"], ans: 1 },
+            { q: "The main idea of the text is about \"_______\".", opts: ["A picnic", "Football", "Sweets", "Photos"], ans: 0 }
+          ],
+          open: [
+            { q: "Where did Mariam and her family go for a picnic?", model: "They went to the park." },
+            { q: "Why was Mariam happy?", model: "Because she gave her little sister half of her sandwich, and giving is caring." },
+            { q: "Summarize the text in one sentence.", model: "Mariam and her family enjoyed a happy picnic in the park." }
+          ]
+        },
+        correctForm: [
+          { pre: "They ", bracket: "plays", post: " football after school.", ans: ["play"] },
+          { pre: "Rana ", bracket: "not solve", post: " her problems. She is lazy.", ans: ["doesn't solve", "does not solve"] },
+          { pre: "Mazen is taller ", bracket: "then", post: " Marwan.", ans: ["than"] },
+          { pre: "My teacher is the ", bracket: "nice", post: " teacher in the school.", ans: ["nicest"] }
+        ],
+        punctuate: [
+          { raw: "Who does hana help in the afternoon", ans: "Who does Hana help in the afternoon?" },
+          { raw: "The two regions of egypt are Upper Egypt and the Delta", ans: "The two regions of Egypt are Upper Egypt and the Delta." }
+        ],
+        paragraph: {
+          topic: "Endangered animals",
+          words: ["disappear", "habitats", "protect"],
+          model: "Many animals around the world are in danger and could disappear forever. People cut down trees and destroy their habitats. The Arabian Leopard and Red Sea Dugong are endangered animals in Egypt. We must protect their homes and keep nature clean."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 11 --------------------
+      {
+        id: 11,
+        title: "Sample Test 11",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Adam and Amira like helping their community. Every Saturday, Adam cleans trash from the streets with his friends. He also plants new trees in the park. Amira helps her neighbors and volunteers at the community park. They both feel happy when they help.",
+          items: [
+            { q: "Adam and Amira like helping their community.", ans: true },
+            { q: "Every Sunday, Adam cleans trash from the streets.", ans: false },
+            { q: "Adam plants new fruits in the park.", ans: false },
+            { q: "Amira volunteers at the community park.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "The firefighter works hard to stop _______ and save people.", opts: ["ladders", "helmets", "fires", "traffic"], ans: 2 },
+          { q: "Students can read and _______ books at the school library.", opts: ["create", "borrow", "sail", "visit"], ans: 1 },
+          { q: "Mice are _______ than rabbits.", opts: ["small", "smaller", "smallest", "a small"], ans: 1 },
+          { q: "Does Omar _______ the guitar well?", opts: ["played", "playing", "plays", "play"], ans: 3 },
+          { q: "The pencil case is _______ a book and a bag.", opts: ["under", "next", "front", "between"], ans: 3 },
+          { q: "The _______ is hot in the desert.", opts: ["photo", "culture", "history", "weather"], ans: 3 }
+        ],
+        complete: {
+          box: ["tongue", "senses", "ears", "see", "smell"],
+          textParts: [
+            "We have five senses. Our ",
+            " help us stay safe. We use our eyes to ",
+            " the world. We can also use our ",
+            " to hear music and voices. We use our ",
+            " to taste delicious food. We use our nose to smell."
+          ],
+          answers: ["senses", "see", "ears", "tongue"]
+        },
+        passage: {
+          text: "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. Each region has its traditions and culture. In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods. Farmers grow rice and cotton. Many people work in factories and make beautiful crafts. Women are known for making clothes. In Upper Egypt, life is different. People celebrate the sugar cane harvest with big festivals. They make pottery and weave colorful carpets by hand. Families sing traditional songs and tell old stories. In some places like Nubia, houses are painted in bright colors and have special designs.",
+          mcqs: [
+            { q: "The text is about \"_______ in Egypt\".", opts: ["Sports", "Regions", "Clothes", "Foods"], ans: 1 },
+            { q: "The underlined word \"bright\" means \"_______\".", opts: ["famous", "happy", "dark", "shiny"], ans: 3 }
+          ],
+          open: [
+            { q: "What are the two regions in Egypt?", model: "The Delta and Upper Egypt." },
+            { q: "What do farmers in the Delta grow?", model: "They grow rice and cotton." },
+            { q: "Summarize last paragraph of the text in one sentence.", model: "Upper Egypt has rich traditions like festivals, pottery, colorful carpets, and brightly painted Nubian houses." }
+          ]
+        },
+        correctForm: [
+          { pre: "They ", bracket: "helps", post: " their neighbors every weekend.", ans: ["help"] },
+          { pre: "There is an armchair ", bracket: "front", post: " to the table.", ans: ["next"] },
+          { pre: "This is the ", bracket: "funny", post: " story I've ever heard.", ans: ["funniest"] },
+          { pre: "She doesn't ", bracket: "likes", post: " loud noises.", ans: ["like"] }
+        ],
+        punctuate: [
+          { raw: "let's stop air pollution", ans: "Let's stop air pollution." },
+          { raw: "Does mazen help his community", ans: "Does Mazen help his community?" }
+        ],
+        paragraph: {
+          topic: "A famous place in Egypt",
+          words: ["Pyramids", "visit", "tourists"],
+          model: "The Pyramids of Giza are a very famous place in Egypt. Many tourists visit the Pyramids every year to see their history. Tourists love riding camels and taking amazing pictures there. We are proud of our country Egypt."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 12 --------------------
+      {
+        id: 12,
+        title: "Sample Test 12",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Noha has a great job. She is a mentor. She does very kind and helpful work. She helps young students learn and grow. She also helps shy students become brave. Noha feels happy when her students get good marks.",
+          items: [
+            { q: "Noha is a mentor.", ans: true },
+            { q: "Noha helps old people learn and grow.", ans: false },
+            { q: "She helps shy students become lazy.", ans: false },
+            { q: "Noha feels happy when her students get good marks.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "He _______ at the community center on weekends.", opts: ["volunteer", "volunteers", "volunteering", "to volunteer"], ans: 1 },
+          { q: "The school is _______ the library and the park.", opts: ["on", "behind", "between", "in"], ans: 2 },
+          { q: "Pets need daily _______ from their owners.", opts: ["care", "mistakes", "money", "trash"], ans: 0 },
+          { q: "Tourists can buy _______ as souvenirs in Cairo.", opts: ["gifts", "books", "cars", "fruit"], ans: 0 },
+          { q: "Noha washes her face and _______ dressed for school.", opts: ["got", "gets", "getting", "get"], ans: 1 },
+          { q: "We _______ Eid Al-Fitr with our families.", opts: ["build", "celebrate", "grow", "weave"], ans: 1 }
+        ],
+        complete: {
+          box: ["gift", "wood", "carpenter", "poorly", "work"],
+          textParts: [
+            "Sami was a skilled carpenter who lived in a quiet village. After many years of hard ",
+            ", he felt tired and wanted to stop. But the king asked him to build one last house as a ",
+            " to the village. Sami used weak ",
+            " and didn't check the windows or the doors. When the house was finished, the king said it was for him. Sami was shocked. He knew he had worked ",
+            ". He felt sorry and promised to always do his best."
+          ],
+          answers: ["work", "gift", "wood", "poorly"]
+        },
+        passage: {
+          text: "Salma works with puppets. She has a great job because she makes children happy. She uses puppets to tell interesting stories. She does many shows for children at schools and parties. She loves to see the children's big smiles and hear their loud laughs. She thinks it is the best job for her.",
+          mcqs: [
+            { q: "The underlined word \"great\" is the opposite of \"_______\".", opts: ["bad", "sad", "happy", "loud"], ans: 0 },
+            { q: "She loves to hear the children's loud _______.", opts: ["voices", "songs", "laughs", "cries"], ans: 2 }
+          ],
+          open: [
+            { q: "What is the general idea of the text?", model: "Salma's job with puppets." },
+            { q: "Why does Salma think she has a great job?", model: "Because she makes children happy." },
+            { q: "Summarize the text in one sentence.", model: "Salma loves her job using puppets to tell stories and make children laugh." }
+          ]
+        },
+        correctForm: [
+          { pre: "", bracket: "Is", post: " your street have traffic problem?", ans: ["Does"] },
+          { pre: "Ali is ", bracket: "strong", post: " than his brother.", ans: ["stronger"] },
+          { pre: "The dog is ", bracket: "front", post: " to the table.", ans: ["next"] },
+          { pre: "Noha and Sara ", bracket: "plays", post: " video games every evening.", ans: ["play"] }
+        ],
+        punctuate: [
+          { raw: "the fox didn't go into the cave", ans: "The fox didn't go into the cave." },
+          { raw: "who likes eating fruit", ans: "Who likes eating fruit?" }
+        ],
+        paragraph: {
+          topic: "Your visit to St. Catherine Mountain",
+          words: ["monastery", "tourists", "pictures"],
+          model: "Last winter, I visited St. Catherine Mountain with my family. Many tourists climb the mountain early in the morning. At the top, we visited the old monastery and learned about its history. We took many wonderful pictures of nature."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 13 --------------------
+      {
+        id: 13,
+        title: "Sample Test 13",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Dalia loves sports. She trains every day after school to play basketball. Last Saturday, she had her first match. She was nervous, but excited. Dalia scored two points and her friends cheered. Dalia felt proud of herself.",
+          items: [
+            { q: "Dalia loves reading.", ans: false },
+            { q: "Dalia had her first match last Saturday.", ans: true },
+            { q: "Dalia scored two points.", ans: true },
+            { q: "Dalia felt proud of herself.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "_______ use special tools like ladders and water hoses.", opts: ["Teachers", "Photographers", "Firefighters", "Nurses"], ans: 2 },
+          { q: "My grandma is the _______ person in my family.", opts: ["oldest", "older than", "old", "older"], ans: 0 },
+          { q: "_______ are marks left by feet.", opts: ["Caves", "Mistakes", "Tricks", "Footprints"], ans: 3 },
+          { q: "Milk and eggs are _______ than pizza and fries.", opts: ["healthier", "healthy", "the healthiest", "healthiest"], ans: 0 },
+          { q: "Does Ali _______ his grandparents every Friday?", opts: ["visits", "visited", "visit", "visiting"], ans: 2 },
+          { q: "What's your _______? - I'm a teacher.", opts: ["team", "job", "school", "hobby"], ans: 1 }
+        ],
+        complete: {
+          box: ["traffic", "bus", "trash", "sea", "bins"],
+          textParts: [
+            "Ali and Mona talk about problems in their community. The first problem is ",
+            ". Cars don't move quickly, especially near schools. Ali thinks people can use the school ",
+            " instead of cars. The second problem is ",
+            " on the streets. Some people don't put trash in ",
+            ", so the streets look dirty."
+          ],
+          answers: ["traffic", "bus", "trash", "bins"]
+        },
+        passage: {
+          text: "Hana's grandpa told her about their neighborhood's history. Fifty years ago, it was very quiet. There were small houses with beautiful gardens. Instead of the big supermarkets, there was an old market with wooden stalls. People sold fresh vegetables and fruits every morning. Everyone knew their neighbors and children played safely in the streets.",
+          mcqs: [
+            { q: "Fifty years ago, the neighborhood was very _______.", opts: ["busy", "quiet", "lazy", "noisy"], ans: 1 },
+            { q: "The underlined word \"old\" is the opposite of \"_______\".", opts: ["ancient", "new", "small", "quiet"], ans: 1 }
+          ],
+          open: [
+            { q: "Give a suitable title to the text.", model: "Our Neighborhood's History" },
+            { q: "Where did children play safely?", model: "In the streets." },
+            { q: "Who told Hana about her neighborhood's history?", model: "Her grandpa." }
+          ]
+        },
+        correctForm: [
+          { pre: "My mother is the ", bracket: "kinder", post: " person I know.", ans: ["kindest"] },
+          { pre: "Does Nora ", bracket: "volunteers", post: " at the community park?", ans: ["volunteer"] },
+          { pre: "The supermarket is ", bracket: "next", post: " the bank and the hospital.", ans: ["between"] },
+          { pre: "Omar and his friends ", bracket: "runs", post: " in the park every Friday.", ans: ["run"] }
+        ],
+        punctuate: [
+          { raw: "where do you go on Friday", ans: "Where do you go on Friday?" },
+          { raw: "the Arabian Leopard is one of the most endangered animals in egypt.", ans: "The Arabian Leopard is one of the most endangered animals in Egypt." }
+        ],
+        paragraph: {
+          topic: "Places in Egypt",
+          words: ["Cairo Tower", "gifts", "treasures"],
+          model: "Egypt has many amazing places to visit. You can see the whole city from the top of Cairo Tower. The Egyptian Museum has wonderful treasures from our history. Tourists also go to Khan Al-Khalili to buy gifts."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 14 --------------------
+      {
+        id: 14,
+        title: "Sample Test 14",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "The Red Sea Dugong is a large and gentle sea animal. It lives in the Red Sea. Dugongs are also called \"sea cows\" because they eat a lot of sea grass. Sadly, this animal is endangered. We need to stop pollution to protect the dugong.",
+          items: [
+            { q: "The Red Sea Dugong is a large zoo animal.", ans: false },
+            { q: "Dugongs eat a lot of sea grass.", ans: true },
+            { q: "The Red Sea Dugong is an endangered animal.", ans: true },
+            { q: "We don't need to stop pollution to protect the dugong.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "Getting enough sleep at night is one of my healthy _______.", opts: ["senses", "drinks", "habits", "colors"], ans: 2 },
+          { q: "_______ use their trunks to spray water on their bodies.", opts: ["Giraffes", "Lions", "Zebras", "Elephants"], ans: 3 },
+          { q: "Youssef is the _______ student in the class.", opts: ["taller than", "tallest", "tall", "taller"], ans: 1 },
+          { q: "Every morning, Sara _______ breakfast with her family.", opts: ["is having", "having", "has", "have"], ans: 2 },
+          { q: "My dog always hides _______ the door.", opts: ["in", "behind", "next", "front"], ans: 1 },
+          { q: "I love walking in _______ watching green trees.", opts: ["shows", "markets", "pictures", "nature"], ans: 3 }
+        ],
+        complete: {
+          box: ["puppets", "stories", "amazing", "laughs", "watch"],
+          textParts: [
+            "Salma loves her job. She works with ",
+            ". She uses puppets to tell fun ",
+            " to children. They laugh, clap, and smile every time they ",
+            " a show. Salma loves seeing their big smiles and hearing their loud ",
+            "."
+          ],
+          answers: ["puppets", "stories", "watch", "laughs"]
+        },
+        passage: {
+          text: "My brother Omar follows healthy habits. He wakes up early at 6:00 a.m. every day. After he wakes up, he always brushes his teeth and washes his face. He eats a healthy breakfast of eggs and milk. This gives him energy for school and helps him stay strong.",
+          mcqs: [
+            { q: "The general idea of the text is about \"Omar's _______\".", opts: ["healthy habits", "favorite place", "school", "favorite sports"], ans: 0 },
+            { q: "The underlined word \"strong\" is the opposite of \"_______\".", opts: ["powerful", "weak", "modern", "fun"], ans: 1 }
+          ],
+          open: [
+            { q: "What time does Omar wake up?", model: "He wakes up at 6:00 a.m." },
+            { q: "What gives Omar energy for school?", model: "A healthy breakfast of eggs and milk." },
+            { q: "Summarize the text in one sentence.", model: "Omar follows healthy morning habits that give him energy and keep him strong." }
+          ]
+        },
+        correctForm: [
+          { pre: "Sara ", bracket: "make", post: " her bed every morning.", ans: ["makes"] },
+          { pre: "The cheetah is ", bracket: "fastest", post: " than the turtle.", ans: ["faster"] },
+          { pre: "There are many trees in ", bracket: "next", post: " of my school.", ans: ["front"] },
+          { pre: "Does your dad ", bracket: "goes", post: " to work by bus?", ans: ["go"] }
+        ],
+        punctuate: [
+          { raw: "what is Salma's job", ans: "What is Salma's job?" },
+          { raw: "she doesn't eat too many sweets", ans: "She doesn't eat too many sweets." }
+        ],
+        paragraph: {
+          topic: "Your community's history",
+          words: ["stories", "photos", "buildings"],
+          model: "My grandpa told me amazing stories about our community's history. He showed me old photos of our neighborhood. Fifty years ago, there were no tall buildings here. Instead, there were small houses with beautiful gardens."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 15 --------------------
+      {
+        id: 15,
+        title: "Sample Test 15",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "My uncle Omar is a firefighter. He works in our community. His job is very important but also dangerous. He helps save people from fires and keeps our streets safe. He is very brave.",
+          items: [
+            { q: "Omar is a firefighter.", ans: true },
+            { q: "Omar's job isn't important.", ans: false },
+            { q: "Omar helps save people from fires.", ans: true },
+            { q: "Omar is very shy.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "We can taste delicious food with our _______.", opts: ["tongue", "hands", "ears", "eyes"], ans: 0 },
+          { q: "Don't forget to _______ your cat before you go to school.", opts: ["cycle", "throw", "plant", "feed"], ans: 3 },
+          { q: "They _______ run in the morning.", opts: ["aren't", "doesn't", "don't", "isn't"], ans: 2 },
+          { q: "Omar is younger _______ his brother.", opts: ["than", "that", "then", "the"], ans: 0 },
+          { q: "My teacher _______ me learn new things about my community.", opts: ["are helping", "helping", "help", "helps"], ans: 3 },
+          { q: "The word \"_______\" means to be the right size.", opts: ["strong", "fit", "loud", "heavy"], ans: 1 }
+        ],
+        complete: {
+          box: ["bright", "weave", "traditions", "celebrate", "cotton"],
+          textParts: [
+            "Egypt has two special regions: the Delta and Upper Egypt. Each region has its ",
+            " and culture. In the Delta region, farmers grow rice and ",
+            " and women are known for making clothes. In Upper Egypt, people ",
+            " the sugar cane harvest and make pottery. In places like Nubia, houses are painted in ",
+            " colors."
+          ],
+          answers: ["traditions", "cotton", "celebrate", "bright"]
+        },
+        passage: {
+          text: "Salma and Adel have two amazing jobs. Adel is a voice-over actor. He makes voices for cartoons. He makes little voices for small characters and loud voices for large ones. Salma works with puppets. She uses puppets to tell stories. She does many shows for children. Salma loves seeing the children's big smiles and hearing their loud laughs.",
+          mcqs: [
+            { q: "This text is about \"Salma and Adel's _______\".", opts: ["schools", "traditions", "habits", "jobs"], ans: 3 },
+            { q: "The underlined word \"large\" means \"_______\".", opts: ["big", "small", "loud", "amazing"], ans: 0 }
+          ],
+          open: [
+            { q: "What is Adel's job?", model: "He is a voice-over actor." },
+            { q: "What does Salma use to tell stories?", model: "She uses puppets to tell stories." },
+            { q: "Summarize the text in one sentence.", model: "Adel and Salma have amazing jobs making cartoon voices and doing puppet shows for children." }
+          ]
+        },
+        correctForm: [
+          { pre: "The shopping mall is ", bracket: "next", post: " of a big hospital.", ans: ["in front"] },
+          { pre: "Every evening, Mona ", bracket: "do", post: " her homework.", ans: ["does"] },
+          { pre: "Does she ", bracket: "watches", post: " TV in the evening?", ans: ["watch"] },
+          { pre: "The living room is ", bracket: "biggest", post: " than the bedroom.", ans: ["bigger"] }
+        ],
+        punctuate: [
+          { raw: "my sister watches a TV program about animals", ans: "My sister watches a TV program about animals." },
+          { raw: "do you like healthy food", ans: "Do you like healthy food?" }
+        ],
+        paragraph: {
+          topic: "Your daily routine",
+          words: ["wake up", "healthy snack", "take a shower"],
+          model: "I follow the same daily routine every day. First, I wake up early at 6:00 a.m. and wash my face. At school, I eat a healthy snack during break time. In the evening, I take a shower and go to bed early."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 16 --------------------
+      {
+        id: 16,
+        title: "Sample Test 16",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "The Egyptian Museum is in Cairo. It is a very important place because it is full of treasures from Egypt's long history. Many tourists visit the museum to see the amazing things inside. You can see old statues and many other interesting objects there. It helps us learn a lot about how people lived a long time ago.",
+          items: [
+            { q: "The Egyptian Museum is in Giza.", ans: false },
+            { q: "The Egyptian Museum is full of treasures.", ans: true },
+            { q: "Few tourists visit the museum to see the amazing things inside it.", ans: false },
+            { q: "You can see new statues in the Egyptian Museum.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "In Upper Egypt, people _______ colorful carpets by hand.", opts: ["feed", "wear", "solve", "weave"], ans: 3 },
+          { q: "Tourists go to Khan Al-Khalili to buy _______.", opts: ["packages", "gifts", "rocks", "senses"], ans: 1 },
+          { q: "Omar is the _______ student in our class.", opts: ["smartest", "smarter", "smart", "smarter than"], ans: 0 },
+          { q: "There is a big restaurant _______ to my school.", opts: ["between", "in front", "next", "behind"], ans: 2 },
+          { q: "Ali _______ his cousins on Fridays.", opts: ["are meeting", "meets", "meet", "meeting"], ans: 1 },
+          { q: "They cut trees to make _______ chairs.", opts: ["glass", "wooden", "plastic", "paper"], ans: 1 }
+        ],
+        complete: {
+          box: ["smell", "coins", "restaurant", "share", "feed"],
+          textParts: [
+            "One day, Goha was hungry but didn't have enough money to buy food. He smelled delicious soup coming from a ",
+            ". He sat outside enjoying the ",
+            " of it. The owner asked Goha to pay for the smell. Goha cleverly offered to pay with the sound of his ",
+            ". The owner laughed and invited him in to ",
+            " the soup."
+          ],
+          answers: ["restaurant", "smell", "coins", "share"]
+        },
+        passage: {
+          text: "Adam is a great volunteer. Every Saturday morning, he goes to the park with his friends. They don't play games; they clean the park. They collect trash like empty bottles and plastic bags from the ground. They put all the trash in big bins. After they finish, the park looks very clean and everyone is happy to visit it.",
+          mcqs: [
+            { q: "Adam and his friends clean the _______ on Saturday.", opts: ["school", "park", "street", "house"], ans: 1 },
+            { q: "The underlined word \"trash\" has the same meaning as \"_______\".", opts: ["picture", "box", "market", "garbage"], ans: 3 }
+          ],
+          open: [
+            { q: "What kind of trash do Adam and his friends collect?", model: "Empty bottles and plastic bags." },
+            { q: "How does the park look after they finish?", model: "Very clean." },
+            { q: "Summarize the text in one sentence.", model: "Adam and his friends volunteer every Saturday to clean the park and make everyone happy." }
+          ]
+        },
+        correctForm: [
+          { pre: "Planes are ", bracket: "fastest", post: " than cars and buses.", ans: ["faster"] },
+          { pre: "I ", bracket: "drinks", post: " a lot of water every day.", ans: ["drink"] },
+          { pre: "They put their books ", bracket: "under", post: " the school bag.", ans: ["in"] },
+          { pre: "", bracket: "Does", post: " they watch movies on the weekends?", ans: ["Do"] }
+        ],
+        punctuate: [
+          { raw: "sarah's healthy habits help her feel good", ans: "Sarah's healthy habits help her feel good." },
+          { raw: "Why does sami stop working", ans: "Why does Sami stop working?" }
+        ],
+        paragraph: {
+          topic: "Your visit to the Pyramids",
+          words: ["amazing", "tourists", "camels"],
+          model: "Last Friday, I visited the Pyramids of Giza with my family. The Pyramids are very big and amazing. Many tourists come from all over the world to see them. We rode camels and took nice pictures."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 17 --------------------
+      {
+        id: 17,
+        title: "Sample Test 17",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures.",
+          items: [
+            { q: "Many tourists visit St. Catherine Mountain.", ans: true },
+            { q: "They wake up early to swim.", ans: false },
+            { q: "They wear warm clothes because it's cold.", ans: true },
+            { q: "Along the way, they see colorful birds.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "Amir is a _______ carpenter. He is very good at making furniture.", opts: ["poor", "lazy", "greedy", "skilled"], ans: 3 },
+          { q: "Omar and Selim _______ English together every day.", opts: ["studies", "study", "studying", "studied"], ans: 1 },
+          { q: "Putting bins everywhere is a great _______ for the trash problem.", opts: ["solution", "station", "outfit", "habit"], ans: 0 },
+          { q: "We _______ have English classes on Sunday.", opts: ["isn't", "doesn't", "aren't", "don't"], ans: 3 },
+          { q: "Winter is _______ than summer.", opts: ["coldest", "the coldest", "colder", "cold"], ans: 2 },
+          { q: "To _______ means to give some of what you have to others.", opts: ["believe", "share", "pay", "shake"], ans: 1 }
+        ],
+        complete: {
+          box: ["safe", "animals", "build", "officers", "learn"],
+          textParts: [
+            "Wild animals face many challenges. Their homes are getting smaller because people ",
+            " new cities. They need our help to find places to live. Forest ",
+            " work harder than before to protect these ",
+            ", clean water and ",
+            " their homes."
+          ],
+          answers: ["build", "officers", "animals", "safe"]
+        },
+        passage: {
+          text: "Omar works as a tour guide in Egypt. He shows tourists amazing places like the Pyramids and the Egyptian Museum. At the Pyramids, tourists can ride camels and take many pictures. At the museum, they can see treasures and learn about history. Omar loves his job because he gets to share Egypt's culture.",
+          mcqs: [
+            { q: "Omar works as a _______.", opts: ["doctor", "tour guide", "police officer", "teacher"], ans: 1 },
+            { q: "The underlined word \"amazing\" has the same meaning as \"_______\".", opts: ["light", "clever", "usual", "wonderful"], ans: 3 }
+          ],
+          open: [
+            { q: "Why do tourists like to visit the Pyramids?", model: "To ride camels and take many pictures." },
+            { q: "What is the main idea of the text?", model: "Omar's job as a tour guide in Egypt." },
+            { q: "Summarize the text in one sentence.", model: "Omar loves his job as a tour guide showing tourists Egypt's amazing places." }
+          ]
+        },
+        correctForm: [
+          { pre: "There is a bakery in ", bracket: "behind", post: " of the clothes shop.", ans: ["front"] },
+          { pre: "Does your mother ", bracket: "working", post: " in a hospital?", ans: ["work"] },
+          { pre: "Yara is the ", bracket: "younger", post: " child in my family.", ans: ["youngest"] },
+          { pre: "I ", bracket: "brushes", post: " my teeth after meals.", ans: ["brush"] }
+        ],
+        punctuate: [
+          { raw: "What is noha's favorite place", ans: "What is Noha's favorite place?" },
+          { raw: "Siwa Oasis is an amazing place in egypt", ans: "Siwa Oasis is an amazing place in Egypt." }
+        ],
+        paragraph: {
+          topic: "A hero in your community",
+          words: ["ladders", "fires", "helmets"],
+          model: "Firefighters are real heroes in our community. They wear thick uniforms and heavy helmets to stay safe. They use long ladders and water hoses to stop fires. Firefighters save lives and protect people every day."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 18 --------------------
+      {
+        id: 18,
+        title: "Sample Test 18",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "The teacher is an important person in the community. A good teacher helps students learn and become responsible citizens. The teacher plans lessons, gives homework, and encourages students to ask questions. Being a teacher is a very rewarding job that shapes the future.",
+          items: [
+            { q: "The teacher is an important person in the community.", ans: true },
+            { q: "A good teacher helps students learn.", ans: true },
+            { q: "Teachers don't encourage students to ask questions.", ans: false },
+            { q: "Being a teacher is a very rewarding job.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "The giraffe has a _______ coat.", opts: ["striped", "spotted", "black", "fluffy"], ans: 1 },
+          { q: "_______ design new buildings.", opts: ["Teachers", "Mentors", "Doctors", "Engineers"], ans: 3 },
+          { q: "Uncle Amr took the _______ photos in my birthday party.", opts: ["as great", "greatest", "greater", "great"], ans: 1 },
+          { q: "The children _______ pictures in art class.", opts: ["draw", "draws", "drawing", "is drawing"], ans: 0 },
+          { q: "My mom puts the dishes _______ the table at lunch time.", opts: ["behind", "on", "next", "between"], ans: 1 },
+          { q: "Fishermen catch dugongs in their fishing _______.", opts: ["trains", "tricks", "holes", "nets"], ans: 3 }
+        ],
+        complete: {
+          box: ["create", "animals", "healthier", "kindness", "dangerous"],
+          textParts: [
+            "Animals need our help to stay healthy and safe. Everyone can help protect ",
+            " in simple ways. Small acts of ",
+            " make our world better. When we care for animals, we ",
+            " a safer place for them. Being kind to animals teaches us to be better people. Together, we can make their lives happier and ",
+            "."
+          ],
+          answers: ["animals", "kindness", "create", "healthier"]
+        },
+        passage: {
+          text: "My city has many important places. The school is where children learn. Next to the school is the hospital where doctors and nurses help sick people. We also have a post office to send letters. Behind the hospital there is a big shopping mall with many stores and restaurants. These places make our city a great place to live.",
+          mcqs: [
+            { q: "The underlined word \"sick\" means \"_______\".", opts: ["ill", "healthy", "brave", "greedy"], ans: 0 },
+            { q: "The _______ is next to the school.", opts: ["restaurant", "post office", "hospital", "store"], ans: 2 }
+          ],
+          open: [
+            { q: "What can people do at the post office?", model: "Send letters." },
+            { q: "What is the general idea of the text?", model: "Important places in my city." },
+            { q: "Summarize the text in one sentence.", model: "My city has many important places like a school, hospital, post office, and shopping mall." }
+          ]
+        },
+        correctForm: [
+          { pre: "My grandpa is ", bracket: "old", post: " than my grandma.", ans: ["older"] },
+          { pre: "", bracket: "Do", post: " Sara read books in the library every day?", ans: ["Does"] },
+          { pre: "Ali ", bracket: "take", post: " a shower every morning.", ans: ["takes"] },
+          { pre: "The park is ", bracket: "on", post: " the school and the hospital.", ans: ["between"] }
+        ],
+        punctuate: [
+          { raw: "The egyptian Museum is full of history", ans: "The Egyptian Museum is full of history." },
+          { raw: "What did the king want from sami", ans: "What did the king want from Sami?" }
+        ],
+        paragraph: {
+          topic: "How to stop air pollution",
+          words: ["plastic", "trees", "cycle"],
+          model: "Air pollution is dangerous for our health and community. We can do many things to stop air pollution. We should walk or cycle to school instead of using cars. We should also use less plastic and plant more trees."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 19 --------------------
+      {
+        id: 19,
+        title: "Sample Test 19",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Salma works with puppets. She has a great job! She uses puppets to tell stories. She does many shows for children. She loves seeing their big smiles and hearing their loud laughs. It's fun when children enjoy the show!",
+          items: [
+            { q: "Salma works with puppets.", ans: true },
+            { q: "Salma has a difficult job.", ans: false },
+            { q: "She uses puppets to tell stories.", ans: true },
+            { q: "She does many shows for adults.", ans: false }
+          ]
+        },
+        mcq: [
+          { q: "A voice-over actor makes _______ for cartoons.", opts: ["pictures", "toys", "voices", "photos"], ans: 2 },
+          { q: "People learn about _______ in the museum.", opts: ["history", "flowers", "animals", "toys"], ans: 0 },
+          { q: "Cars don't _______ quickly in the morning.", opts: ["moved", "moving", "moves", "move"], ans: 3 },
+          { q: "Bears are bigger _______ dogs.", opts: ["than", "that", "then", "the"], ans: 0 },
+          { q: "The plant is _______ a book and a notebook.", opts: ["in front", "between", "in", "next"], ans: 1 },
+          { q: "We have good solutions to _______ the problems.", opts: ["waste", "solve", "move", "have"], ans: 1 }
+        ],
+        complete: {
+          box: ["community", "volunteer", "stop", "plastic", "plant"],
+          textParts: [
+            "Air pollution is a very serious problem. There are many ways to ",
+            " air pollution. We should ",
+            " trees in our community. We should keep our ",
+            " clean. We should use less ",
+            " and walk or cycle to school."
+          ],
+          answers: ["stop", "plant", "community", "plastic"]
+        },
+        passage: {
+          text: "Many animals around the world are in danger of disappearing forever. These animals are called endangered species. The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East. Less than 200 of these beautiful cats remain in the wild. One reason is that these animals are in danger because people build houses in their habitats. The Red Sea Dugong is another endangered animal in Egypt. These gentle sea animals eat sea grass. They are in danger because of pollution and fishing nets. To help these animals, we need to protect their homes, stop pollution, create safe areas, and teach people about them. If we don't act now, these amazing animals could disappear forever.",
+          mcqs: [
+            { q: "The main idea of the text is about \"_______\".", opts: ["Endangered animals", "The Nile River", "Water sports", "Healthy habits"], ans: 0 },
+            { q: "The underlined word \"disappearing\" is the opposite of \"_______\".", opts: ["feeding", "helping", "appearing", "hunting"], ans: 2 }
+          ],
+          open: [
+            { q: "What will happen if we don't help endangered animals?", model: "They could disappear forever." },
+            { q: "Summarize the text in one sentence.", model: "Many endangered animals like the Arabian Leopard and Red Sea Dugong need our protection to survive." },
+            { q: "Why is the Arabian Leopard in danger?", model: "Because people build houses in their habitats." }
+          ]
+        },
+        correctForm: [
+          { pre: "Amir is the ", bracket: "faster", post: " boy in the team.", ans: ["fastest"] },
+          { pre: "Every evening, Sara and her family ", bracket: "watching", post: " TV.", ans: ["watch"] },
+          { pre: "Do you ", bracket: "drinks", post: " coffee in the morning?", ans: ["drink"] },
+          { pre: "The fire station is ", bracket: "on", post: " front of the restaurant.", ans: ["in"] }
+        ],
+        punctuate: [
+          { raw: "Dina and wafaa are in the shopping mall", ans: "Dina and Wafaa are in the shopping mall." },
+          { raw: "What does Adam do on saturdays", ans: "What does Adam do on Saturdays?" }
+        ],
+        paragraph: {
+          topic: "Siwa Oasis",
+          words: ["dates", "palm trees", "olive oil"],
+          model: "Siwa Oasis is an amazing place in Egypt. It has tall palm trees and sweet dates. Siwa is also famous for its healthy olive oil. Tourists love swimming in the Salt Lake and watching the sunset."
+        }
+      },
+
+      // -------------------- SAMPLE TEST 20 --------------------
+      {
+        id: 20,
+        title: "Sample Test 20",
+        subtitle: "General Sample Test on Full Curriculum",
+        isUnitTest: false,
+        listen: {
+          script: "Every year, Omar visits his grandparents. They live in a quiet village. Omar's grandpa is a skilled carpenter. He makes wooden chairs and tables. People travel from far away to see his beautiful furniture. Omar's grandpa gave him a small wooden house as a gift.",
+          items: [
+            { q: "Omar's grandparents live in a quiet town.", ans: false },
+            { q: "Omar's grandpa is a skilled carpenter.", ans: true },
+            { q: "Omar's grandpa makes plastic chairs.", ans: false },
+            { q: "Omar's grandpa gave him a small wooden house.", ans: true }
+          ]
+        },
+        mcq: [
+          { q: "A _______ is a large hole in a mountain.", opts: ["house", "cave", "park", "city"], ans: 1 },
+          { q: "We play games during _______ time at school.", opts: ["study", "clean", "break", "sense"], ans: 2 },
+          { q: "Eating fruits is _______ than eating junk food.", opts: ["healthy", "the healthiest", "healthier", "healthiest"], ans: 2 },
+          { q: "_______ he walk to school every day?", opts: ["Have", "Are", "Do", "Does"], ans: 3 },
+          { q: "My brother doesn't _______ football after school.", opts: ["played", "playing", "plays", "play"], ans: 3 },
+          { q: "Vets check animals' _______ to keep them healthy.", opts: ["kindness", "health", "voice", "attention"], ans: 1 }
+        ],
+        complete: {
+          box: ["monkeys", "climb", "trunks", "tails", "hunt"],
+          textParts: [
+            "Yesterday, I went to the forest park with my family. We saw elephants drinking water. They use their ",
+            " to spray water on their body. We also saw ",
+            ". Monkeys are small and have long ",
+            ". They ",
+            " trees. It was amazing to see all those animals up close."
+          ],
+          answers: ["trunks", "monkeys", "tails", "climb"]
+        },
+        passage: {
+          text: "I'm Amany. I want to live a healthy life. Every day, I follow the same routine. First, I wake up early at 6:00 a.m. I wash my face and get dressed for school. Next, I have a healthy breakfast, including milk and fruit. Then, I go to school. During break time, I eat a healthy snack and drink water. After school, I have lunch with my family. After that, I do my homework and then I play sports for one hour. Finally, I go to bed at 9:00 p.m. because sleeping early keeps me healthy.",
+          mcqs: [
+            { q: "The text is about \"Amany's _______\".", opts: ["school", "daily routine", "favorite job", "friends"], ans: 1 },
+            { q: "The underlined phrase \"wake up\" means \"_______\".", opts: ["get up", "look up", "wash up", "care for"], ans: 0 }
+          ],
+          open: [
+            { q: "When does Amany wake up?", model: "She wakes up at 6:00 a.m." },
+            { q: "Summarize the text in one sentence.", model: "Amany follows a healthy daily routine from waking up early to sleeping at 9:00 p.m." },
+            { q: "Why does Amany go to bed early?", model: "Because sleeping early keeps her healthy." }
+          ]
+        },
+        correctForm: [
+          { pre: "She ", bracket: "have", post: " her breakfast at seven every day.", ans: ["has"] },
+          { pre: "A zebra is ", bracket: "short", post: " than a giraffe.", ans: ["shorter"] },
+          { pre: "He is the ", bracket: "smart", post: " student in our class.", ans: ["smartest"] },
+          { pre: "Do you ", bracket: "needs", post: " help?", ans: ["need"] }
+        ],
+        punctuate: [
+          { raw: "What does ali plant", ans: "What does Ali plant?" },
+          { raw: "our neighbors don't throw trash on the ground", ans: "Our neighbors don't throw trash on the ground." }
+        ],
+        paragraph: {
+          topic: "A day for helping your community",
+          words: ["volunteer", "help", "trash"],
+          model: "Last Saturday was a great day for helping our community. My friends and I decided to volunteer at the community park. We worked together to help clean trash from the streets and park. Everyone felt proud and happy."
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & WEB AUDIO SOUND EFFECTS
+    // =========================================================================
+    let currentExamIndex = 0; // 0 to 19
+    let soundEnabled = true;
+    let shuffleEnabled = false;
+    let audioCtx = null;
+
+    // Store user progress across all 20 exams:
+    // examStates[examId] = { scoreMap: { key: 1/0 }, listenAnswers: {}, mcqAnswers: {}, completeSlots: [null,null,null,null], completeChecked: false, passageMcq: {}, openRevealed: {}, formStatus: {}, punctStatus: {}, paraRevealed: false }
+    const examStates = {};
+
+    function getExamState(examId) {
+      if (!examStates[examId]) {
+        examStates[examId] = {
+          scoreMap: {},
+          listenAnswers: {},
+          mcqAnswers: {},
+          mcqOrder: {},
+          completeSlots: [null, null, null, null],
+          activeSlot: 0,
+          completeChecked: false,
+          passageMcq: {},
+          openRevealed: {},
+          formStatus: {},
+          punctStatus: {},
+          paraRevealed: false,
+          scriptVisible: false
+        };
+      }
+      return examStates[examId];
+    }
+
+    // Total points per exam:
+    // Q1 Listen (4) + Q2 MCQ (6) + Q3 Complete (4) + Q4A MCQ (2) + Q4B Open (3) + Q5 Form (4) + Q6 Punctuate (2) + Q7 Paragraph (5) = 30 points
+    const TOTAL_POINTS_PER_EXAM = 30;
+
+    function playTone(type) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === 'correct') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14); // G5
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+          osc.start(now);
+          osc.stop(now + 0.33);
+        } else {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.linearRampToValueAtTime(165, now + 0.22);
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          osc.start(now);
+          osc.stop(now + 0.29);
+        }
+      } catch (e) {
+        // Ignore audio errors on restricted devices
+      }
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('sound-icon').textContent = soundEnabled ? '🔊' : '🔇';
+      showToast(soundEnabled ? 'تم تفعيل المؤثرات الصوتية 🔊' : 'تم كتم الصوت 🔇');
+    }
+
+    function toggleShuffle() {
+      shuffleEnabled = !shuffleEnabled;
+      document.getElementById('shuffle-label').textContent = shuffleEnabled ? 'خلط الأسئلة: مفعّل' : 'خلط الأسئلة: إيقاف';
+      const btn = document.getElementById('btn-shuffle');
+      if (shuffleEnabled) {
+        btn.classList.remove('bg-slate-100', 'text-[#0B1E40]');
+        btn.classList.add('bg-[#0B1E40]', 'text-white');
+      } else {
+        btn.classList.add('bg-slate-100', 'text-[#0B1E40]');
+        btn.classList.remove('bg-[#0B1E40]', 'text-white');
+      }
+      renderCurrentExam();
+      showToast(shuffleEnabled ? 'تم تفعيل خلط ترتيب الأسئلة والاختيارات 🔀' : 'تمت العودة للترتيب الأصلي للكتاب');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 2400);
+    }
+
+    // =========================================================================
+    // 3. SPEECH SYNTHESIS FOR Q1 LISTENING SCRIPTS
+    // =========================================================================
+    function speakListeningScript() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      if (!('speechSynthesis' in window)) {
+        showToast('متصفحك لا يدعم النطق الصوتي الآلي. يمكنك إظهار النص المكتوب.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(exam.listen.script);
+      utterance.lang = 'en-US';
+      utterance.rate = 0.88; // Clear, student-friendly speed for Grade 4
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang.includes('en-GB') || v.lang.includes('en-US'));
+      if (enVoice) utterance.voice = enVoice;
+
+      const btn = document.getElementById('btn-speak-audio');
+      if (btn) {
+        btn.classList.add('ring-4', 'ring-red-300');
+        utterance.onend = () => btn.classList.remove('ring-4', 'ring-red-300');
+      }
+      window.speechSynthesis.speak(utterance);
+      showToast('جاري قراءة نص الاستماع باللغة الإنجليزية... 🎧');
+    }
+
+    function stopListeningScript() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    }
+
+    function toggleScriptVisibility() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.scriptVisible = !state.scriptVisible;
+      const box = document.getElementById('listening-script-box');
+      const label = document.getElementById('script-toggle-label');
+      if (state.scriptVisible) {
+        box.classList.remove('hidden');
+        label.textContent = 'إخفاء نص الاستماع';
+      } else {
+        box.classList.add('hidden');
+        label.textContent = 'إظهار نص الاستماع (للمعلم / ولي الأمر)';
+      }
+    }
+
+    // =========================================================================
+    // 4. SCORE & PROGRESS CALCULATION
+    // =========================================================================
+    function getExamEarnedScore(examId) {
+      const state = getExamState(examId);
+      return Object.values(state.scoreMap).reduce((sum, val) => sum + (val || 0), 0);
+    }
+
+    function getExamAttemptedCount(examId) {
+      const state = getExamState(examId);
+      return Object.keys(state.scoreMap).length;
+    }
+
+    function updateHeaderScoreAndProgress() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const earned = getExamEarnedScore(exam.id);
+      const attempted = getExamAttemptedCount(exam.id);
+      const totalItems = 25; // 4+6+4+2+3+4+2+1 = 26 trackable keys
+
+      document.getElementById('live-score').textContent = earned;
+      document.getElementById('total-possible').textContent = TOTAL_POINTS_PER_EXAM;
+
+      const pct = Math.min(100, Math.round((attempted / 26) * 100));
+      document.getElementById('exam-progress-bar').style.width = pct + '%';
+
+      renderExamSelectorGrid();
+    }
+
+    // =========================================================================
+    // 5. EXAM SELECTOR BAR & NAVIGATION
+    // =========================================================================
+    function renderExamSelectorGrid() {
+      const grid = document.getElementById('exam-selector-grid');
+      grid.innerHTML = EXAMS_DATA.map((ex, idx) => {
+        const isActive = idx === currentExamIndex;
+        const earned = getExamEarnedScore(ex.id);
+        const attempted = getExamAttemptedCount(ex.id);
+        const hasProgress = attempted > 0;
+
+        let baseClasses = isActive
+          ? 'bg-[#0B1E40] text-white border-[#C8102E] ring-2 ring-[#C8102E]/40 shadow-md'
+          : 'bg-[#F8FAFC] hover:bg-slate-100 text-[#0B1E40] border-slate-200';
+
+        const unitTag = ex.isUnitTest
+          ? `<span class="text-[10px] font-bold ${isActive ? 'text-amber-300' : 'text-[#C8102E]'}">${ex.id === 5 ? 'Units 5&6' : 'Unit ' + ex.id}</span>`
+          : `<span class="text-[10px] font-bold ${isActive ? 'text-slate-300' : 'text-slate-500'}">عام</span>`;
+
+        const statusBadge = hasProgress
+          ? `<span class="text-[10px] font-black px-1.5 py-0.2 rounded-full ${earned >= 24 ? 'bg-green-500 text-white' : 'bg-amber-400 text-[#0B1E40]'} en-box">${earned}/30</span>`
+          : '';
+
+        return `
+          <button onclick="selectExam(${idx})" class="flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition cursor-pointer ${baseClasses}">
+            <div class="flex items-center justify-between w-full gap-1">
+              <span class="text-xs font-black en-box">Test ${ex.id}</span>
+              ${statusBadge || unitTag}
+            </div>
+            <span class="text-[11px] font-bold truncate w-full text-right mt-0.5 ${isActive ? 'text-slate-200' : 'text-slate-600'}">
+              ${ex.isUnitTest ? (ex.id === 5 ? 'اختبار وحدتي 5 و 6' : 'اختبار الوحدة ' + ex.id) : 'نموذج عام #' + ex.id}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('btn-prev-exam').disabled = currentExamIndex === 0;
+      document.getElementById('btn-next-exam').disabled = currentExamIndex === EXAMS_DATA.length - 1;
+    }
+
+    function selectExam(idx) {
+      stopListeningScript();
+      currentExamIndex = idx;
+      renderCurrentExam();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function navigateExam(delta) {
+      const nextIdx = currentExamIndex + delta;
+      if (nextIdx >= 0 && nextIdx < EXAMS_DATA.length) {
+        selectExam(nextIdx);
+      }
+    }
+
+    function resetCurrentExam() {
+      stopListeningScript();
+      const exam = EXAMS_DATA[currentExamIndex];
+      delete examStates[exam.id];
+      renderCurrentExam();
+      showToast(`تمت إعادة تعيين ${exam.title} بنجاح 🔄`);
+    }
+
+    // =========================================================================
+    // 6. HELPER UTILITIES
+    // =========================================================================
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function getOrderArray(length, seedKey) {
+      const arr = Array.from({ length }, (_, i) => i);
+      if (!shuffleEnabled) return arr;
+      // Deterministic Fisher-Yates shuffle per seedKey
+      let seed = seedKey.split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+      for (let i = arr.length - 1; i > 0; i--) {
+        seed = (seed * 9301 + 49297) % 233280;
+        const j = Math.floor((seed / 233280) * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    // =========================================================================
+    // 7. RENDERING ALL 7 SECTIONS OF THE ACTIVE EXAM
+    // =========================================================================
+    function renderCurrentExam() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+
+      // Update Banner
+      document.getElementById('exam-badge-type').textContent = exam.isUnitTest ? 'اختبار وحدة دراسية' : 'نموذج اختبار عام شامل';
+      document.getElementById('exam-main-title').textContent = `${exam.title} — ${exam.subtitle}`;
+
+      const container = document.getElementById('questions-container');
+      container.innerHTML = `
+        ${renderQ1Listen(exam, state)}
+        ${renderQ2MCQ(exam, state)}
+        ${renderQ3Complete(exam, state)}
+        ${renderQ4Passage(exam, state)}
+        ${renderQ5CorrectForm(exam, state)}
+        ${renderQ6Punctuate(exam, state)}
+        ${renderQ7Paragraph(exam, state)}
+      `;
+
+      updateHeaderScoreAndProgress();
+    }
+
+    // ---------------- Q1: LISTEN & WRITE T / F ----------------
+    function renderQ1Listen(exam, state) {
+      const itemsHTML = exam.listen.items.map((item, idx) => {
+        const userAns = state.listenAnswers[idx]; // true, false, or undefined
+        const isAnswered = userAns !== undefined;
+        const isCorrect = isAnswered && userAns === item.ans;
+
+        let cardBorder = 'border-slate-200 bg-white';
+        let feedbackBadge = '';
+        if (isAnswered) {
+          if (isCorrect) {
+            cardBorder = 'border-[#16A34A] bg-[#DCFCE7]/60';
+            feedbackBadge = `<span class="text-xs font-extrabold text-[#16A34A] bg-white px-2.5 py-1 rounded-full border border-[#16A34A]">✔ أحسنت! إجابة صحيحة</span>`;
+          } else {
+            cardBorder = 'border-[#DC2626] bg-[#FEE2E2]/60';
+            feedbackBadge = `
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-extrabold text-[#DC2626] bg-white px-2.5 py-1 rounded-full border border-[#DC2626]">✘ حاول مرة أخرى (الصحيح: ${item.ans ? 'True' : 'False'})</span>
+                <button onclick="retryListen(${idx})" class="text-xs font-bold underline text-[#0B1E40] hover:text-[#C8102E]">إعادة المحاولة</button>
+              </div>
+            `;
+          }
+        }
+
+        const tBtnClass = userAns === true
+          ? (item.ans === true ? 'bg-[#16A34A] text-white border-[#16A34A]' : 'bg-[#DC2626] text-white border-[#DC2626]')
+          : 'bg-slate-50 hover:bg-blue-50 text-[#0B1E40] border-slate-300';
+
+        const fBtnClass = userAns === false
+          ? (item.ans === false ? 'bg-[#16A34A] text-white border-[#16A34A]' : 'bg-[#DC2626] text-white border-[#DC2626]')
+          : 'bg-slate-50 hover:bg-red-50 text-[#0B1E40] border-slate-300';
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition ${cardBorder} flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1.5 flex-1">
+              <div class="en-box font-semibold text-slate-800 text-base">
+                <span class="inline-block w-6 h-6 rounded-full bg-[#0B1E40] text-white text-xs font-bold text-center leading-6 mr-2">${idx + 1}</span>
+                ${escapeHTML(item.q)}
+              </div>
+              ${feedbackBadge}
+            </div>
+            <div class="flex items-center gap-2.5 self-end sm:self-center en-box">
+              <button onclick="answerListen(${idx}, true)" class="px-4 py-2 rounded-xl border-2 font-extrabold text-sm transition active:scale-95 ${tBtnClass}">
+                (T) True
+              </button>
+              <button onclick="answerListen(${idx}, false)" class="px-4 py-2 rounded-xl border-2 font-extrabold text-sm transition active:scale-95 ${fBtnClass}">
+                (F) False
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
+            <div>
+              <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال الأول • 4 درجات</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">1. Listen and write (T) True or (F) False:</h3>
+              <p class="text-xs text-slate-500">اضغط على زر الاستماع لسماع الفقرة باللغة الإنجليزية ثم اختر True أو False.</p>
+            </div>
+
+            <div class="flex items-center gap-2 flex-wrap">
+              <button id="btn-speak-audio" onclick="speakListeningScript()" class="flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#C8102E] hover:bg-[#9F0B23] text-white font-extrabold text-sm shadow-sm transition active:scale-95">
+                <span>🎧</span>
+                <span>استمع للنص (Listen)</span>
+              </button>
+              <button onclick="toggleScriptVisibility()" class="px-3.5 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-xs border border-slate-200 transition">
+                <span id="script-toggle-label">${state.scriptVisible ? 'إخفاء نص الاستماع' : 'إظهار نص الاستماع (للمعلم / ولي الأمر)'}</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="listening-script-box" class="${state.scriptVisible ? '' : 'hidden'} bg-amber-50/80 border-2 border-amber-200 rounded-2xl p-4">
+            <p class="text-xs font-extrabold text-amber-800 mb-1">📜 نص الاستماع (Listening Script):</p>
+            <p class="en-box text-sm sm:text-base font-medium text-slate-800 leading-relaxed">${escapeHTML(exam.listen.script)}</p>
+          </div>
+
+          <div class="space-y-3">
+            ${itemsHTML}
+          </div>
+        </section>
+      `;
+    }
+
+    function answerListen(idx, val) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.listenAnswers[idx] = val;
+      const isCorrect = val === exam.listen.items[idx].ans;
+      state.scoreMap[`q1_${idx}`] = isCorrect ? 1 : 0;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function retryListen(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      delete state.listenAnswers[idx];
+      delete state.scoreMap[`q1_${idx}`];
+      renderCurrentExam();
+    }
+
+    // ---------------- Q2: CHOOSE THE CORRECT ANSWER (6 MCQs) ----------------
+    function renderQ2MCQ(exam, state) {
+      const qOrder = getOrderArray(exam.mcq.length, `q2_${exam.id}`);
+      const letters = ['a', 'b', 'c', 'd'];
+
+      const cardsHTML = qOrder.map((qIdx, displayNum) => {
+        const item = exam.mcq[qIdx];
+        const chosenOpt = state.mcqAnswers[qIdx];
+        const isAnswered = chosenOpt !== undefined;
+        const isCorrect = isAnswered && chosenOpt === item.ans;
+
+        let wrapperClass = 'border-slate-200 bg-white';
+        let statusLine = '';
+        if (isAnswered) {
+          if (isCorrect) {
+            wrapperClass = 'border-[#16A34A] bg-[#DCFCE7]/50';
+            statusLine = `<div class="mt-2 text-xs font-extrabold text-[#16A34A]">✔ أحسنت! إجابة صحيحة</div>`;
+          } else {
+            wrapperClass = 'border-[#DC2626] bg-[#FEE2E2]/50';
+            statusLine = `
+              <div class="mt-2 flex items-center justify-between flex-wrap gap-2">
+                <span class="text-xs font-extrabold text-[#DC2626]">✘ حاول مرة أخرى — الإجابة الصحيحة: (${letters[item.ans]}) ${escapeHTML(item.opts[item.ans])}</span>
+                <button onclick="retryMCQ(${qIdx})" class="text-xs font-bold underline text-[#0B1E40] hover:text-[#C8102E]">إعادة المحاولة</button>
+              </div>
+            `;
+          }
+        }
+
+        const optionsHTML = item.opts.map((optText, oIdx) => {
+          let optBtnStyle = 'bg-[#F8FAFC] hover:bg-blue-50/70 border-slate-200 text-slate-800';
+          if (isAnswered) {
+            if (oIdx === item.ans) {
+              optBtnStyle = 'bg-[#16A34A] text-white border-[#16A34A] font-bold shadow-xs';
+            } else if (oIdx === chosenOpt && oIdx !== item.ans) {
+              optBtnStyle = 'bg-[#DC2626] text-white border-[#DC2626] font-bold';
+            } else {
+              optBtnStyle = 'bg-slate-50 border-slate-200 text-slate-400 opacity-75';
+            }
+          }
+
+          return `
+            <button onclick="answerMCQ(${qIdx}, ${oIdx})" class="w-full text-left p-3 rounded-xl border-2 transition active:scale-[0.99] flex items-center gap-2.5 en-box ${optBtnStyle}">
+              <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs font-extrabold border ${isAnswered && (oIdx === item.ans || oIdx === chosenOpt) ? 'border-white/50 bg-black/15 text-white' : 'border-slate-300 bg-white text-[#0B1E40]'}">
+                ${letters[oIdx]}
+              </span>
+              <span class="text-sm sm:text-base font-medium">${escapeHTML(optText)}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition ${wrapperClass}">
+            <div class="en-box font-bold text-[#0B1E40] text-base mb-3">
+              <span class="inline-block w-6 h-6 rounded-full bg-[#0B1E40] text-white text-xs font-bold text-center leading-6 mr-2">${displayNum + 1}</span>
+              ${escapeHTML(item.q)}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${optionsHTML}
+            </div>
+            ${statusLine}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال الثاني • 6 درجات</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">2. Choose the correct answer from a, b, c or d:</h3>
+          </div>
+          <div class="space-y-4">
+            ${cardsHTML}
+          </div>
+        </section>
+      `;
+    }
+
+    function answerMCQ(qIdx, oIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.mcqAnswers[qIdx] = oIdx;
+      const isCorrect = oIdx === exam.mcq[qIdx].ans;
+      state.scoreMap[`q2_${qIdx}`] = isCorrect ? 1 : 0;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function retryMCQ(qIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      delete state.mcqAnswers[qIdx];
+      delete state.scoreMap[`q2_${qIdx}`];
+      renderCurrentExam();
+    }
+
+    // ---------------- Q3: READ AND COMPLETE WITH WORDS IN THE BOX ----------------
+    function renderQ3Complete(exam, state) {
+      const usedWords = state.completeSlots.filter(Boolean);
+
+      const wordChipsHTML = exam.complete.box.map((word) => {
+        const isUsed = usedWords.includes(word);
+        return `
+          <button
+            onclick="placeWordInSlot('${escapeHTML(word).replace(/'/g, "\\'")}')"
+            ${isUsed ? 'disabled' : ''}
+            class="px-4 py-2 rounded-xl font-bold text-sm sm:text-base border-2 transition en-box ${
+              isUsed
+                ? 'bg-slate-100 text-slate-400 border-slate-200 line-through cursor-not-allowed'
+                : 'bg-white hover:bg-[#0B1E40] hover:text-white text-[#0B1E40] border-[#0B1E40] shadow-xs active:scale-95 cursor-pointer'
+            }">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join('');
+
+      // Build paragraph with 4 interactive slots
+      let paragraphHTML = '';
+      for (let i = 0; i < 4; i++) {
+        paragraphHTML += escapeHTML(exam.complete.textParts[i]);
+        const val = state.completeSlots[i];
+        const isActive = state.activeSlot === i;
+        let slotStyle = 'bg-slate-100 border-dashed border-slate-400 text-slate-500';
+        if (state.completeChecked) {
+          const isRight = val && val.toLowerCase() === exam.complete.answers[i].toLowerCase();
+          slotStyle = isRight
+            ? 'bg-[#DCFCE7] border-solid border-[#16A34A] text-[#16A34A] font-extrabold'
+            : 'bg-[#FEE2E2] border-solid border-[#DC2626] text-[#DC2626] font-extrabold';
+        } else if (val) {
+          slotStyle = 'bg-blue-50 border-solid border-[#0B1E40] text-[#0B1E40] font-bold';
+        } else if (isActive) {
+          slotStyle = 'bg-amber-50 border-solid border-[#C8102E] text-[#C8102E] ring-2 ring-[#C8102E]/30';
+        }
+
+        paragraphHTML += `
+          <button onclick="handleSlotClick(${i})" title="اضغط لتحديد الفراغ أو إزالة الكلمة" class="inline-flex items-center justify-center min-w-[110px] px-3 py-1 mx-1 my-0.5 rounded-xl border-2 text-sm sm:text-base transition en-box ${slotStyle}">
+            <span class="text-xs opacity-60 mr-1">[${i + 1}]</span> ${val ? escapeHTML(val) : '_____'}
+          </button>
+        `;
+      }
+      paragraphHTML += escapeHTML(exam.complete.textParts[4] || '');
+
+      let feedbackHTML = '';
+      if (state.completeChecked) {
+        const correctCount = exam.complete.answers.reduce((acc, ans, i) => {
+          return acc + (state.completeSlots[i] && state.completeSlots[i].toLowerCase() === ans.toLowerCase() ? 1 : 0);
+        }, 0);
+
+        if (correctCount === 4) {
+          feedbackHTML = `<div class="p-3 rounded-2xl bg-[#DCFCE7] border border-[#16A34A] text-[#16A34A] text-xs sm:text-sm font-extrabold">✔ رائع! جميع الكلمات الأربعة في أماكنها الصحيحة (4/4).</div>`;
+        } else {
+          feedbackHTML = `
+            <div class="p-3.5 rounded-2xl bg-[#FEE2E2] border border-[#DC2626] text-[#DC2626] text-xs sm:text-sm font-bold space-y-1.5">
+              <div>✘ حصلت على ${correctCount} من 4. الإجابات الصحيحة بالترتيب:</div>
+              <div class="en-box font-extrabold text-[#0B1E40]">
+                [1] ${exam.complete.answers[0]} &nbsp;|&nbsp; [2] ${exam.complete.answers[1]} &nbsp;|&nbsp; [3] ${exam.complete.answers[2]} &nbsp;|&nbsp; [4] ${exam.complete.answers[3]}
+              </div>
+              <button onclick="resetCompleteQuestion()" class="mt-1 px-3 py-1 rounded-lg bg-white text-[#0B1E40] border border-slate-300 text-xs font-extrabold hover:bg-slate-100">إعادة المحاولة</button>
+            </div>
+          `;
+        }
+      }
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال الثالث • 4 درجات</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">3. Read and complete the text with the words in the box:</h3>
+            <p class="text-xs text-slate-500">اضغط على الكلمة من الصندوق لوضعها في الفراغ المحدد، أو اضغط على الفراغ لإزالة الكلمة.</p>
+          </div>
+
+          <!-- Word Bank -->
+          <div class="bg-[#F8FAFC] p-3.5 rounded-2xl border-2 border-[#0B1E40]/15 flex flex-wrap items-center justify-center gap-2.5 en-box">
+            ${wordChipsHTML}
+          </div>
+
+          <!-- Passage with Interactive Slots -->
+          <div class="en-box bg-slate-50/70 p-4 sm:p-5 rounded-2xl border border-slate-200 text-base sm:text-lg leading-loose text-slate-800">
+            ${paragraphHTML}
+          </div>
+
+          ${feedbackHTML}
+
+          <div class="flex items-center gap-3">
+            <button onclick="checkCompleteAnswers()" class="px-5 py-2.5 rounded-2xl bg-[#0B1E40] hover:bg-[#163263] text-white font-extrabold text-sm shadow-xs transition active:scale-95">
+              ✔ تحقق من الإجابة (Check)
+            </button>
+            <button onclick="resetCompleteQuestion()" class="px-4 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm transition">
+              مسح الفراغات
+            </button>
+          </div>
+        </section>
+      `;
+    }
+
+    function placeWordInSlot(word) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.completeChecked = false;
+      state.completeSlots[state.activeSlot] = word;
+      // Advance activeSlot to next empty slot if available
+      const nextEmpty = state.completeSlots.findIndex(s => s === null);
+      if (nextEmpty !== -1) {
+        state.activeSlot = nextEmpty;
+      }
+      renderCurrentExam();
+    }
+
+    function handleSlotClick(slotIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.completeChecked = false;
+      if (state.completeSlots[slotIdx]) {
+        state.completeSlots[slotIdx] = null;
+      }
+      state.activeSlot = slotIdx;
+      renderCurrentExam();
+    }
+
+    function checkCompleteAnswers() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      if (state.completeSlots.some(s => !s)) {
+        showToast('يرجى ملء جميع الفراغات الأربعة أولاً قبل التحقق!');
+        return;
+      }
+      state.completeChecked = true;
+      let correctCount = 0;
+      exam.complete.answers.forEach((ans, i) => {
+        const isRight = state.completeSlots[i] && state.completeSlots[i].toLowerCase() === ans.toLowerCase();
+        state.scoreMap[`q3_${i}`] = isRight ? 1 : 0;
+        if (isRight) correctCount++;
+      });
+      playTone(correctCount === 4 ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function resetCompleteQuestion() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.completeSlots = [null, null, null, null];
+      state.activeSlot = 0;
+      state.completeChecked = false;
+      for (let i = 0; i < 4; i++) delete state.scoreMap[`q3_${i}`];
+      renderCurrentExam();
+    }
+
+    // ---------------- Q4: READING COMPREHENSION PASSAGE ----------------
+    function renderQ4Passage(exam, state) {
+      const letters = ['a', 'b', 'c', 'd'];
+
+      // Part A: 2 MCQs
+      const partAHTML = exam.passage.mcqs.map((item, qIdx) => {
+        const chosen = state.passageMcq[qIdx];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = isAnswered && chosen === item.ans;
+
+        let boxClass = 'border-slate-200 bg-white';
+        let msg = '';
+        if (isAnswered) {
+          if (isCorrect) {
+            boxClass = 'border-[#16A34A] bg-[#DCFCE7]/50';
+            msg = `<div class="mt-2 text-xs font-extrabold text-[#16A34A]">✔ أحسنت! إجابة صحيحة</div>`;
+          } else {
+            boxClass = 'border-[#DC2626] bg-[#FEE2E2]/50';
+            msg = `
+              <div class="mt-2 flex items-center justify-between flex-wrap gap-2">
+                <span class="text-xs font-extrabold text-[#DC2626]">✘ الإجابة الصحيحة: (${letters[item.ans]}) ${escapeHTML(item.opts[item.ans])}</span>
+                <button onclick="retryPassageMCQ(${qIdx})" class="text-xs font-bold underline text-[#0B1E40]">إعادة المحاولة</button>
+              </div>
+            `;
+          }
+        }
+
+        const optsHTML = item.opts.map((opt, oIdx) => {
+          let style = 'bg-[#F8FAFC] hover:bg-blue-50 border-slate-200 text-slate-800';
+          if (isAnswered) {
+            if (oIdx === item.ans) style = 'bg-[#16A34A] text-white border-[#16A34A] font-bold';
+            else if (oIdx === chosen) style = 'bg-[#DC2626] text-white border-[#DC2626] font-bold';
+            else style = 'bg-slate-50 border-slate-200 text-slate-400';
+          }
+          return `
+            <button onclick="answerPassageMCQ(${qIdx}, ${oIdx})" class="w-full text-left p-2.5 rounded-xl border-2 text-sm transition flex items-center gap-2 en-box ${style}">
+              <span class="font-extrabold">${letters[oIdx]}.</span>
+              <span>${escapeHTML(opt)}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 ${boxClass}">
+            <div class="en-box font-bold text-[#0B1E40] text-sm sm:text-base mb-2.5">${qIdx + 1}. ${escapeHTML(item.q)}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${optsHTML}</div>
+            ${msg}
+          </div>
+        `;
+      }).join('');
+
+      // Part B: 3 Open-Ended Questions
+      const partBHTML = exam.passage.open.map((item, idx) => {
+        const revealed = !!state.openRevealed[idx];
+        const scored = state.scoreMap[`q4b_${idx}`] === 1;
+
+        return `
+          <div class="p-4 rounded-2xl border-2 ${scored ? 'border-[#16A34A] bg-[#DCFCE7]/30' : 'border-slate-200 bg-slate-50/60'} space-y-2.5">
+            <div class="en-box font-bold text-[#0B1E40] text-sm sm:text-base">${idx + 3}. ${escapeHTML(item.q)}</div>
+            <input type="text" placeholder="Type your answer in English here..." class="w-full p-3 rounded-xl border-2 border-slate-300 focus:border-[#0B1E40] focus:outline-none bg-white text-sm en-box" />
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <button onclick="revealOpenAnswer(${idx})" class="px-3.5 py-1.5 rounded-xl bg-[#0B1E40] hover:bg-[#163263] text-white font-bold text-xs transition">
+                ${revealed ? 'إخفاء الإجابة النموذجية' : '💡 إظهار الإجابة النموذجية واحتساب الدرجة'}
+              </button>
+              ${scored ? '<span class="text-xs font-extrabold text-[#16A34A]">✔ تم احتساب الدرجة (+1)</span>' : ''}
+            </div>
+            ${revealed ? `
+              <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 en-box text-sm text-emerald-950 font-semibold">
+                <span class="font-extrabold text-emerald-700">Model Answer:</span> ${escapeHTML(item.model)}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال الرابع • 5 درجات</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">4. Read the text and answer the questions:</h3>
+          </div>
+
+          <!-- Styled Reading Passage Card -->
+          <div class="bg-gradient-to-br from-slate-50 to-blue-50/40 p-5 rounded-2xl border-2 border-[#0B1E40]/15 en-box">
+            <p class="text-base sm:text-[17px] text-slate-800 leading-relaxed font-medium">${escapeHTML(exam.passage.text)}</p>
+          </div>
+
+          <!-- Part A -->
+          <div class="space-y-3">
+            <h4 class="en-box font-extrabold text-sm text-[#C8102E]">A. Choose the correct answer from a, b, c or d:</h4>
+            ${partAHTML}
+          </div>
+
+          <!-- Part B -->
+          <div class="space-y-3 pt-2">
+            <h4 class="en-box font-extrabold text-sm text-[#C8102E]">B. Answer the following questions:</h4>
+            ${partBHTML}
+          </div>
+        </section>
+      `;
+    }
+
+    function answerPassageMCQ(qIdx, oIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.passageMcq[qIdx] = oIdx;
+      const isCorrect = oIdx === exam.passage.mcqs[qIdx].ans;
+      state.scoreMap[`q4a_${qIdx}`] = isCorrect ? 1 : 0;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function retryPassageMCQ(qIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      delete state.passageMcq[qIdx];
+      delete state.scoreMap[`q4a_${qIdx}`];
+      renderCurrentExam();
+    }
+
+    function revealOpenAnswer(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.openRevealed[idx] = !state.openRevealed[idx];
+      if (state.openRevealed[idx]) {
+        state.scoreMap[`q4b_${idx}`] = 1;
+        playTone('correct');
+      }
+      renderCurrentExam();
+    }
+
+    // ---------------- Q5: CORRECT FORM OF WORD(S) BETWEEN BRACKETS ----------------
+    function renderQ5CorrectForm(exam, state) {
+      const itemsHTML = exam.correctForm.map((item, idx) => {
+        const status = state.formStatus[idx]; // { val, correct }
+        let borderClass = 'border-slate-200 bg-white';
+        let feedbackHTML = '';
+
+        if (status) {
+          if (status.correct) {
+            borderClass = 'border-[#16A34A] bg-[#DCFCE7]/50';
+            feedbackHTML = `<div class="text-xs font-extrabold text-[#16A34A]">✔ أحسنت! إجابة صحيحة (${escapeHTML(item.ans[0])})</div>`;
+          } else {
+            borderClass = 'border-[#DC2626] bg-[#FEE2E2]/50';
+            feedbackHTML = `
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <span class="text-xs font-extrabold text-[#DC2626]">✘ حاول مرة أخرى — الإجابة الصحيحة: <span class="en-box underline">${escapeHTML(item.ans[0])}</span></span>
+                <button onclick="retryFormItem(${idx})" class="text-xs font-bold underline text-[#0B1E40]">إعادة المحاولة</button>
+              </div>
+            `;
+          }
+        }
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition ${borderClass} space-y-2.5">
+            <div class="en-box text-base font-semibold text-slate-800">
+              <span class="inline-block w-6 h-6 rounded-full bg-[#0B1E40] text-white text-xs font-bold text-center leading-6 mr-2">${idx + 1}</span>
+              ${escapeHTML(item.pre)}<span class="px-2 py-0.5 mx-1 rounded-lg bg-red-100 text-[#C8102E] font-extrabold border border-red-200">(${escapeHTML(item.bracket)})</span>${escapeHTML(item.post)}
+            </div>
+
+            <div class="flex items-center gap-2">
+              <input
+                id="form-input-${idx}"
+                type="text"
+                value="${status ? escapeHTML(status.val) : ''}"
+                onkeydown="if(event.key==='Enter') checkFormItem(${idx})"
+                placeholder="اكتب الكلمة الصحيحة هنا..."
+                class="flex-1 p-2.5 rounded-xl border-2 border-slate-300 focus:border-[#0B1E40] focus:outline-none bg-white font-bold text-sm sm:text-base en-box"
+              />
+              <button onclick="checkFormItem(${idx})" class="px-4 py-2.5 rounded-xl bg-[#0B1E40] hover:bg-[#163263] text-white font-extrabold text-xs sm:text-sm transition active:scale-95">
+                تحقق
+              </button>
+            </div>
+            ${feedbackHTML}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال الخامس • 4 درجات</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">5. Read and write the correct form of the word(s) between brackets:</h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            ${itemsHTML}
+          </div>
+        </section>
+      `;
+    }
+
+    function checkFormItem(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      const inputEl = document.getElementById(`form-input-${idx}`);
+      const val = (inputEl ? inputEl.value : '').trim();
+      if (!val) {
+        showToast('اكتب إجابتك أولاً في المربع!');
+        return;
+      }
+      const accepted = exam.correctForm[idx].ans.map(a => a.toLowerCase().trim());
+      const isCorrect = accepted.includes(val.toLowerCase());
+      state.formStatus[idx] = { val, correct: isCorrect };
+      state.scoreMap[`q5_${idx}`] = isCorrect ? 1 : 0;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function retryFormItem(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      delete state.formStatus[idx];
+      delete state.scoreMap[`q5_${idx}`];
+      renderCurrentExam();
+    }
+
+    // ---------------- Q6: PUNCTUATE THE FOLLOWING ----------------
+    function renderQ6Punctuate(exam, state) {
+      const itemsHTML = exam.punctuate.map((item, idx) => {
+        const status = state.punctStatus[idx];
+        let borderClass = 'border-slate-200 bg-white';
+        let feedbackHTML = '';
+
+        if (status) {
+          if (status.correct) {
+            borderClass = 'border-[#16A34A] bg-[#DCFCE7]/50';
+            feedbackHTML = `<div class="text-xs font-extrabold text-[#16A34A]">✔ ممتاز! علامات الترقيم صحيحة تماماً.</div>`;
+          } else {
+            borderClass = 'border-[#DC2626] bg-[#FEE2E2]/50';
+            feedbackHTML = `
+              <div class="space-y-1">
+                <div class="text-xs font-extrabold text-[#DC2626]">✘ راجع الحروف الكبيرة (Capital Letters) وعلامة الترقيم في النهاية (. أو ?):</div>
+                <div class="en-box text-sm font-extrabold text-[#0B1E40] bg-white px-3 py-1.5 rounded-lg border border-slate-200">${escapeHTML(item.ans)}</div>
+                <button onclick="retryPunctItem(${idx})" class="text-xs font-bold underline text-[#0B1E40]">إعادة المحاولة</button>
+              </div>
+            `;
+          }
+        }
+
+        const currentInputVal = status ? status.val : item.raw;
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition ${borderClass} space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-500">الجملة رقم ${idx + 1} (عدّل الحروف الكبيرة وأضف النقطة أو علامة الاستفهام):</span>
+            </div>
+            <div class="en-box text-sm text-slate-500 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200">
+              Original: <span class="font-semibold text-slate-700">${escapeHTML(item.raw)}</span>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+              <input
+                id="punct-input-${idx}"
+                type="text"
+                value="${escapeHTML(currentInputVal)}"
+                onkeydown="if(event.key==='Enter') checkPunctItem(${idx})"
+                class="flex-1 p-3 rounded-xl border-2 border-slate-300 focus:border-[#0B1E40] focus:outline-none bg-white font-bold text-base en-box"
+              />
+              <button onclick="checkPunctItem(${idx})" class="px-5 py-3 rounded-xl bg-[#0B1E40] hover:bg-[#163263] text-white font-extrabold text-sm transition active:scale-95">
+                تحقق
+              </button>
+            </div>
+            ${feedbackHTML}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال السادس • درجتان</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">6. Punctuate the following:</h3>
+          </div>
+          <div class="space-y-3.5">
+            ${itemsHTML}
+          </div>
+        </section>
+      `;
+    }
+
+    function checkPunctItem(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      const inputEl = document.getElementById(`punct-input-${idx}`);
+      const val = (inputEl ? inputEl.value : '').trim().replace(/\s+/g, ' ');
+      const expected = exam.punctuate[idx].ans.trim();
+      const isCorrect = val === expected;
+      state.punctStatus[idx] = { val, correct: isCorrect };
+      state.scoreMap[`q6_${idx}`] = isCorrect ? 1 : 0;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderCurrentExam();
+    }
+
+    function retryPunctItem(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      delete state.punctStatus[idx];
+      delete state.scoreMap[`q6_${idx}`];
+      renderCurrentExam();
+    }
+
+    // ---------------- Q7: WRITE A PARAGRAPH OF FOUR (4) SENTENCES ----------------
+    function renderQ7Paragraph(exam, state) {
+      const wordsHTML = exam.paragraph.words.map(w => `
+        <span class="px-3 py-1 rounded-full bg-blue-50 text-[#0B1E40] border border-blue-200 font-bold text-xs sm:text-sm en-box">${escapeHTML(w)}</span>
+      `).join('');
+
+      const isScored = state.scoreMap['q7'] === 5;
+
+      return `
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-extrabold text-[#C8102E] bg-red-50 px-3 py-1 rounded-full">السؤال السابع • 5 درجات</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#0B1E40] mt-1.5 en-box">7. Write a paragraph of FOUR (4) sentences using the words below:</h3>
+          </div>
+
+          <div class="bg-[#F8FAFC] p-4 rounded-2xl border-2 border-[#0B1E40]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-slate-500 block">موضوع الفقرة (Topic):</span>
+              <h4 class="text-lg font-black text-[#C8102E] en-box">"${escapeHTML(exam.paragraph.topic)}"</h4>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-xs font-bold text-slate-600">الكلمات المساعدة:</span>
+              ${wordsHTML}
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <textarea
+              id="para-textarea"
+              rows="4"
+              oninput="updateParagraphStats(this.value)"
+              placeholder="Write 4 complete sentences using the guiding words..."
+              class="w-full p-4 rounded-2xl border-2 border-slate-300 focus:border-[#0B1E40] focus:outline-none bg-white text-base leading-relaxed en-box"
+            ></textarea>
+            <div class="flex items-center justify-between text-xs font-bold text-slate-500 px-1">
+              <span id="para-stats">عدد الكلمات: 0 | عدد الجمل التقريبي: 0 / 4</span>
+              ${isScored ? '<span class="text-[#16A34A] font-extrabold">✔ تم تقييم الفقرة (+5 درجات)</span>' : ''}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button onclick="toggleModelParagraph()" class="px-5 py-2.5 rounded-2xl bg-[#0B1E40] hover:bg-[#163263] text-white font-extrabold text-sm shadow-xs transition active:scale-95">
+              ${state.paraRevealed ? 'إخفاء النموذج المقترح' : '✨ عرض نموذج مقترح واحتساب الدرجة (5 درجات)'}
+            </button>
+          </div>
+
+          ${state.paraRevealed ? `
+            <div class="p-4 sm:p-5 rounded-2xl bg-emerald-50 border-2 border-emerald-300 space-y-1.5 animate-pop">
+              <div class="text-xs font-extrabold text-emerald-800">📝 الفقرة النموذجية المقترحة (4 جمل كاملة):</div>
+              <p class="en-box text-base font-semibold text-emerald-950 leading-relaxed">${escapeHTML(exam.paragraph.model)}</p>
+            </div>
+          ` : ''}
+        </section>
+      `;
+    }
+
+    function updateParagraphStats(text) {
+      const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+      const sentences = text.split(/[.!?]+/).filter(s => s.trim().length > 2).length;
+      const statsEl = document.getElementById('para-stats');
+      if (statsEl) {
+        statsEl.textContent = `عدد الكلمات: ${words} | عدد الجمل التقريبي: ${sentences} / 4`;
+      }
+    }
+
+    function toggleModelParagraph() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const state = getExamState(exam.id);
+      state.paraRevealed = !state.paraRevealed;
+      if (state.paraRevealed) {
+        state.scoreMap['q7'] = 5;
+        playTone('correct');
+      }
+      renderCurrentExam();
+    }
+
+    // =========================================================================
+    // 8. EXAM SUMMARY MODAL
+    // =========================================================================
+    function finishAndShowSummary() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const score = getExamEarnedScore(exam.id);
+      const pct = Math.round((score / TOTAL_POINTS_PER_EXAM) * 100);
+
+      document.getElementById('summary-exam-name').textContent = `${exam.title} (${exam.subtitle})`;
+      document.getElementById('modal-score').textContent = score;
+      document.getElementById('modal-total').textContent = TOTAL_POINTS_PER_EXAM;
+      document.getElementById('modal-percent').textContent = pct + '%';
+
+      let stars = '⭐';
+      let heading = 'استمر في التدريب!';
+      let msg = 'راجع الأسئلة التي أخطأت فيها وحاول مرة أخرى لتحقق الدرجة النهائية.';
+
+      if (pct >= 90) {
+        stars = '⭐⭐⭐';
+        heading = 'ممتاز يا بطل! أداء رائع 🌟';
+        msg = 'أنت مستعد تماماً لامتحان اللغة الإنجليزية! واصل التفوق مع منصة درس إنجليزي.';
+        playTone('correct');
+      } else if (pct >= 70) {
+        stars = '⭐⭐';
+        heading = 'جيد جداً! أحسنت 👏';
+        msg = 'نتيجة رائعة! يمكنك مراجعة الأخطاء البسيطة والانتقال للاختبار التالي.';
+        playTone('correct');
+      }
+
+      document.getElementById('summary-stars').textContent = stars;
+      document.getElementById('summary-heading').textContent = heading;
+      document.getElementById('summary-feedback-msg').textContent = msg;
+      document.getElementById('summary-modal').classList.remove('hidden');
+    }
+
+    function closeSummaryModal() {
+      document.getElementById('summary-modal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 9. INITIALIZE APPLICATION ON LOAD
+    // =========================================================================
+    window.onload = function () {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+      }
+      renderCurrentExam();
+    };
+  </script>
+</body>
+</html>

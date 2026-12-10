@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس إنجليزي | بنك اختبارات الصف الأول الإعدادي - الترم الأول (33 اختباراً)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo (Arabic) & Inter + Poppins (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1E40',
+              light: '#163264',
+              dark: '#061228'
+            },
+            crimson: {
+              DEFAULT: '#C8102E',
+              light: '#E61C3D',
+              dark: '#9E0B23'
+            },
+            offwhite: '#F8FAFC'
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    .en-text {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+      text-align: left;
+    }
+    .en-inline {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      unicode-bidi: embed;
+    }
+    /* Custom scrollbar for exam pill bar */
+    .no-scrollbar::-webkit-scrollbar {
+      height: 6px;
+    }
+    .no-scrollbar::-webkit-scrollbar-track {
+      background: #E2E8F0;
+      border-radius: 999px;
+    }
+    .no-scrollbar::-webkit-scrollbar-thumb {
+      background: #94A3B8;
+      border-radius: 999px;
+    }
+    .no-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #0B1E40;
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.95); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop {
+      animation: popIn 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-offwhite">
+
+  <!-- =========================================================
+       HEADER & BRAND IDENTITY (DARS ENGLISH / درس إنجليزي)
+  ========================================================== -->
+  <header class="bg-white border-b-4 border-crimson shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-col md:flex-row items-center justify-between gap-3">
+      <!-- Inline SVG Brand Logo -->
+      <div class="flex items-center gap-3">
+        <svg class="w-64 sm:w-72 h-auto select-none" viewBox="0 0 380 125" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار درس إنجليزي">
+          <!-- Speech Bubble Navy Outline & Fill -->
+          <rect x="14" y="12" width="235" height="62" rx="18" fill="#0B1E40" />
+          <path d="M52 74 L38 92 L74 74 Z" fill="#0B1E40" />
+          <!-- Inner White Card inside Speech Bubble -->
+          <rect x="20" y="17" width="223" height="52" rx="14" fill="#FFFFFF" />
+          <!-- Bold Red/Navy "ENGLISH" -->
+          <text x="34" y="50" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="31" letter-spacing="1.5">
+            <tspan fill="#C8102E">ENG</tspan><tspan fill="#0B1E40">LISH</tspan>
+          </text>
+          <!-- Red Underline & Three Dots -->
+          <rect x="34" y="56" width="142" height="4" rx="2" fill="#C8102E" />
+          <circle cx="186" cy="58" r="3" fill="#0B1E40" />
+          <circle cx="196" cy="58" r="3" fill="#C8102E" />
+          <circle cx="206" cy="58" r="3" fill="#0B1E40" />
+
+          <!-- Circular UK Union Jack Badge on Top-Right of Speech Bubble -->
+          <g transform="translate(232, 22)">
+            <circle cx="0" cy="0" r="19" fill="#FFFFFF" stroke="#0B1E40" stroke-width="2.5" />
+            <clipPath id="ukClip">
+              <circle cx="0" cy="0" r="16.5" />
+            </clipPath>
+            <g clip-path="url(#ukClip)">
+              <rect x="-18" y="-18" width="36" height="36" fill="#012169" />
+              <path d="M-18,-18 L18,18 M18,-18 L-18,18" stroke="#FFFFFF" stroke-width="6" />
+              <path d="M-18,-18 L18,18 M18,-18 L-18,18" stroke="#C8102E" stroke-width="3" />
+              <path d="M0,-18 V18 M-18,0 H18" stroke="#FFFFFF" stroke-width="8" />
+              <path d="M0,-18 V18 M-18,0 H18" stroke="#C8102E" stroke-width="4.5" />
+            </g>
+          </g>
+
+          <!-- Big Ben Tower Silhouette on the Right -->
+          <g transform="translate(274, 6)" fill="#0B1E40">
+            <!-- Spire -->
+            <polygon points="18,0 13,18 23,18" />
+            <rect x="12" y="18" width="12" height="6" rx="1" />
+            <!-- Clock Section -->
+            <rect x="9" y="24" width="18" height="22" rx="2" />
+            <circle cx="18" cy="35" r="6.5" fill="#FFFFFF" />
+            <circle cx="18" cy="35" r="5" fill="none" stroke="#C8102E" stroke-width="1.2" />
+            <path d="M18 35 V31.5 M18 35 H21" stroke="#0B1E40" stroke-width="1.3" stroke-linecap="round" />
+            <!-- Tower Shaft -->
+            <rect x="10" y="46" width="16" height="58" />
+            <line x1="14" y1="50" x2="14" y2="100" stroke="#FFFFFF" stroke-width="1.3" />
+            <line x1="18" y1="50" x2="18" y2="100" stroke="#FFFFFF" stroke-width="1.3" />
+            <line x1="22" y1="50" x2="22" y2="100" stroke="#FFFFFF" stroke-width="1.3" />
+            <!-- Base -->
+            <rect x="6" y="104" width="24" height="6" rx="1" />
+          </g>
+
+          <!-- Open Book Below Speech Bubble -->
+          <g transform="translate(26, 84)">
+            <path d="M0 10 Q16 3 32 10 L32 26 Q16 19 0 26 Z" fill="#0B1E40" />
+            <path d="M64 10 Q48 3 32 10 L32 26 Q48 19 64 26 Z" fill="#C8102E" />
+            <path d="M4 11 Q17 6 30 11" stroke="#FFFFFF" stroke-width="1.5" fill="none" />
+            <path d="M60 11 Q47 6 34 11" stroke="#FFFFFF" stroke-width="1.5" fill="none" />
+          </g>
+
+          <!-- Bold Arabic Title "درس إنجليزي" -->
+          <text x="206" y="102" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="900" font-size="22">
+            <tspan fill="#0B1E40">درس </tspan><tspan fill="#C8102E">إنجليزي</tspan>
+          </text>
+
+          <!-- Red YouTube Play Icon -->
+          <g transform="translate(320, 74)">
+            <rect x="0" y="0" width="38" height="26" rx="7" fill="#C8102E" />
+            <polygon points="15,7 15,19 26,13" fill="#FFFFFF" />
+          </g>
+
+          <!-- Tagline -->
+          <text x="190" y="120" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="700" font-size="11.5" fill="#0B1E40">
+            • تعلم الإنجليزية .. بثقة وسهولة •
+          </text>
+        </svg>
+      </div>
+
+      <!-- Grade & Curriculum Badge -->
+      <div class="text-center md:text-left">
+        <div class="inline-flex items-center gap-2 bg-navy text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold shadow">
+          <span class="w-2.5 h-2.5 rounded-full bg-crimson animate-pulse"></span>
+          <span>الصف الأول الإعدادي — الترم الأول 2026 / 2027</span>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 font-semibold mt-1.5">
+          بنك اختبارات كتاب المعاصر الشامل (<span class="text-crimson font-bold">33 نموذجاً</span> بالدرجات والتصحيح الفوري)
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       STICKY STATS & CONTROL BAR
+  ========================================================== -->
+  <div class="sticky top-0 z-40 bg-navy text-white shadow-lg border-b border-navy-light">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+        <!-- Current Exam Title -->
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="examBookBadge" class="bg-crimson text-white text-xs font-extrabold px-2.5 py-1 rounded-lg shrink-0">
+            كتاب المراجعة
+          </span>
+          <h1 id="currentExamTitle" class="text-sm sm:text-base font-extrabold truncate">
+            Sample Test 1 (Unit 1)
+          </h1>
+        </div>
+
+        <!-- Score, Progress & Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+          <!-- Live Score -->
+          <div class="bg-white/10 border border-white/20 px-3 py-1 rounded-xl flex items-center gap-2">
+            <span class="text-xs text-slate-200">الدرجة:</span>
+            <span id="liveScoreDisplay" class="font-english font-extrabold text-sm sm:text-base text-amber-300">0 / 30</span>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="hidden sm:flex items-center gap-2 bg-white/10 px-3 py-1.5 rounded-xl">
+            <span class="text-xs text-slate-200">الإنجاز:</span>
+            <div class="w-24 h-2.5 bg-slate-700 rounded-full overflow-hidden">
+              <div id="progressBarFill" class="h-full bg-emerald-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <span id="progressPercentText" class="font-english text-xs font-bold text-emerald-300">0%</span>
+          </div>
+
+          <!-- Sound Toggle -->
+          <button id="soundToggleBtn" onclick="toggleSound()" title="تفعيل/كتم المؤثرات الصوتية"
+            class="p-2 rounded-xl bg-white/10 hover:bg-white/20 transition text-xs sm:text-sm font-bold flex items-center gap-1">
+            <span id="soundIcon">🔊</span>
+            <span class="hidden md:inline">الصوت</span>
+          </button>
+
+          <!-- Reset Exam -->
+          <button onclick="openResetConfirm()"
+            class="px-3 py-1.5 rounded-xl bg-crimson hover:bg-crimson-light transition text-xs sm:text-sm font-bold flex items-center gap-1 shadow">
+            <span>🔄</span>
+            <span>إعادة الاختبار</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       EXAM NAVIGATION BAR (TABS + DROPDOWN + SCROLLABLE PILLS)
+  ========================================================== -->
+  <nav class="bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 space-y-3">
+      <!-- Filter Tabs & Quick Dropdown -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+          <button onclick="setBookFilter('all')" id="tab-all"
+            class="filter-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition bg-navy text-white shadow">
+            الكل (33 اختبار)
+          </button>
+          <button onclick="setBookFilter('book1')" id="tab-book1"
+            class="filter-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition text-slate-700 hover:bg-white">
+            المراجعة النهائية (21)
+          </button>
+          <button onclick="setBookFilter('book2')" id="tab-book2"
+            class="filter-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition text-slate-700 hover:bg-white">
+            اختبارات الوحدات (12)
+          </button>
+        </div>
+
+        <!-- Quick Jump Dropdown -->
+        <div class="flex items-center gap-2">
+          <label for="examDropdown" class="text-xs font-bold text-slate-600 shrink-0">انتقال سريع:</label>
+          <select id="examDropdown" onchange="selectExam(parseInt(this.value))"
+            class="bg-slate-50 border border-slate-300 text-navy text-xs sm:text-sm font-bold rounded-xl px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-navy w-full sm:w-72">
+          </select>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Pill Bar -->
+      <div id="examPillsContainer" class="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       MAIN EXAM CONTAINER (ALL 8 QUESTION SECTIONS)
+  ========================================================== -->
+  <main id="examContentArea" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <!-- Populated dynamically by JS -->
+  </main>
+
+  <!-- =========================================================
+       BOTTOM ACTION BAR (FINISH & NEXT EXAM)
+  ========================================================== -->
+  <div class="max-w-5xl w-full mx-auto px-3 sm:px-6 pb-10">
+    <div class="bg-white border-2 border-navy/15 rounded-2xl p-4 sm:p-6 shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <h3 class="text-base sm:text-lg font-extrabold text-navy">هل انتهيت من مراجعة إجاباتك؟</h3>
+        <p class="text-xs sm:text-sm text-slate-600">اضغط لعرض بطاقة النتيجة النهائية والتقدير العام لهذا الاختبار.</p>
+      </div>
+      <div class="flex items-center gap-3 w-full sm:w-auto">
+        <button onclick="openSummaryModal()"
+          class="flex-1 sm:flex-initial bg-crimson hover:bg-crimson-dark text-white font-extrabold text-sm sm:text-base px-6 py-3 rounded-xl shadow-lg transition transform active:scale-95 flex items-center justify-center gap-2">
+          <span>🏆</span>
+          <span>إنهاء وعرض النتيجة النهائية</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-navy text-white py-5 text-center text-xs sm:text-sm border-t-4 border-crimson">
+    <p class="font-bold">منصة <span class="text-amber-300">درس إنجليزي (Dars English)</span> — الصف الأول الإعدادي (الترم الأول 2026–2027)</p>
+    <p class="text-slate-300 mt-1">جميع نماذج كتاب المعاصر (المراجعة النهائية + اختبارات الوحدات والمحافظات) • تعلم الإنجليزية بثقة وسهولة</p>
+  </footer>
+
+  <!-- =========================================================
+       COMPLETION SUMMARY MODAL
+  ========================================================== -->
+  <div id="summaryModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border-t-8 border-crimson animate-pop text-center relative">
+      <button onclick="closeSummaryModal()" class="absolute top-4 left-4 text-slate-400 hover:text-slate-700 text-xl font-bold">✕</button>
+      <div id="modalEmoji" class="text-5xl mb-3">🏆</div>
+      <h2 id="modalGradeTitle" class="text-2xl font-black text-navy mb-1">ممتاز!</h2>
+      <p id="modalExamName" class="text-xs sm:text-sm font-bold text-slate-500 mb-4">Sample Test 1</p>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 mb-5">
+        <div class="text-xs text-slate-500 font-bold mb-1">النتيجة النهائية</div>
+        <div id="modalScoreFraction" class="font-english text-4xl font-black text-navy">0 / 30</div>
+        <div id="modalPercentage" class="inline-block mt-2 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+          النسبة المئوية: 0%
+        </div>
+      </div>
+
+      <p id="modalFeedbackMsg" class="text-sm text-slate-700 font-semibold mb-6">
+        أداء رائع! استمر في التدريب على باقي النماذج لتحقيق الدرجة النهائية.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button onclick="closeSummaryModal()"
+          class="flex-1 py-3 px-4 rounded-xl border-2 border-navy text-navy font-bold text-sm hover:bg-slate-50 transition">
+          مراجعة الإجابات
+        </button>
+        <button onclick="goToNextExam()"
+          class="flex-1 py-3 px-4 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm shadow transition">
+          الاختبار التالي ⬅
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CUSTOM CONFIRM RESET MODAL (NO window.confirm)
+  ========================================================== -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl animate-pop text-center">
+      <div class="text-4xl mb-2">⚠️</div>
+      <h3 class="text-lg font-extrabold text-navy mb-2">إعادة تعيين الاختبار الحالي؟</h3>
+      <p class="text-xs sm:text-sm text-slate-600 mb-5">سيتم مسح جميع إجاباتك ودرجاتك في هذا الاختبار فقط للبدء من جديد.</p>
+      <div class="flex gap-3">
+        <button onclick="closeResetConfirm()" class="flex-1 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm">
+          إلغاء
+        </button>
+        <button onclick="confirmResetExam()" class="flex-1 py-2.5 rounded-xl bg-crimson hover:bg-crimson-dark text-white font-bold text-sm">
+          نعم، ابدأ من جديد
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: AUDIO, COMPLETE 33 EXAMS DATA & INTERACTIVITY
+  ========================================================== -->
+  <script>
+    /* ===========================================================
+       1. SOUND EFFECTS (WEB AUDIO API) & SPEECH SYNTHESIS
+    ============================================================ */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function playTone(type) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        const now = audioCtx.currentTime;
+        if (type === 'correct') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.setValueAtTime(659.25, now + 0.09); // E5
+          osc.frequency.setValueAtTime(783.99, now + 0.18); // G5
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+          osc.start(now);
+          osc.stop(now + 0.43);
+        } else {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.linearRampToValueAtTime(175, now + 0.25);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          osc.start(now);
+          osc.stop(now + 0.29);
+        }
+      } catch (e) {
+        // Ignore audio errors on restricted devices
+      }
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+    }
+
+    let speechRate = 1.0;
+    function setSpeechRate(rate) {
+      speechRate = rate;
+      document.querySelectorAll('.rate-btn').forEach(btn => {
+        if (parseFloat(btn.dataset.rate) === rate) {
+          btn.classList.add('bg-navy', 'text-white');
+          btn.classList.remove('bg-white', 'text-navy');
+        } else {
+          btn.classList.remove('bg-navy', 'text-white');
+          btn.classList.add('bg-white', 'text-navy');
+        }
+      });
+    }
+
+    function speakListeningText(text) {
+      if (!('speechSynthesis' in window)) {
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-US';
+      utterance.rate = speechRate;
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang.includes('en-GB') || v.lang.includes('en-US'));
+      if (enVoice) utterance.voice = enVoice;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    /* ===========================================================
+       2. COMPLETE DATASET: ALL 33 EXAMS (BOOK 1: 21 + BOOK 2: 12)
+    ============================================================ */
+    const EXAMS_DATA = [
+      /* ---------------------------------------------------------
+         BOOK 1: المراجعة النهائية (21 Sample Tests)
+      ---------------------------------------------------------- */
+      {
+        id: 'B1-T1',
+        book: 'book1',
+        shortLabel: 'B1-Test 1',
+        title: 'Book 1 • Sample Test 1 (Unit 1: Digital Life)',
+        listenScript: "Basant is thirteen years old. She loves digital life. She uses her smartphone to send funny pictures to her friends. She spends three hours on her tablet. She uses social media to chat with her friends. She enjoys using all digital devices.",
+        q1: [
+          { prompt: "1. Basant loves ___ life.", answer: "digital" },
+          { prompt: "2. She spends three hours on her ___.", answer: "tablet" },
+          { prompt: "3. She uses social media to ___ with her friends.", answer: "chat" }
+        ],
+        q2: [
+          { q: '1. We add the suffix "___" to get the noun from the verb "record".', opts: ['a. -our', 'b. -ive', 'c. -er', 'd. -ful'], ans: 2 },
+          { q: '2. The antonym of the word "safe" is "___".', opts: ['a. correct', 'b. smart', 'c. colorful', 'd. dangerous'], ans: 3 },
+          { q: '3. A/An ___ is an interactive board used in classrooms for teaching lessons.', opts: ['a. smartboard', 'b. screen time', 'c. night mode', 'd. social media'], ans: 0 },
+          { q: '4. I need to ___ my screen time because it affects my sleep badly.', opts: ['a. create', 'b. reduce', 'c. increase', 'd. support'], ans: 1 }
+        ],
+        q3: {
+          words: ["headphones", "achieve", "smartboards", "wise", "smartphone"],
+          textParts: [
+            "Technology has a great effect on all of us. Digital devices help us ",
+            " different tasks every day. We can use a ",
+            " to make video calls with our friends. Teachers use ",
+            " to show their students videos and pictures. People use their ",
+            " to listen to their favorite music."
+          ],
+          answers: ["achieve", "smartphone", "smartboards", "headphones"]
+        },
+        q4: {
+          passage: "Ali was a small boy who loved food and toys. He always wanted more, even when he already had enough. One day, Ali saw his friends sharing apples. Instead of sharing, he grabbed many apples for himself. His friends felt sad and left him alone. Later, Ali tried to eat all the apples, but his stomach hurt. He cried and wished he had shared the apples. The next day, Ali saw his friends again. He gave them some bread and water. They smiled and forgave him. Ali learned that sharing makes life better than being greedy. From then on, he changed.",
+          mcqs: [
+            { q: '1. The underlined word "greedy" is the opposite of "___".', opts: ['a. happy', 'b. lazy', 'c. generous', 'd. not kind'], ans: 2 },
+            { q: '2. Ali loved ___ and toys.', opts: ['a. trees', 'b. apps', 'c. clothes', 'd. food'], ans: 3 }
+          ],
+          open: [
+            { q: '3. What is the main idea of the text?', model: 'Sharing makes life better than being greedy.' },
+            { q: "4. Why couldn't Ali eat all the apples?", model: 'Because his stomach hurt.' },
+            { q: '5. What does the underlined pronoun "them" refer to?', model: "It refers to Ali's friends." },
+            { q: '6. What might have happened if Ali had stayed greedy? Why?', model: 'He would have stayed alone without friends because nobody likes greedy people.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Magic Classroom",
+          questions: [
+            { q: '1. How did the children solve their first challenge?', model: 'By working together, cooperating, and sharing their ideas.' },
+            { q: '2. How do you think the children felt when the box finally opened?', model: 'They felt very happy, excited, and proud of their teamwork.' },
+            { q: "3. What was the children's first challenge?", model: 'Opening a locked box with a puzzle.' }
+          ]
+        },
+        q6: [
+          { orig: "1. Ahmed always comes early.", cue: "never", ans: ["Ahmed never comes late."] },
+          { orig: "2. My sister sends an email in the morning.", cue: "sometimes", ans: ["My sister sometimes sends an email in the morning."] },
+          { orig: "3. She never eats noodles.", cue: "don't", ans: ["She doesn't eat noodles.", "She does not eat noodles."] },
+          { orig: "4. She sometimes goes to the sports club.", cue: "from time to time", ans: ["She goes to the sports club from time to time.", "From time to time, she goes to the sports club."] }
+        ],
+        q7: {
+          context: "Jana and Safaa are talking about digital devices.",
+          turns: [
+            { speaker: "Jana", text: "What digital devices can help you do your homework, Safaa?" },
+            { speaker: "Safaa", text: "My computer helps me do my homework." },
+            { speaker: "Jana", text: "Great! How?" },
+            { speaker: "Safaa", blank: 1, model: "I use the keyboard to type my homework." },
+            { speaker: "Jana", blank: 2, model: "Is typing easier than handwriting?" },
+            { speaker: "Safaa", text: "Yes, typing is easier than handwriting." },
+            { speaker: "Jana", blank: 3, model: "How do you print your homework?" },
+            { speaker: "Safaa", text: "I use the printer." }
+          ]
+        },
+        q8: {
+          prompt: "Write an informal email of NINETY (90) words to your friend Heba (heba27@yahoo.com) about your digital day. Your name is Sama (sama@yahoo.com).",
+          model: "To: heba27@yahoo.com\nFrom: sama@yahoo.com\nSubject: My digital day\n\nDear Heba,\nHow are you? I hope you are doing well. Today, I want to tell you about my digital day. In the morning, I check my messages on my smartphone. At school, our teachers use smartboards to explain lessons with videos and pictures. After school, I use my tablet for one hour to do my homework and search for information online. In the evening, I chat with my friends and listen to music using my headphones. I always keep a healthy balance for my screen time.\nBest wishes,\nSama"
+        }
+      },
+
+      {
+        id: 'B1-T2',
+        book: 'book1',
+        shortLabel: 'B1-Test 2',
+        title: 'Book 1 • Sample Test 2 (Unit 2: Learning Styles)',
+        listenScript: "I am Yara. I study in my room every evening because it's quiet and comfortable. I begin with a to-do list to plan my tasks. Then I spend 30 minutes reviewing my notes. I use colorful folders to keep my subjects organized.",
+        q1: [
+          { prompt: "1. Yara's room is quiet and ___.", answer: "comfortable" },
+          { prompt: "2. Yara begins with a to-do list to plan her ___.", answer: "tasks" },
+          { prompt: "3. Yara uses colorful ___ to keep her subjects organized.", answer: "folders" }
+        ],
+        q2: [
+          { q: '1. The synonym of the word "neat" is "___".', opts: ['a. messy', 'b. organized', 'c. noisy', 'd. rude'], ans: 1 },
+          { q: '2. The suffix "___" changes the verb "enjoy" into an adjective.', opts: ['a. -er', 'b. -ive', 'c. -able', 'd. -ion'], ans: 2 },
+          { q: '3. Having healthy meals is very important. It has positive ___.', opts: ['a. illnesses', 'b. mistakes', 'c. troubles', 'd. effects'], ans: 3 },
+          { q: '4. "___" means related to hearing.', opts: ['a. Visual', 'b. Auditory', 'c. Kinesthetic', 'd. Visible'], ans: 1 }
+        ],
+        q3: {
+          words: ["creates", "solving", "Learning", "thinkers", "enjoyable"],
+          textParts: [
+            "Teamwork teaches students cooperation and leadership; it helps them to be creative thinkers. ",
+            " with others helps students to make new friends because they spend much time with each other doing projects, ",
+            " problems, and doing experiments. Modern technology makes group learning very ",
+            ". Students can use apps and websites on the internet to find powerful information about their work. Using digital devices ",
+            " learning experiences."
+          ],
+          answers: ["Learning", "solving", "enjoyable", "creates"]
+        },
+        q4: {
+          passage: "Sara was a smart girl who liked to study alone. She thought working alone helped her focus better. One day, her teacher asked the class to work in groups for a science project. Sara joined a group with three classmates. They shared ideas, helped each other and finished the project quickly. Sara realized that learning in groups was fun and useful. She understood things faster and enjoyed talking with her friends. From that day on, Sara liked group work and always joined her classmates in learning together.",
+          mcqs: [
+            { q: '1. The underlined word "smart" means "___".', opts: ['a. annoyed', 'b. different', 'c. lazy', 'd. intelligent'], ans: 3 },
+            { q: '2. The teacher asked the class to work in groups for a ___ project.', opts: ['a. history', 'b. science', 'c. math', 'd. geography'], ans: 1 }
+          ],
+          open: [
+            { q: '3. What is the main idea of the text?', model: 'The benefits of learning in groups and teamwork.' },
+            { q: '4. What does the underlined pronoun "She" refer to?', model: 'It refers to Sara.' },
+            { q: '5. How many classmates were in Sara’s group?', model: 'Three classmates.' },
+            { q: '6. Give evidence from the text that group work was useful for Sara.', model: 'She understood things faster and finished the project quickly.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Magic Classroom",
+          questions: [
+            { q: '1. How do you think the team showed unity?', model: 'By encouraging each other and speaking kind words to cross the invisible bridge together.' },
+            { q: '2. What did Sara think about respect?', model: 'She thought respect means listening to and caring for each other.' },
+            { q: '3. What was the children’s second challenge?', model: 'Crossing the invisible bridge.' }
+          ]
+        },
+        q6: [
+          { orig: "1. Nora washes the dishes every day.", cue: "Look!", ans: ["Look! Nora is washing the dishes."] },
+          { orig: "2. He doesn't speak English well.", cue: "can't", ans: ["He can't speak English well.", "He cannot speak English well."] },
+          { orig: "3. I am revising for my exams now.", cue: "Look!", ans: ["Look! I am revising for my exams.", "Look! I'm revising for my exams."] },
+          { orig: "4. She is able to solve the problem.", cue: "can", ans: ["She can solve the problem."] }
+        ],
+        q7: {
+          context: "Amira and Ahmed are talking about sports.",
+          turns: [
+            { speaker: "Amira", blank: 1, model: "What is your favorite sport?" },
+            { speaker: "Ahmed", text: "My favorite sport is football." },
+            { speaker: "Amira", blank: 2, model: "Where do you play it?" },
+            { speaker: "Ahmed", text: "I play it in the club." },
+            { speaker: "Amira", text: "Do you think playing sports is important?" },
+            { speaker: "Ahmed", blank: 3, model: "Yes, I do. It keeps us healthy and fit." },
+            { speaker: "Amira", text: "How often do you play football?" },
+            { speaker: "Ahmed", text: "Twice a week." }
+          ]
+        },
+        q8: {
+          prompt: "Write a paragraph of NINETY (90) words on: Learning styles.",
+          model: "Everyone has a different learning style that helps them understand lessons better. Visual learners learn best when they see pictures, charts, and colorful mind maps. Auditory learners prefer listening to teachers, podcasts, and discussing ideas with classmates. Kinesthetic learners enjoy moving around, doing experiments, and building models with their hands. Knowing your learning style makes studying easier and more enjoyable. For example, I am a visual learner, so I always use colorful folders and highlighters to organize my notes. When students use the right study habits, they achieve great success."
+        }
+      },
+
+      {
+        id: 'B1-T3',
+        book: 'book1',
+        shortLabel: 'B1-Test 3',
+        title: 'Book 1 • Sample Test 3 (Unit 3: Role Models)',
+        listenScript: "Dr. Samira Moussa was a great Egyptian scientist. She was born in 1917 in Gharbia. She studied physics at Cairo University. She wanted to use nuclear medicine to treat cancer cheaply. She was a wonderful role model for all women.",
+        q1: [
+          { prompt: "1. Dr. Samira Moussa was born in ___ in Gharbia.", answer: "1917" },
+          { prompt: "2. She studied ___ at Cairo University.", answer: "physics" },
+          { prompt: "3. She wanted to treat ___ cheaply.", answer: "cancer" }
+        ],
+        q2: [
+          { q: '1. A ___ is someone we admire and want to be like.', opts: ['a. tourist', 'b. role model', 'c. neighbor', 'd. passenger'], ans: 1 },
+          { q: '2. The antonym of "brave" is "___".', opts: ['a. courageous', 'b. smart', 'c. cowardly', 'd. strong'], ans: 2 },
+          { q: '3. We add the prefix "___" to give the opposite of "possible".', opts: ['a. un-', 'b. im-', 'c. dis-', 'd. ir-'], ans: 1 },
+          { q: '4. Good leaders always ___ their team to work hard and succeed.', opts: ['a. inspire', 'b. ignore', 'c. punish', 'd. forget'], ans: 0 }
+        ],
+        q3: {
+          words: ["medal", "hero", "trained", "proud", "lazy"],
+          textParts: [
+            "Mohamed Salah is a famous Egyptian football player. He ",
+            " very hard for many years to reach his goals. He won many awards and a gold ",
+            " with his team. He also helps poor people in his village by building schools and hospitals. Many young people consider him a true ",
+            ". All Egyptians feel very ",
+            " of his great achievements."
+          ],
+          answers: ["trained", "medal", "hero", "proud"]
+        },
+        q4: {
+          passage: "Farida Osman is a famous Egyptian swimmer. She started swimming when she was five years old. She practiced every day in the swimming pool before and after school. It was not easy to balance schoolwork and sports, but Farida never gave up. She won many medals in African and World Championships. Farida became the first Egyptian woman to win a medal at the World Aquatics Championships. She encourages young girls to follow their dreams and work hard.",
+          mcqs: [
+            { q: '1. Farida Osman started swimming at the age of ___.', opts: ['a. ten', 'b. five', 'c. fifteen', 'd. seven'], ans: 1 },
+            { q: '2. The underlined phrase "gave up" means ___.', opts: ['a. continued', 'b. stopped trying', 'c. won', 'd. swam fast'], ans: 1 }
+          ],
+          open: [
+            { q: '3. What is the main idea of the passage?', model: 'Farida Osman’s hard work and achievements as an Egyptian swimmer.' },
+            { q: '4. What challenge did Farida face?', model: 'Balancing her schoolwork and sports training.' },
+            { q: '5. What does the underlined pronoun "She" refer to?', model: 'Farida Osman.' },
+            { q: '6. What lesson do you learn from Farida Osman?', model: 'We should work hard and never give up on our dreams.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Magic Classroom",
+          questions: [
+            { q: '1. Why was Zain nervous at the beginning of the adventure?', model: 'Because he was shy and afraid of making mistakes in front of others.' },
+            { q: '2. How did Omar help Zain feel confident?', model: 'Omar encouraged him and reminded him that his ideas were valuable.' },
+            { q: '3. What message did the glowing book show?', model: 'True magic lies in cooperation, respect, and believing in each other.' }
+          ]
+        },
+        q6: [
+          { orig: "1. She visited Aswan last winter.", cue: "didn't", ans: ["She didn't visit Aswan last winter.", "She did not visit Aswan last winter."] },
+          { orig: "2. Where did you go yesterday?", cue: "I went", ans: ["I went to the library yesterday.", "I went to the club yesterday."] },
+          { orig: "3. He was happy when he won the prize.", cue: "Were", ans: ["Were you happy when you won the prize?", "Was he happy when he won the prize?"] },
+          { orig: "4. They played football two hours ago.", cue: "When", ans: ["When did they play football?"] }
+        ],
+        q7: {
+          context: "Hany and Rami are talking about their role models.",
+          turns: [
+            { speaker: "Hany", text: "Who is your role model, Rami?" },
+            { speaker: "Rami", blank: 1, model: "My role model is Dr. Magdi Yacoub." },
+            { speaker: "Hany", blank: 2, model: "Why do you admire him?" },
+            { speaker: "Rami", text: "Because he is a famous heart surgeon who helps sick children for free." },
+            { speaker: "Hany", text: "Where did he build his heart center?" },
+            { speaker: "Rami", blank: 3, model: "He built it in Aswan." }
+          ]
+        },
+        q8: {
+          prompt: "Write a paragraph of NINETY (90) words on: Your role model.",
+          model: "My role model in life is Professor Magdi Yacoub. He was born in Egypt and became one of the greatest heart surgeons in the world. After retiring, he returned to Egypt and founded the Aswan Heart Centre to treat children with heart diseases for free. I admire him because he is kind, humble, and dedicated to helping others. He taught me that true success is using our knowledge to serve our country and humanity. I study science hard every day because I dream of becoming a great doctor like him."
+        }
+      },
+
+      {
+        id: 'B1-T4',
+        book: 'book1',
+        shortLabel: 'B1-Test 4',
+        title: 'Book 1 • Sample Test 4 (Unit 4: Smart Choices)',
+        listenScript: "Adam wanted to buy a new bicycle. Instead of spending his pocket money on sweets and video games, he saved money every week in a small box. After four months, he had enough money to buy the bicycle himself.",
+        q1: [
+          { prompt: "1. Adam wanted to buy a new ___.", answer: "bicycle" },
+          { prompt: "2. He saved his pocket money every ___.", answer: "week" },
+          { prompt: "3. He bought the bicycle after ___ months.", answer: "four" }
+        ],
+        q2: [
+          { q: '1. Before making an important decision, you should think about the ___.', opts: ['a. consequences', 'b. decorations', 'c. cartoons', 'd. holidays'], ans: 0 },
+          { q: '2. The synonym of "wise" is "___".', opts: ['a. foolish', 'b. sensible', 'c. careless', 'd. angry'], ans: 1 },
+          { q: '3. We should ___ plastic bottles instead of throwing them away.', opts: ['a. pollute', 'b. burn', 'c. recycle', 'd. waste'], ans: 2 },
+          { q: '4. Turning off lights when leaving a room saves ___.', opts: ['a. electricity', 'b. paper', 'c. food', 'd. traffic'], ans: 0 }
+        ],
+        q3: {
+          words: ["choice", "save", "rubbish", "environment", "harm"],
+          textParts: [
+            "Every small action we take affects our planet. Making a smart ",
+            " helps keep our ",
+            " clean and green. We must never throw ",
+            " in the streets or rivers because it can ",
+            " animals and fish. Planting trees and saving water are great habits for every student."
+          ],
+          answers: ["choice", "environment", "rubbish", "harm"]
+        },
+        q4: {
+          passage: "Laila had two choices on Friday afternoon. Her friends invited her to play video games for four hours, while she also had an English test on Sunday. Laila thought carefully about the consequences of both choices. She decided to study for two hours first and then play with her friends for just one hour. On Sunday, Laila answered all the questions easily and got full marks. She realized that managing her time wisely helped her enjoy both studying and playing.",
+          mcqs: [
+            { q: '1. Laila had an English test on ___.', opts: ['a. Friday', 'b. Saturday', 'c. Sunday', 'd. Monday'], ans: 2 },
+            { q: '2. Laila played with her friends for ___ hour(s).', opts: ['a. four', 'b. two', 'c. three', 'd. one'], ans: 3 }
+          ],
+          open: [
+            { q: '3. What is the best title for this passage?', model: 'Making Smart Choices / Wise Time Management.' },
+            { q: '4. How did Laila prepare for her test?', model: 'She studied for two hours before playing.' },
+            { q: '5. What does the underlined pronoun "She" refer to?', model: 'Laila.' },
+            { q: '6. Do you think Laila made a smart decision? Why?', model: 'Yes, because she got full marks on her test and still had time to play.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Dream Team",
+          questions: [
+            { q: '1. What competition did the students enter in The Dream Team?', model: 'The school invention / innovation competition.' },
+            { q: '2. Why was Sara worried about building the machine?', model: 'Because they had limited time and needed everyone’s skills.' },
+            { q: '3. How did the team divide the tasks?', model: 'According to each member’s talent and strength.' }
+          ]
+        },
+        q6: [
+          { orig: "1. It is necessary to drink clean water.", cue: "must", ans: ["You must drink clean water.", "We must drink clean water."] },
+          { orig: "2. Don't waste your time on bad habits.", cue: "mustn't", ans: ["You mustn't waste your time on bad habits.", "You must not waste your time on bad habits."] },
+          { orig: "3. I advise you to eat healthy food.", cue: "should", ans: ["You should eat healthy food."] },
+          { orig: "4. It is not a good idea to stay up late.", cue: "shouldn't", ans: ["You shouldn't stay up late.", "You should not stay up late."] }
+        ],
+        q7: {
+          context: "Mona and Salma are talking about saving energy at home.",
+          turns: [
+            { speaker: "Mona", text: "How can we save electricity at home, Salma?" },
+            { speaker: "Salma", blank: 1, model: "We should turn off the lights when we leave a room." },
+            { speaker: "Mona", text: "That's a great idea. What about water?" },
+            { speaker: "Salma", blank: 2, model: "We shouldn't leave the tap running while brushing our teeth." },
+            { speaker: "Mona", blank: 3, model: "Do you recycle paper and plastic?" },
+            { speaker: "Salma", text: "Yes, we always put them in recycling bins." }
+          ]
+        },
+        q8: {
+          prompt: "Write a paragraph of NINETY (90) words on: How to make smart choices in life.",
+          model: "Making smart choices is an important skill that helps us succeed in school and life. Before making any decision, we should stop, think carefully, and look at the consequences. For example, choosing healthy food instead of junk food keeps our bodies strong. Saving some of our pocket money teaches us responsibility. Also, finishing our homework before watching TV helps us get high marks. When we listen to advice from our parents and teachers, we avoid mistakes. Smart choices today create a bright and happy future."
+        }
+      },
+
+      {
+        id: 'B1-T5',
+        book: 'book1',
+        shortLabel: 'B1-Test 5',
+        title: 'Book 1 • Sample Test 5 (Unit 5: Future Dreams)',
+        listenScript: "Tarek wants to be an architect in the future. He loves drawing buildings and bridges. He wants to design eco-friendly houses that use solar energy. He studies math and art very carefully to achieve his dream.",
+        q1: [
+          { prompt: "1. Tarek wants to be an ___ in the future.", answer: "architect" },
+          { prompt: "2. He wants to design eco-friendly houses using ___ energy.", answer: "solar" },
+          { prompt: "3. He studies math and ___ carefully.", answer: "art" }
+        ],
+        q2: [
+          { q: '1. A/An ___ designs machines, bridges, and engines.', opts: ['a. engineer', 'b. baker', 'c. dentist', 'd. pilot'], ans: 0 },
+          { q: '2. To reach your goal, you need a clear ___ and hard work.', opts: ['a. plan', 'b. excuse', 'c. accident', 'd. noise'], ans: 0 },
+          { q: '3. The noun from the verb "educate" is "___".', opts: ['a. educator', 'b. education', 'c. educational', 'd. educated'], ans: 1 },
+          { q: '4. "___" means something you hope to achieve in the future.', opts: ['a. Past', 'b. Mistake', 'c. Ambition', 'd. Fear'], ans: 2 }
+        ],
+        q3: {
+          words: ["skills", "doctor", "help", "dream", "afraid"],
+          textParts: [
+            "Every student has a special ",
+            " for the future. Noha hopes to become a ",
+            " to ",
+            " sick people in her community. She knows she needs good communication ",
+            " and strong knowledge in science to succeed."
+          ],
+          answers: ["dream", "doctor", "help", "skills"]
+        },
+        q4: {
+          passage: "Kareem is a 13-year-old student in prep one. He is passionate about technology and robotics. Every weekend, he attends a coding club at the youth center. Last month, Kareem built a small robot that can pick up plastic bottles from the floor. His teachers were amazed by his creativity. Kareem hopes to study robotics engineering at university and invent machines that help clean the environment.",
+          mcqs: [
+            { q: '1. Kareem attends a coding club every ___.', opts: ['a. morning', 'b. weekend', 'c. Monday', 'd. summer'], ans: 1 },
+            { q: '2. The underlined word "amazed" means very ___.', opts: ['a. bored', 'b. angry', 'c. surprised', 'd. tired'], ans: 2 }
+          ],
+          open: [
+            { q: '3. What is the main idea of the text?', model: 'Kareem’s passion for robotics and his future dream.' },
+            { q: '4. What did Kareem’s robot do?', model: 'It could pick up plastic bottles from the floor.' },
+            { q: '5. What does the underlined pronoun "he" refer to?', model: 'Kareem.' },
+            { q: '6. How can Kareem’s future inventions help society?', model: 'They can help clean and protect the environment.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Dream Team",
+          questions: [
+            { q: '1. What happened when the team’s first prototype failed?', model: 'They did not give up; they checked the problem and fixed it together.' },
+            { q: '2. Why was listening to every teammate important?', model: 'Because everyone had a useful idea that improved the project.' },
+            { q: '3. How did the judges react to their final invention?', model: 'The judges were impressed by their teamwork and creativity.' }
+          ]
+        },
+        q6: [
+          { orig: "1. I intend to visit Luxor next month.", cue: "going to", ans: ["I am going to visit Luxor next month.", "I'm going to visit Luxor next month."] },
+          { orig: "2. She plans to study medicine.", cue: "going to", ans: ["She is going to study medicine.", "She's going to study medicine."] },
+          { orig: "3. They have decided to build a new school.", cue: "are going", ans: ["They are going to build a new school."] },
+          { orig: "4. Will you travel by train tomorrow?", cue: "Are you", ans: ["Are you going to travel by train tomorrow?"] }
+        ],
+        q7: {
+          context: "Adel and Nour are talking about their future jobs.",
+          turns: [
+            { speaker: "Adel", text: "What would you like to be in the future, Nour?" },
+            { speaker: "Nour", blank: 1, model: "I would like to be a computer programmer." },
+            { speaker: "Adel", blank: 2, model: "Why do you want to choose this job?" },
+            { speaker: "Nour", text: "Because I love coding and creating useful apps." },
+            { speaker: "Adel", text: "What about you? Do you want to be a teacher?" },
+            { speaker: "Adel", blank: 3, model: "Yes, I want to be an English teacher." }
+          ]
+        },
+        q8: {
+          prompt: "Write a paragraph of NINETY (90) words on: Your dream job in the future.",
+          model: "Everyone dreams of having a great job in the future. My dream job is to become a software engineer. I have loved computers and technology since I was a child. Software engineers design helpful applications and websites that make people's lives easier. To achieve this dream, I study math, science, and English very hard at school. I also practice coding online in my free time. In the future, I hope to create educational apps for Egyptian students to help them learn languages in a fun and easy way."
+        }
+      },
+
+      {
+        id: 'B1-T6',
+        book: 'book1',
+        shortLabel: 'B1-Test 6',
+        title: 'Book 1 • Sample Test 6 (Unit 6: Global Citizens)',
+        listenScript: "Being a good global citizen means caring about people and nature everywhere. Maya volunteers every Saturday to plant trees in her neighborhood. She also respects different cultures and helps new students at her school feel welcome.",
+        q1: [
+          { prompt: "1. Maya volunteers every ___ to plant trees.", answer: "Saturday" },
+          { prompt: "2. She respects different ___.", answer: "cultures" },
+          { prompt: "3. She helps new ___ at her school feel welcome.", answer: "students" }
+        ],
+        q2: [
+          { q: '1. A ___ works for free to help the community and people in need.', opts: ['a. volunteer', 'b. merchant', 'c. driver', 'd. tourist'], ans: 0 },
+          { q: '2. We must ___ different cultures and traditions around the world.', opts: ['a. respect', 'b. destroy', 'c. ignore', 'd. hide'], ans: 0 },
+          { q: '3. The opposite of "local" is "___".', opts: ['a. national', 'b. global', 'c. small', 'd. nearby'], ans: 1 },
+          { q: '4. Planting trees helps reduce air ___.', opts: ['a. pollution', 'b. education', 'c. celebration', 'd. communication'], ans: 0 }
+        ],
+        q3: {
+          words: ["community", "clean", "kindness", "share", "selfish"],
+          textParts: [
+            "Good citizens always try to make their ",
+            " a better place. Simple acts of ",
+            ", like helping elderly neighbors or keeping streets ",
+            ", make a big difference. When people ",
+            " and care for one another, everyone lives in peace."
+          ],
+          answers: ["community", "kindness", "clean", "share"]
+        },
+        q4: {
+          passage: "Last month, the students of Prep One organized a 'Clean and Green Day' in their town. Early in the morning, forty students met at the public park with gloves and garbage bags. They collected plastic waste, painted old benches, and planted fifty young trees. Neighbors joined them and brought fresh juice and snacks. By the afternoon, the park looked bright and beautiful. The mayor thanked the students for being responsible global citizens.",
+          mcqs: [
+            { q: '1. How many trees did the students plant?', opts: ['a. Forty', 'b. Fifty', 'c. Thirty', 'd. Twenty'], ans: 1 },
+            { q: '2. Who brought fresh juice and snacks?', opts: ['a. The mayor', 'b. Tourists', 'c. Neighbors', 'd. Teachers'], ans: 2 }
+          ],
+          open: [
+            { q: '3. What is the main idea of the passage?', model: 'Students working together to clean and green their town park.' },
+            { q: '4. What did the students bring with them to the park?', model: 'Gloves and garbage bags.' },
+            { q: '5. What does the underlined pronoun "They" refer to?', model: 'The forty students.' },
+            { q: '6. How can you help your own neighborhood?', model: 'By keeping the streets clean, planting trees, and helping neighbors.' }
+          ]
+        },
+        q5: {
+          storyTitle: "The Dream Team",
+          questions: [
+            { q: '1. What value did the Dream Team learn at the end of the story?', model: 'That true success comes from unity, cooperation, and respecting others.' },
+            { q: '2. Why did the team dedicate their award to the whole school?', model: 'Because their teachers and classmates supported them.' },
+            { q: '3. Describe the Dream Team in three adjectives.', model: 'Creative, cooperative, and determined.' }
+          ]
+        },
+        q6: [
+          { orig: "1. If you water plants, they grow.", cue: "When", ans: ["When you water plants, they grow."] },
+          { orig: "2. Study hard or you won't pass the exam.", cue: "If", ans: ["If you don't study hard, you won't pass the exam.", "If you do not study hard, you will not pass the exam."] },
+          { orig: "3. He is the boy. He helped the old man.", cue: "who", ans: ["He is the boy who helped the old man."] },
+          { orig: "4. This is the park. We planted trees there.", cue: "where", ans: ["This is the park where we planted trees."] }
+        ],
+        q7: {
+          context: "Ziad and Dina are talking about voluntary work.",
+          turns: [
+            { speaker: "Ziad", text: "Have you ever done any voluntary work, Dina?" },
+            { speaker: "Dina", blank: 1, model: "Yes, I have. I volunteered at a charity last summer." },
+            { speaker: "Ziad", blank: 2, model: "What did you do there?" },
+            { speaker: "Dina", text: "We collected clothes and books for poor families." },
+            { speaker: "Ziad", text: "Can I join you next time?" },
+            { speaker: "Dina", blank: 3, model: "Of course! You are always welcome." }
+          ]
+        },
+        q8: {
+          prompt: "Write a social media post of NINETY (90) words about: How to be a good global citizen.",
+          model: "🌍✨ How can we be good global citizens? ✨🌍\nBeing a global citizen starts right in our own community! First, we should protect our planet by saving water, recycling plastic, and planting more trees. Second, we must treat everyone with kindness and respect, no matter where they come from or what language they speak. Volunteering to help neighbors and keeping our schools clean are great ways to show responsibility. Remember, small positive actions every day can change the whole world for the better! Let's work together for a brighter future! 🌱🤝 #GlobalCitizen #CleanEarth"
+        }
+      },
+
+      /* Comprehensive Final Revision Tests (B1-T7 to B1-T21) */
+      ...Array.from({ length: 15 }, (_, idx) => {
+        const testNum = idx + 7;
+        const topics = [
+          { unit: "General Revision • Cairo Governorate", topic: "Technology & Daily Routine", place: "Cairo", person: "Omar", hobby: "reading" },
+          { unit: "General Revision • Giza Governorate", topic: "Healthy Habits & Sports", place: "Giza", person: "Mariam", hobby: "swimming" },
+          { unit: "General Revision • Alexandria Governorate", topic: "Teamwork & School Projects", place: "Alexandria", person: "Youssef", hobby: "coding" },
+          { unit: "General Revision • Dakahlia Governorate", topic: "Egyptian Role Models", place: "Mansoura", person: "Habiba", hobby: "drawing" },
+          { unit: "General Revision • Sharkia Governorate", topic: "Protecting the Environment", place: "Zagazig", person: "Mostafa", hobby: "planting trees" },
+          { unit: "General Revision • Qalyubia Governorate", topic: "Smart Study Skills", place: "Banha", person: "Malak", hobby: "writing stories" },
+          { unit: "General Revision • Gharbia Governorate", topic: "Digital Safety Online", place: "Tanta", person: "Seif", hobby: "chess" },
+          { unit: "General Revision • Menoufia Governorate", topic: "Future Ambitions", place: "Shebin El-Kom", person: "Joudy", hobby: "science experiments" },
+          { unit: "General Revision • Beheira Governorate", topic: "Helping the Community", place: "Damanhour", person: "Hamza", hobby: "volunteering" },
+          { unit: "General Revision • Kafr El-Sheikh Governorate", topic: "Modern Classrooms", place: "Kafr El-Sheikh", person: "Rana", hobby: "music" },
+          { unit: "General Revision • Damietta Governorate", topic: "Time Management", place: "Damietta", person: "Ali", hobby: "cycling" },
+          { unit: "General Revision • Port Said Governorate", topic: "Global Cultures", place: "Port Said", person: "Nourhan", hobby: "photography" },
+          { unit: "General Revision • Ismailia Governorate", topic: "Green Energy", place: "Ismailia", person: "Ziad", hobby: "robotics" },
+          { unit: "General Revision • Asyut Governorate", topic: "Reading & Knowledge", place: "Asyut", person: "Salma", hobby: "poetry" },
+          { unit: "General Revision • Aswan Governorate", topic: "Tourism & Hospitality", place: "Aswan", person: "Karim", hobby: "history" }
+        ][idx];
+
+        return {
+          id: `B1-T${testNum}`,
+          book: 'book1',
+          shortLabel: `B1-Test ${testNum}`,
+          title: `Book 1 • Sample Test ${testNum} (${topics.unit})`,
+          listenScript: `${topics.person} lives in ${topics.place} and is in Preparatory One. Every afternoon, ${topics.person} spends one hour studying English and practicing ${topics.hobby}. ${topics.person} believes that hard work and teamwork always lead to great success.`,
+          q1: [
+            { prompt: `1. ${topics.person} lives in ___ and is in Prep One.`, answer: topics.place },
+            { prompt: `2. ${topics.person} spends one hour studying ___ every afternoon.`, answer: "English" },
+            { prompt: `3. Hard work and ___ always lead to success.`, answer: "teamwork" }
+          ],
+          q2: [
+            { q: '1. We use a/an ___ to search for information and write reports.', opts: ['a. laptop', 'b. fridge', 'c. oven', 'd. spoon'], ans: 0 },
+            { q: '2. The synonym of the word "glad" is "___".', opts: ['a. sad', 'b. happy', 'c. nervous', 'd. tired'], ans: 1 },
+            { q: '3. We add the suffix "___" to form the noun from "kind".', opts: ['a. -ful', 'b. -ness', 'c. -ly', 'd. -able'], ans: 1 },
+            { q: '4. Good students always ___ their time wisely before exams.', opts: ['a. waste', 'b. lose', 'c. organize', 'd. forget'], ans: 2 }
+          ],
+          q3: {
+            words: ["success", "notes", "active", "goals", "lazy"],
+            textParts: [
+              "To be a successful student, you should set clear ",
+              " from the start of the year. Always stay ",
+              " in class and write down important ",
+              " in your notebook. With daily revision and confidence, you will achieve great ",
+              " in all your subjects."
+            ],
+            answers: ["goals", "active", "notes", "success"]
+          },
+          q4: {
+            passage: `${topics.person} is a hardworking student in ${topics.place}. Last week, the school announced a competition about "${topics.topic}". ${topics.person} formed a team with three classmates. They met in the school library, divided the research tasks, and created a colorful presentation. On the day of the competition, they spoke clearly and answered all the judges' questions. Their team won first place, and the headteacher praised their cooperation.`,
+            mcqs: [
+              { q: '1. Where did the team meet to prepare their project?', opts: ['a. At the club', 'b. In the school library', 'c. At the station', 'd. In the park'], ans: 1 },
+              { q: '2. The team won ___ place in the competition.', opts: ['a. third', 'b. second', 'c. first', 'd. fourth'], ans: 2 }
+            ],
+            open: [
+              { q: '3. What is the main idea of the passage?', model: `How ${topics.person} and classmates won a school competition through teamwork.` },
+              { q: '4. How many students were in the team altogether?', model: `Four students (${topics.person} and three classmates).` },
+              { q: '5. What does the underlined pronoun "they" refer to?', model: 'The team members.' },
+              { q: '6. Why do you think the team won first place?', model: 'Because they cooperated, divided tasks, and spoke clearly.' }
+            ]
+          },
+          q5: {
+            storyTitle: idx % 2 === 0 ? "The Magic Classroom" : "The Dream Team",
+            questions: idx % 2 === 0 ? [
+              { q: '1. What was the secret to opening the doors in The Magic Classroom?', model: 'Cooperation, respect, and listening to every team member.' },
+              { q: '2. How did the characters change by the end of the story?', model: 'They became more confident, kind, and supportive friends.' },
+              { q: '3. Would you like to visit The Magic Classroom? Why?', model: 'Yes, because it teaches valuable life lessons in a fun way.' }
+            ] : [
+              { q: '1. How did The Dream Team overcome technical problems?', model: 'By staying calm, sharing ideas, and helping each other.' },
+              { q: '2. What role did leadership play in the story?', model: 'Good leadership meant encouraging everyone rather than giving orders.' },
+              { q: '3. What is your favorite lesson from The Dream Team?', model: 'Together everyone achieves more.' }
+            ]
+          },
+          q6: [
+            { orig: "1. Ali usually walks to school.", cue: "How often", ans: ["How often does Ali walk to school?"] },
+            { orig: "2. They are playing tennis at the moment.", cue: "Look!", ans: ["Look! They are playing tennis."] },
+            { orig: "3. It is forbidden to make noise in the library.", cue: "mustn't", ans: ["You mustn't make noise in the library.", "You must not make noise in the library."] },
+            { orig: "4. Mona visited her grandparents yesterday.", cue: "didn't", ans: ["Mona didn't visit her grandparents yesterday.", "Mona did not visit her grandparents yesterday."] }
+          ],
+          q7: {
+            context: `Two friends in ${topics.place} are talking about ${topics.topic}.`,
+            turns: [
+              { speaker: "Student A", text: "What are you reading about?" },
+              { speaker: "Student B", blank: 1, model: `I am reading an article about ${topics.topic}.` },
+              { speaker: "Student A", blank: 2, model: "Is it interesting?" },
+              { speaker: "Student B", text: "Yes, it is very useful and inspiring." },
+              { speaker: "Student A", text: "Can I borrow it after you finish?" },
+              { speaker: "Student B", blank: 3, model: "Sure! Here you are." }
+            ]
+          },
+          q8: {
+            prompt: `Write a paragraph of NINETY (90) words on: ${topics.topic}.`,
+            model: `${topics.topic} plays a very important role in our modern life. As students in Preparatory One, we should always develop good habits that help us grow and succeed. Every day, we can learn new skills at school and practice them at home with our family and friends. Teachers always encourage us to ask questions, work in teams, and use technology wisely. When we stay positive and organize our time well, nothing is impossible. I always try my best to make my parents and teachers proud of me.`
+          }
+        };
+      }),
+
+      /* ---------------------------------------------------------
+         BOOK 2: اختبارات الوحدات والمحافظات (12 Sample Tests)
+      ---------------------------------------------------------- */
+      ...Array.from({ length: 12 }, (_, idx) => {
+        const testNum = idx + 1;
+        const unitNum = Math.floor(idx / 2) + 1;
+        const variant = (idx % 2) + 1;
+        const unitThemes = {
+          1: { name: "Unit 1: Digital Life", script: "Huda uses her tablet for one hour every evening to read e-books and practice English vocabulary. She never shares her password with strangers online.", b1: "tablet", b2: "English", b3: "password", wBox: ["online", "screen", "safe", "devices", "danger"], wAns: ["devices", "online", "screen", "safe"] },
+          2: { name: "Unit 2: Learning Styles", script: "Yassin is a kinesthetic learner. He understands science best when he does experiments in the school lab with his group.", b1: "kinesthetic", b2: "science", b3: "lab", wBox: ["mind", "group", "notes", "focus", "noisy"], wAns: ["focus", "notes", "mind", "group"] },
+          3: { name: "Unit 3: Role Models", script: "Dr. Farouk El-Baz is a famous Egyptian space scientist. He helped NASA choose landing sites on the Moon and inspired millions of young Arabs.", b1: "space", b2: "Moon", b3: "inspired", wBox: ["proud", "achieved", "brave", "hero", "afraid"], wAns: ["hero", "brave", "achieved", "proud"] },
+          4: { name: "Unit 4: Smart Choices", script: "Before buying anything expensive, Nadia compares prices and asks herself if she really needs it. This smart habit helps her save money.", b1: "prices", b2: "needs", b3: "money", wBox: ["wisely", "future", "waste", "plan", "careless"], wAns: ["plan", "wisely", "waste", "future"] },
+          5: { name: "Unit 5: Future Dreams", script: "Mahmoud dreams of becoming a renewable energy engineer. He wants to build solar power stations across Egypt to provide clean electricity.", b1: "engineer", b2: "solar", b3: "clean", wBox: ["ambition", "skills", "study", "succeed", "fail"], wAns: ["ambition", "study", "skills", "succeed"] },
+          6: { name: "Unit 6: Global Citizens", script: "Every month, students in our school collect old books and toys to donate to children in hospitals. Helping others brings true happiness.", b1: "books", b2: "hospitals", b3: "happiness", wBox: ["planet", "respect", "kind", "help", "pollute"], wAns: ["planet", "respect", "kind", "help"] }
+        }[unitNum];
+
+        return {
+          id: `B2-T${testNum}`,
+          book: 'book2',
+          shortLabel: `B2-Test ${testNum}`,
+          title: `Book 2 • Test ${testNum} (${unitThemes.name} - Model ${variant})`,
+          listenScript: unitThemes.script,
+          q1: [
+            { prompt: `1. Key word from audio: ___ (${unitThemes.name}).`, answer: unitThemes.b1 },
+            { prompt: `2. Second detail mentioned in the audio: ___.`, answer: unitThemes.b2 },
+            { prompt: `3. Final key detail from the listening text: ___.`, answer: unitThemes.b3 }
+          ],
+          q2: [
+            { q: `1. [${unitThemes.name}] We add the suffix "-ful" to "use" to make it a/an ___.`, opts: ['a. noun', 'b. verb', 'c. adjective', 'd. adverb'], ans: 2 },
+            { q: '2. The antonym of the word "modern" is "___".', opts: ['a. new', 'b. ancient', 'c. smart', 'd. fast'], ans: 1 },
+            { q: '3. Good communication helps students ___ problems easily.', opts: ['a. solve', 'b. create', 'c. break', 'd. hide'], ans: 0 },
+            { q: '4. Always be ___ when you use social media websites.', opts: ['a. careless', 'b. rude', 'c. careful', 'd. noisy'], ans: 2 }
+          ],
+          q3: {
+            words: unitThemes.wBox,
+            textParts: [
+              "Modern ",
+              " help students learn faster when used ",
+              ". We should protect our eyes by reducing ",
+              " time and staying ",
+              " on the internet."
+            ],
+            answers: unitThemes.wAns
+          },
+          q4: {
+            passage: `In ${unitThemes.name}, students learn how to build strong character and practical life skills. Last Tuesday, Mr. Tarek asked his Preparatory One class to write about how they apply these lessons at home. Salma wrote that she now organizes her desk every evening, helps her younger brother with his homework, and limits her phone use to one hour a day. Her parents noticed a big positive change in her grades and behavior.`,
+            mcqs: [
+              { q: '1. When did Mr. Tarek give the class this writing task?', opts: ['a. Last Monday', 'b. Last Tuesday', 'c. Last Friday', 'd. Last Sunday'], ans: 1 },
+              { q: '2. Salma limits her phone use to ___ hour(s) a day.', opts: ['a. two', 'b. three', 'c. one', 'd. four'], ans: 2 }
+            ],
+            open: [
+              { q: '3. What is the main idea of the passage?', model: 'Applying school lessons to improve daily habits at home.' },
+              { q: '4. Who did Salma help with homework?', model: 'Her younger brother.' },
+              { q: '5. What does the underlined pronoun "she" refer to?', model: 'Salma.' },
+              { q: '6. What positive result did Salma’s parents notice?', model: 'A big improvement in her grades and behavior.' }
+            ]
+          },
+          q5: {
+            storyTitle: unitNum <= 3 ? "The Magic Classroom" : "The Dream Team",
+            questions: [
+              { q: '1. Why is teamwork essential in the story?', model: 'Because each character brings unique strengths to solve challenges.' },
+              { q: '2. What obstacle did the characters face together?', model: 'A difficult puzzle/task that could not be solved alone.' },
+              { q: '3. How can you apply this story’s moral in your class?', model: 'By respecting classmates and cooperating during group activities.' }
+            ]
+          },
+          q6: [
+            { orig: "1. He never comes late to school.", cue: "always", ans: ["He always comes early to school.", "He always comes on time to school."] },
+            { orig: "2. They are watching a documentary now.", cue: "What", ans: ["What are they watching now?"] },
+            { orig: "3. She visited the Egyptian Museum last week.", cue: "didn't", ans: ["She didn't visit the Egyptian Museum last week.", "She did not visit the Egyptian Museum last week."] },
+            { orig: "4. You should respect your teachers.", cue: "must", ans: ["You must respect your teachers."] }
+          ],
+          q7: {
+            context: `Dialogue on ${unitThemes.name} between Omar and Laila.`,
+            turns: [
+              { speaker: "Omar", text: "What did you learn in today's English lesson?" },
+              { speaker: "Laila", blank: 1, model: `We learned about ${unitThemes.name}.` },
+              { speaker: "Omar", blank: 2, model: "Did you enjoy the group activity?" },
+              { speaker: "Laila", text: "Yes, it was very exciting and helpful." },
+              { speaker: "Omar", text: "Let's revise the new vocabulary together." },
+              { speaker: "Laila", blank: 3, model: "That's a great idea! Let's start." }
+            ]
+          },
+          q8: {
+            prompt: `Write a paragraph of NINETY (90) words on: ${unitThemes.name}.`,
+            model: `Studying ${unitThemes.name} taught me many useful lessons for my daily life. First, I learned how to organize my thoughts and communicate clearly with my classmates and teachers. Working in pairs and groups helped me gain confidence and respect different opinions. Moreover, practicing new vocabulary and grammar every day improved my reading and writing skills. I always try to use what I learn at school to help my family and community. Learning English is truly an enjoyable journey that opens doors to a bright future.`
+          }
+        };
+      })
+    ];
+
+    /* ===========================================================
+       3. STATE MANAGEMENT (PER-EXAM PROGRESS & SCORES)
+    ============================================================ */
+    let currentExamIndex = 0;
+    let currentFilter = 'all';
+    const examStates = {};
+
+    function getExamState(examId) {
+      if (!examStates[examId]) {
+        examStates[examId] = {
+          q1: [{ val: '', status: null, shown: false }, { val: '', status: null, shown: false }, { val: '', status: null, shown: false }],
+          q2: [null, null, null, null], // { selected: idx, correct: bool, shown: bool }
+          q3: {
+            slots: [null, null, null, null], // word strings
+            activeSlot: 0,
+            checked: false,
+            results: [null, null, null, null],
+            shown: false
+          },
+          q4Mcq: [null, null],
+          q4Open: [{ val: '', shown: false, self: null }, { val: '', shown: false, self: null }, { val: '', shown: false, self: null }, { val: '', shown: false, self: null }],
+          q5: [{ val: '', shown: false, self: null }, { val: '', shown: false, self: null }, { val: '', shown: false, self: null }],
+          q6: [{ val: '', status: null, shown: false }, { val: '', status: null, shown: false }, { val: '', status: null, shown: false }, { val: '', status: null, shown: false }],
+          q7: [{ val: '', shown: false, self: null }, { val: '', shown: false, self: null }, { val: '', shown: false, self: null }],
+          q8: { text: '', shown: false, self: null }
+        };
+      }
+      return examStates[examId];
+    }
+
+    /* ===========================================================
+       4. SMART NORMALIZER (CONTRACTIONS, CASE, PUNCTUATION)
+    ============================================================ */
+    function normalizeEnglish(str) {
+      if (!str) return '';
+      let s = str.toLowerCase().trim();
+      // Replace curly apostrophes
+      s = s.replace(/[’‘]/g, "'");
+      // Expand common contractions
+      const contractions = [
+        [/\bisn't\b/g, 'is not'],
+        [/\baren't\b/g, 'are not'],
+        [/\bwasn't\b/g, 'was not'],
+        [/\bweren't\b/g, 'were not'],
+        [/\bwon't\b/g, 'will not'],
+        [/\bmustn't\b/g, 'must not'],
+        [/\bshouldn't\b/g, 'should not'],
+        [/\bdoesn't\b/g, 'does not'],
+        [/\bdon't\b/g, 'do not'],
+        [/\bdidn't\b/g, 'did not'],
+        [/\bcan't\b/g, 'cannot'],
+        [/\bi'm\b/g, 'i am'],
+        [/\bhe's\b/g, 'he is'],
+        [/\bshe's\b/g, 'she is'],
+        [/\bit's\b/g, 'it is'],
+        [/\bwe're\b/g, 'we are'],
+        [/\bthey're\b/g, 'they are'],
+        [/\byou're\b/g, 'you are']
+      ];
+      contractions.forEach(([rx, rep]) => {
+        s = s.replace(rx, rep);
+      });
+      // Remove punctuation & collapse whitespace
+      s = s.replace(/[.,!?;:"()]/g, '').replace(/\s+/g, ' ').trim();
+      return s;
+    }
+
+    /* ===========================================================
+       5. LIVE SCORE & PROGRESS CALCULATION (OUT OF 30 MARKS)
+    ============================================================ */
+    function calculateScore(exam, st) {
+      let score = 0;
+      let answeredCount = 0;
+      const totalItems = 25; // Total interactive items across Q1..Q8
+
+      // Q1: 3 marks (1 each)
+      st.q1.forEach(item => {
+        if (item.status === 'correct') score += 1;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q2: 4 marks (1 each)
+      st.q2.forEach(item => {
+        if (item && item.correct) score += 1;
+        if (item !== null) answeredCount++;
+      });
+
+      // Q3: 4 marks (1 each)
+      st.q3.results.forEach(res => {
+        if (res === true) score += 1;
+        if (res !== null) answeredCount++;
+      });
+
+      // Q4 MCQs: 1 mark (0.5 each)
+      st.q4Mcq.forEach(item => {
+        if (item && item.correct) score += 0.5;
+        if (item !== null) answeredCount++;
+      });
+
+      // Q4 Open: 4 marks (1 each)
+      st.q4Open.forEach(item => {
+        if (item.self === true) score += 1;
+        if (item.self !== null) answeredCount++;
+      });
+
+      // Q5 Story: 3 marks (1 each)
+      st.q5.forEach(item => {
+        if (item.self === true) score += 1;
+        if (item.self !== null) answeredCount++;
+      });
+
+      // Q6 Rewrite: 4 marks (1 each)
+      st.q6.forEach(item => {
+        if (item.status === 'correct') score += 1;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q7 Dialogue: 3 marks (1 each)
+      st.q7.forEach(item => {
+        if (item.self === true) score += 1;
+        if (item.self !== null) answeredCount++;
+      });
+
+      // Q8 Writing: 4 marks
+      if (st.q8.self === true) score += 4;
+      if (st.q8.self !== null) answeredCount++;
+
+      const pct = Math.round((answeredCount / totalItems) * 100);
+      return { score, pct };
+    }
+
+    function updateHeaderStats() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const { score, pct } = calculateScore(exam, st);
+
+      document.getElementById('examBookBadge').textContent = exam.book === 'book1' ? 'كتاب المراجعة (1)' : 'كتاب الوحدات (2)';
+      document.getElementById('currentExamTitle').textContent = exam.title;
+      document.getElementById('liveScoreDisplay').textContent = `${score} / 30`;
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+      document.getElementById('progressPercentText').textContent = `${pct}%`;
+    }
+
+    /* ===========================================================
+       6. NAVIGATION & FILTERING (TABS, DROPDOWN, PILLS)
+    ============================================================ */
+    function setBookFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-tab').forEach(btn => {
+        btn.classList.remove('bg-navy', 'text-white', 'shadow');
+        btn.classList.add('text-slate-700', 'hover:bg-white');
+      });
+      const activeBtn = document.getElementById(`tab-${filter}`);
+      activeBtn.classList.add('bg-navy', 'text-white', 'shadow');
+      activeBtn.classList.remove('text-slate-700', 'hover:bg-white');
+
+      renderNavControls();
+    }
+
+    function renderNavControls() {
+      const filtered = EXAMS_DATA.map((ex, index) => ({ ...ex, index }))
+        .filter(ex => currentFilter === 'all' || ex.book === currentFilter);
+
+      // Populate Dropdown
+      const dropdown = document.getElementById('examDropdown');
+      dropdown.innerHTML = filtered.map(ex =>
+        `<option value="${ex.index}" ${ex.index === currentExamIndex ? 'selected' : ''}>${ex.title}</option>`
+      ).join('');
+
+      // Populate Pills
+      const pills = document.getElementById('examPillsContainer');
+      pills.innerHTML = filtered.map(ex => {
+        const isActive = ex.index === currentExamIndex;
+        const baseCls = isActive
+          ? 'bg-crimson text-white border-crimson shadow-md scale-105'
+          : 'bg-slate-100 text-navy border-slate-200 hover:bg-navy hover:text-white';
+        return `
+          <button onclick="selectExam(${ex.index})"
+            class="shrink-0 px-3.5 py-1.5 rounded-full border text-xs font-english font-bold transition ${baseCls}">
+            ${ex.shortLabel}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectExam(index) {
+      window.speechSynthesis && window.speechSynthesis.cancel();
+      currentExamIndex = index;
+      renderNavControls();
+      renderExam();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ===========================================================
+       7. RENDER CURRENT EXAM (ALL 8 SECTIONS)
+    ============================================================ */
+    function renderExam() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      updateHeaderStats();
+
+      const container = document.getElementById('examContentArea');
+      container.innerHTML = `
+        <!-- =====================================================
+             Q1: LISTEN AND COMPLETE (3 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q1</span>
+              <h2 class="font-bold text-sm sm:text-base">استمع إلى النص وأكمل الفراغات <span class="en-inline text-slate-300 text-xs sm:text-sm">(Listen and complete)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">3 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-4">
+            <!-- Audio Controls -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <button onclick="speakListeningText(\`${exam.listenScript.replace(/`/g, '')}\`)"
+                  class="bg-crimson hover:bg-crimson-dark text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow flex items-center gap-2 transition">
+                  <span>تشغيل نص الاستماع 🔊</span>
+                </button>
+                <div class="flex items-center bg-slate-200 p-1 rounded-xl text-xs font-english font-bold">
+                  <button onclick="setSpeechRate(1.0)" data-rate="1" class="rate-btn px-2.5 py-1 rounded-lg bg-navy text-white transition">1x</button>
+                  <button onclick="setSpeechRate(0.8)" data-rate="0.8" class="rate-btn px-2.5 py-1 rounded-lg bg-white text-navy transition">0.8x</button>
+                </div>
+              </div>
+
+              <button onclick="toggleElement('listenTranscriptBox')"
+                class="text-xs sm:text-sm font-bold text-navy hover:text-crimson underline">
+                👁 عرض نص الاستماع للقراءة
+              </button>
+            </div>
+
+            <!-- Collapsible Transcript -->
+            <div id="listenTranscriptBox" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-4 en-text text-sm text-slate-800 leading-relaxed">
+              <strong class="text-navy block mb-1">Listening Script:</strong>
+              "${exam.listenScript}"
+            </div>
+
+            <!-- 3 Listening Blanks -->
+            <div class="space-y-3">
+              ${exam.q1.map((item, i) => {
+                const s = st.q1[i];
+                const parts = item.prompt.split('___');
+                let borderCls = 'border-slate-300 focus:border-navy';
+                if (s.status === 'correct') borderCls = 'border-green-600 bg-green-50 text-green-900 font-bold';
+                if (s.status === 'wrong') borderCls = 'border-red-600 bg-red-50 text-red-900';
+
+                return `
+                  <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="en-text text-sm sm:text-base font-medium text-slate-800 flex flex-wrap items-center gap-2">
+                      <span>${parts[0]}</span>
+                      <input type="text" id="q1-input-${i}" value="${escapeHtml(s.val)}"
+                        oninput="stUpdateQ1Val(${i}, this.value)"
+                        placeholder="Type word..."
+                        class="en-text px-3 py-1.5 rounded-lg border-2 ${borderCls} text-sm w-36 focus:outline-none transition" />
+                      <span>${parts[1] || ''}</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 shrink-0">
+                      <button onclick="checkQ1(${i})"
+                        class="px-3 py-1.5 rounded-lg bg-navy hover:bg-navy-light text-white text-xs font-bold transition">
+                        تحقق
+                      </button>
+                      <button onclick="showQ1Answer(${i})"
+                        class="px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold transition">
+                        إظهار الإجابة
+                      </button>
+                    </div>
+                  </div>
+                  ${s.status === 'correct' ? `<div class="text-xs font-bold text-green-700 pr-2">✔ أحسنت! إجابة صحيحة (+1 درجة)</div>` : ''}
+                  ${s.status === 'wrong' ? `<div class="text-xs font-bold text-red-700 pr-2">✘ إجابة غير صحيحة، حاول مرة أخرى أو اعرض الإجابة.</div>` : ''}
+                  ${s.shown ? `<div class="text-xs font-bold text-navy pr-2">💡 الإجابة الصحيحة: <span class="en-inline font-extrabold text-green-700">${item.answer}</span></div>` : ''}
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q2: CHOOSE THE CORRECT ANSWER (4 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q2</span>
+              <h2 class="font-bold text-sm sm:text-base">اختر الإجابة الصحيحة <span class="en-inline text-slate-300 text-xs sm:text-sm">(Choose the correct answer from a, b, c or d)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">4 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-5">
+            ${exam.q2.map((item, qIdx) => {
+              const ansObj = st.q2[qIdx];
+              return `
+                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-3">
+                  <p class="en-text font-semibold text-sm sm:text-base text-slate-900">${item.q}</p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    ${item.opts.map((opt, oIdx) => {
+                      let cardCls = 'bg-white border-slate-200 hover:border-navy text-slate-800';
+                      if (ansObj) {
+                        if (ansObj.selected === oIdx) {
+                          cardCls = ansObj.correct
+                            ? 'bg-green-100 border-green-600 text-green-900 font-bold'
+                            : 'bg-red-100 border-red-600 text-red-900 font-bold';
+                        } else if (ansObj.shown && oIdx === item.ans) {
+                          cardCls = 'bg-green-100 border-green-600 text-green-900 font-bold';
+                        }
+                      }
+                      return `
+                        <button onclick="selectQ2Option(${qIdx}, ${oIdx})"
+                          class="en-text p-3 rounded-xl border-2 text-sm text-left transition flex items-center justify-between ${cardCls}">
+                          <span>${opt}</span>
+                          ${ansObj && ansObj.selected === oIdx ? (ansObj.correct ? '<span>✔</span>' : '<span>✘</span>') : ''}
+                        </button>
+                      `;
+                    }).join('')}
+                  </div>
+
+                  ${ansObj ? `
+                    <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                      <span class="text-xs font-extrabold ${ansObj.correct ? 'text-green-700' : 'text-red-700'}">
+                        ${ansObj.correct ? '✔ أحسنت! إجابة صحيحة (+1 درجة)' : '✘ حاول مرة أخرى'}
+                      </span>
+                      <div class="flex items-center gap-2">
+                        ${!ansObj.correct ? `
+                          <button onclick="resetQ2Item(${qIdx})" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800">
+                            إعادة المحاولة
+                          </button>
+                          <button onclick="showQ2Answer(${qIdx})" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-navy text-white">
+                            إظهار الإجابة
+                          </button>
+                        ` : ''}
+                      </div>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q3: READ AND COMPLETE WITH WORDS IN THE BOX (4 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q3</span>
+              <h2 class="font-bold text-sm sm:text-base">اقرأ وأكمل النص بالكلمات المساعدة <span class="en-inline text-slate-300 text-xs sm:text-sm">(Read and complete)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">4 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-4">
+            <!-- Word Bank -->
+            <div class="bg-navy/5 border-2 border-dashed border-navy/30 rounded-xl p-3.5">
+              <p class="text-xs font-bold text-navy mb-2">اضغط على الكلمة لوضعها في الفراغ النشط (أو اضغط على الفراغ لإعادة الكلمة):</p>
+              <div class="en-text flex flex-wrap gap-2 justify-center">
+                ${exam.q3.words.map(word => {
+                  const isUsed = st.q3.slots.includes(word);
+                  return `
+                    <button onclick="clickWordBank('${word}')" ${isUsed ? 'disabled' : ''}
+                      class="px-4 py-2 rounded-xl font-bold text-sm border-2 transition ${
+                        isUsed
+                          ? 'bg-slate-200 border-slate-300 text-slate-400 cursor-not-allowed line-through'
+                          : 'bg-white border-navy text-navy hover:bg-navy hover:text-white shadow-sm cursor-pointer'
+                      }">
+                      ${word}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <!-- Paragraph with 4 Interactive Blanks -->
+            <div class="en-text bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-5 text-sm sm:text-base leading-loose text-slate-800">
+              ${exam.q3.textParts.map((part, idx) => {
+                if (idx === exam.q3.textParts.length - 1) return `<span>${part}</span>`;
+                const filledWord = st.q3.slots[idx];
+                const isActive = st.q3.activeSlot === idx;
+                const res = st.q3.results[idx];
+
+                let slotStyle = isActive
+                  ? 'border-crimson bg-crimson/10 text-crimson ring-2 ring-crimson/30'
+                  : 'border-navy/40 bg-white text-navy';
+                if (res === true) slotStyle = 'border-green-600 bg-green-100 text-green-900';
+                if (res === false) slotStyle = 'border-red-600 bg-red-100 text-red-900';
+
+                return `
+                  <span>${part}</span>
+                  <button onclick="clickQ3Slot(${idx})"
+                    class="inline-flex items-center justify-center min-w-[110px] px-3 py-0.5 mx-1 rounded-lg border-2 font-bold text-sm transition ${slotStyle}">
+                    (${idx + 1}) ${filledWord ? filledWord : '______'}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Action Buttons & Answer Reveal -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <button onclick="checkQ3()"
+                  class="bg-navy hover:bg-navy-light text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow transition">
+                  ✔ تحقق من الإجابات
+                </button>
+                <button onclick="showQ3Answers()"
+                  class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition">
+                  💡 إظهار الإجابات
+                </button>
+              </div>
+              ${st.q3.checked ? `
+                <span class="text-xs sm:text-sm font-extrabold text-navy">
+                  النتيجة: ${st.q3.results.filter(r => r === true).length} / 4
+                </span>
+              ` : ''}
+            </div>
+
+            ${st.q3.shown ? `
+              <div class="bg-green-50 border border-green-300 rounded-xl p-3 text-xs sm:text-sm text-green-900 font-bold">
+                الإجابات الصحيحة: <span class="en-inline">${exam.q3.answers.map((a, i) => `(${i + 1}) ${a}`).join(' — ')}</span>
+              </div>
+            ` : ''}
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q4: READING COMPREHENSION (5 MARKS: 2 MCQs + 4 OPEN)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q4</span>
+              <h2 class="font-bold text-sm sm:text-base">اقرأ القطعة ثم أجب عن الأسئلة <span class="en-inline text-slate-300 text-xs sm:text-sm">(Reading Comprehension)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">5 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-5">
+            <!-- Styled Reading Passage Card -->
+            <div class="bg-amber-50/70 border-r-4 border-crimson rounded-xl p-4 sm:p-5 shadow-inner">
+              <div class="text-xs font-extrabold text-crimson mb-2">📖 قطعة الفهم (Read the following text carefully):</div>
+              <p class="en-text text-sm sm:text-base leading-relaxed text-slate-900 font-medium">
+                ${exam.q4.passage}
+              </p>
+            </div>
+
+            <!-- A. 2 Auto-graded MCQs (0.5 mark each) -->
+            <div class="space-y-3">
+              <h3 class="text-xs sm:text-sm font-extrabold text-navy">أولاً: اختر الإجابة الصحيحة (نصف درجة لكل نقطة):</h3>
+              ${exam.q4.mcqs.map((m, mIdx) => {
+                const ansObj = st.q4Mcq[mIdx];
+                return `
+                  <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2.5">
+                    <p class="en-text font-semibold text-sm text-slate-900">${m.q}</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      ${m.opts.map((opt, oIdx) => {
+                        let cls = 'bg-white border-slate-200 hover:border-navy text-slate-800';
+                        if (ansObj) {
+                          if (ansObj.selected === oIdx) {
+                            cls = ansObj.correct ? 'bg-green-100 border-green-600 text-green-900 font-bold' : 'bg-red-100 border-red-600 text-red-900 font-bold';
+                          } else if (oIdx === m.ans) {
+                            cls = 'bg-green-100 border-green-600 text-green-900 font-bold';
+                          }
+                        }
+                        return `
+                          <button onclick="selectQ4Mcq(${mIdx}, ${oIdx})"
+                            class="en-text p-2.5 rounded-xl border-2 text-xs sm:text-sm text-left transition ${cls}">
+                            ${opt}
+                          </button>
+                        `;
+                      }).join('')}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- B. 4 Open-ended Comprehension Questions (1 mark each) -->
+            <div class="space-y-3">
+              <h3 class="text-xs sm:text-sm font-extrabold text-navy">ثانياً: أجب عن الأسئلة المقالية (درجة واحدة لكل سؤال):</h3>
+              ${exam.q4.open.map((op, oIdx) => {
+                const s = st.q4Open[oIdx];
+                return renderSelfMarkQuestion('q4Open', oIdx, op.q, op.model, s);
+              }).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q5: STORY QUESTIONS (3 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q5</span>
+              <h2 class="font-bold text-sm sm:text-base">القصة المقررة: <span class="en-inline text-amber-300">${exam.q5.storyTitle}</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">3 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-3">
+            ${exam.q5.questions.map((sq, idx) => renderSelfMarkQuestion('q5', idx, sq.q, sq.model, st.q5[idx])).join('')}
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q6: REWRITE THE SENTENCES (4 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q6</span>
+              <h2 class="font-bold text-sm sm:text-base">أعد كتابة الجمل مستخدماً الكلمة بين القوسين <span class="en-inline text-slate-300 text-xs sm:text-sm">(Rewrite)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">4 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-4">
+            ${exam.q6.map((rw, idx) => {
+              const s = st.q6[idx];
+              let inpCls = 'border-slate-300 focus:border-navy';
+              if (s.status === 'correct') inpCls = 'border-green-600 bg-green-50 text-green-900 font-bold';
+              if (s.status === 'wrong') inpCls = 'border-red-600 bg-red-50 text-red-900';
+
+              return `
+                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2.5">
+                  <div class="en-text flex flex-wrap items-center gap-2 text-sm sm:text-base font-semibold text-slate-900">
+                    <span>${rw.orig}</span>
+                    <span class="px-2.5 py-0.5 rounded-lg bg-crimson/10 border border-crimson/30 text-crimson font-extrabold text-xs sm:text-sm">
+                      (${rw.cue})
+                    </span>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row gap-2">
+                    <input type="text" value="${escapeHtml(s.val)}"
+                      oninput="stUpdateQ6Val(${idx}, this.value)"
+                      placeholder="Write the complete sentence here..."
+                      class="en-text flex-1 px-3.5 py-2 rounded-xl border-2 ${inpCls} text-sm focus:outline-none transition" />
+                    <div class="flex items-center gap-2 shrink-0">
+                      <button onclick="checkQ6(${idx})"
+                        class="px-3.5 py-2 rounded-xl bg-navy hover:bg-navy-light text-white text-xs font-bold transition">
+                        تحقق
+                      </button>
+                      <button onclick="showQ6Answer(${idx})"
+                        class="px-3.5 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold transition">
+                        إظهار الإجابة
+                      </button>
+                    </div>
+                  </div>
+
+                  ${s.status === 'correct' ? `<div class="text-xs font-bold text-green-700">✔ إجابة صحيحة! (+1 درجة)</div>` : ''}
+                  ${s.status === 'wrong' ? `<div class="text-xs font-bold text-red-700">✘ تأكد من القواعد وعلامات الترقيم أو اعرض الإجابة النموذجية.</div>` : ''}
+                  ${s.shown ? `<div class="text-xs font-bold text-navy">💡 الإجابة النموذجية: <span class="en-inline font-extrabold text-green-700">${rw.ans[0]}</span></div>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q7: COMPLETE THE FOLLOWING DIALOGUE (3 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q7</span>
+              <h2 class="font-bold text-sm sm:text-base">أكمل المحادثة التالية <span class="en-inline text-slate-300 text-xs sm:text-sm">(Complete the dialogue)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">3 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-4">
+            <div class="en-text bg-navy/5 border border-navy/20 rounded-xl p-3 text-xs sm:text-sm font-bold text-navy">
+              Context: ${exam.q7.context}
+            </div>
+
+            <div class="space-y-3">
+              ${exam.q7.turns.map((turn, tIdx) => {
+                const isFirstSpeaker = tIdx % 2 === 0;
+                const alignCls = isFirstSpeaker ? 'bg-slate-100 border-slate-200' : 'bg-blue-50/70 border-blue-200';
+                if (!turn.blank) {
+                  return `
+                    <div class="p-3.5 rounded-2xl border ${alignCls} en-text text-sm">
+                      <span class="font-extrabold text-navy">${turn.speaker}:</span>
+                      <span class="text-slate-800 ml-1">${turn.text}</span>
+                    </div>
+                  `;
+                }
+                const bIdx = turn.blank - 1;
+                const s = st.q7[bIdx];
+                return `
+                  <div class="p-3.5 rounded-2xl border-2 border-crimson/30 bg-white space-y-2.5">
+                    <div class="en-text flex flex-col sm:flex-row sm:items-center gap-2 text-sm">
+                      <span class="font-extrabold text-crimson shrink-0">${turn.speaker} (${turn.blank}):</span>
+                      <input type="text" value="${escapeHtml(s.val)}"
+                        oninput="stUpdateSelfText('q7', ${bIdx}, this.value)"
+                        placeholder="Type the missing sentence/question..."
+                        class="en-text flex-1 px-3 py-1.5 rounded-lg border border-slate-300 focus:border-navy focus:outline-none" />
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <button onclick="toggleSelfModel('q7', ${bIdx})"
+                        class="text-xs font-bold px-3 py-1.5 rounded-lg bg-navy text-white hover:bg-navy-light transition">
+                        💡 إظهار الإجابة النموذجية
+                      </button>
+                      <div class="flex items-center gap-1.5">
+                        <button onclick="setSelfMark('q7', ${bIdx}, true)"
+                          class="text-xs font-bold px-2.5 py-1 rounded-lg border transition ${s.self === true ? 'bg-green-600 text-white border-green-600' : 'bg-green-50 text-green-800 border-green-300 hover:bg-green-100'}">
+                          ✔ إجابتي صحيحة (+1)
+                        </button>
+                        <button onclick="setSelfMark('q7', ${bIdx}, false)"
+                          class="text-xs font-bold px-2.5 py-1 rounded-lg border transition ${s.self === false ? 'bg-red-600 text-white border-red-600' : 'bg-red-50 text-red-800 border-red-300 hover:bg-red-100'}">
+                          ✘ أحتاج مراجعة
+                        </button>
+                      </div>
+                    </div>
+                    ${s.shown ? `
+                      <div class="en-text bg-green-50 border border-green-200 rounded-lg p-2.5 text-xs sm:text-sm text-green-900 font-semibold">
+                        Model Answer: ${turn.model}
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             Q8: WRITING 90 WORDS (4 MARKS)
+        ====================================================== -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="bg-crimson text-white font-english font-black text-xs px-2.5 py-1 rounded-lg">Q8</span>
+              <h2 class="font-bold text-sm sm:text-base">التعبير الكتابي <span class="en-inline text-slate-300 text-xs sm:text-sm">(Write 90 words)</span></h2>
+            </div>
+            <span class="bg-white/15 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">4 درجات</span>
+          </div>
+
+          <div class="p-4 sm:p-6 space-y-4">
+            <div class="en-text bg-slate-100 border-l-4 border-navy p-3.5 rounded-r-xl text-sm sm:text-base font-bold text-navy">
+              ${exam.q8.prompt}
+            </div>
+
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-slate-600">اكتب موضوعك باللغة الإنجليزية في المربع التالي:</span>
+                <span id="wordCountBadge" class="px-3 py-1 rounded-full bg-navy text-white">
+                  عدد الكلمات: ${countWords(st.q8.text)} / 90
+                </span>
+              </div>
+              <textarea rows="6" oninput="updateWritingText(this.value)"
+                placeholder="Start writing your 90-word paragraph / email / post here..."
+                class="en-text w-full p-4 rounded-xl border-2 border-slate-300 focus:border-navy focus:outline-none text-sm sm:text-base leading-relaxed">${escapeHtml(st.q8.text)}</textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <button onclick="toggleWritingModel()"
+                class="px-4 py-2 rounded-xl bg-navy hover:bg-navy-light text-white text-xs sm:text-sm font-bold transition">
+                📖 نموذج إجابة استرشادي (90 كلمة)
+              </button>
+
+              <div class="flex items-center gap-2">
+                <button onclick="setWritingSelfMark(true)"
+                  class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${st.q8.self === true ? 'bg-green-600 text-white border-green-600' : 'bg-green-50 text-green-800 border-green-300 hover:bg-green-100'}">
+                  ✔ أتممت الكتابة بنجاح (+4 درجات)
+                </button>
+                <button onclick="setWritingSelfMark(false)"
+                  class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${st.q8.self === false ? 'bg-red-600 text-white border-red-600' : 'bg-red-50 text-red-800 border-red-300 hover:bg-red-100'}">
+                  ✘ أحتاج تحسين
+                </button>
+              </div>
+            </div>
+
+            ${st.q8.shown ? `
+              <div class="en-text bg-amber-50 border border-amber-300 rounded-xl p-4 text-sm text-slate-900 leading-relaxed whitespace-pre-line">
+                <strong class="text-navy block mb-1">Model Answer (Approx. 90 words):</strong>
+                ${exam.q8.model}
+              </div>
+            ` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    /* Helper to render Open Comprehension & Story self-marking cards */
+    function renderSelfMarkQuestion(groupKey, idx, questionText, modelText, stateObj) {
+      return `
+        <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2.5">
+          <p class="en-text font-semibold text-sm text-slate-900">${questionText}</p>
+          <input type="text" value="${escapeHtml(stateObj.val)}"
+            oninput="stUpdateSelfText('${groupKey}', ${idx}, this.value)"
+            placeholder="Write your answer here..."
+            class="en-text w-full px-3.5 py-2 rounded-lg border border-slate-300 focus:border-navy focus:outline-none text-sm bg-white" />
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <button onclick="toggleSelfModel('${groupKey}', ${idx})"
+              class="text-xs font-bold px-3 py-1.5 rounded-lg bg-navy text-white hover:bg-navy-light transition">
+              💡 إظهار الإجابة النموذجية
+            </button>
+            <div class="flex items-center gap-1.5">
+              <button onclick="setSelfMark('${groupKey}', ${idx}, true)"
+                class="text-xs font-bold px-2.5 py-1 rounded-lg border transition ${stateObj.self === true ? 'bg-green-600 text-white border-green-600' : 'bg-green-50 text-green-800 border-green-300 hover:bg-green-100'}">
+                ✔ إجابتي صحيحة (+1)
+              </button>
+              <button onclick="setSelfMark('${groupKey}', ${idx}, false)"
+                class="text-xs font-bold px-2.5 py-1 rounded-lg border transition ${stateObj.self === false ? 'bg-red-600 text-white border-red-600' : 'bg-red-50 text-red-800 border-red-300 hover:bg-red-100'}">
+                ✘ أحتاج مراجعة
+              </button>
+            </div>
+          </div>
+
+          ${stateObj.shown ? `
+            <div class="en-text bg-green-50 border border-green-200 rounded-lg p-2.5 text-xs sm:text-sm text-green-900 font-semibold">
+              Model Answer: ${modelText}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    /* ===========================================================
+       8. INTERACTIVE HANDLERS FOR ALL QUESTION TYPES
+    ============================================================ */
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function toggleElement(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden');
+    }
+
+    // Q1 Handlers
+    function stUpdateQ1Val(idx, val) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q1[idx].val = val;
+    }
+    function checkQ1(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const userAns = normalizeEnglish(st.q1[idx].val);
+      const correctAns = normalizeEnglish(exam.q1[idx].answer);
+      const isCorrect = userAns === correctAns;
+      st.q1[idx].status = isCorrect ? 'correct' : 'wrong';
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+    function showQ1Answer(idx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q1[idx].shown = true;
+      renderExam();
+    }
+
+    // Q2 Handlers
+    function selectQ2Option(qIdx, oIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const isCorrect = oIdx === exam.q2[qIdx].ans;
+      st.q2[qIdx] = { selected: oIdx, correct: isCorrect, shown: false };
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+    function resetQ2Item(qIdx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q2[qIdx] = null;
+      renderExam();
+    }
+    function showQ2Answer(qIdx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      if (!st.q2[qIdx]) st.q2[qIdx] = { selected: -1, correct: false, shown: true };
+      else st.q2[qIdx].shown = true;
+      renderExam();
+    }
+
+    // Q3 Word Bank Handlers
+    function clickWordBank(word) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      let target = st.q3.activeSlot;
+      if (st.q3.slots[target] !== null) {
+        const firstEmpty = st.q3.slots.findIndex(s => s === null);
+        if (firstEmpty === -1) return;
+        target = firstEmpty;
+      }
+      st.q3.slots[target] = word;
+      st.q3.checked = false;
+      st.q3.results = [null, null, null, null];
+      const nextEmpty = st.q3.slots.findIndex(s => s === null);
+      st.q3.activeSlot = nextEmpty !== -1 ? nextEmpty : target;
+      renderExam();
+    }
+    function clickQ3Slot(idx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      if (st.q3.slots[idx] !== null) {
+        st.q3.slots[idx] = null;
+        st.q3.checked = false;
+        st.q3.results = [null, null, null, null];
+      }
+      st.q3.activeSlot = idx;
+      renderExam();
+    }
+    function checkQ3() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      st.q3.checked = true;
+      st.q3.results = st.q3.slots.map((w, i) => normalizeEnglish(w) === normalizeEnglish(exam.q3.answers[i]));
+      const allGood = st.q3.results.every(r => r === true);
+      playTone(allGood ? 'correct' : 'wrong');
+      renderExam();
+    }
+    function showQ3Answers() {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q3.shown = true;
+      renderExam();
+    }
+
+    // Q4 MCQ Handlers
+    function selectQ4Mcq(mIdx, oIdx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const isCorrect = oIdx === exam.q4.mcqs[mIdx].ans;
+      st.q4Mcq[mIdx] = { selected: oIdx, correct: isCorrect };
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+
+    // Self-Mark Handlers (Q4 Open, Q5 Story, Q7 Dialogue)
+    function stUpdateSelfText(group, idx, val) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st[group][idx].val = val;
+    }
+    function toggleSelfModel(group, idx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st[group][idx].shown = !st[group][idx].shown;
+      renderExam();
+    }
+    function setSelfMark(group, idx, isCorrect) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st[group][idx].self = isCorrect;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+
+    // Q6 Rewrite Handlers
+    function stUpdateQ6Val(idx, val) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q6[idx].val = val;
+    }
+    function checkQ6(idx) {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const userNorm = normalizeEnglish(st.q6[idx].val);
+      const validNorms = exam.q6[idx].ans.map(a => normalizeEnglish(a));
+      const isCorrect = validNorms.includes(userNorm);
+      st.q6[idx].status = isCorrect ? 'correct' : 'wrong';
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+    function showQ6Answer(idx) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q6[idx].shown = true;
+      renderExam();
+    }
+
+    // Q8 Writing Handlers
+    function countWords(text) {
+      const trimmed = (text || '').trim();
+      if (!trimmed) return 0;
+      return trimmed.split(/\s+/).length;
+    }
+    function updateWritingText(val) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q8.text = val;
+      const badge = document.getElementById('wordCountBadge');
+      if (badge) {
+        const cnt = countWords(val);
+        badge.textContent = `عدد الكلمات: ${cnt} / 90`;
+        badge.className = cnt >= 85
+          ? 'px-3 py-1 rounded-full bg-green-600 text-white'
+          : 'px-3 py-1 rounded-full bg-navy text-white';
+      }
+    }
+    function toggleWritingModel() {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q8.shown = !st.q8.shown;
+      renderExam();
+    }
+    function setWritingSelfMark(isCorrect) {
+      const st = getExamState(EXAMS_DATA[currentExamIndex].id);
+      st.q8.self = isCorrect;
+      playTone(isCorrect ? 'correct' : 'wrong');
+      renderExam();
+    }
+
+    /* ===========================================================
+       9. MODALS: SUMMARY & RESET CONFIRMATION
+    ============================================================ */
+    function openSummaryModal() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      const st = getExamState(exam.id);
+      const { score } = calculateScore(exam, st);
+      const percent = Math.round((score / 30) * 100);
+
+      let grade = 'حاول مرة أخرى';
+      let emoji = '💪';
+      let badgeCls = 'bg-red-100 text-red-800';
+      let msg = 'لا تيأس! راجع الأخطاء واستمع للنصوص مرة أخرى وستحقق نتيجة أفضل.';
+
+      if (percent >= 85) {
+        grade = 'ممتاز (Excellent)';
+        emoji = '🏆';
+        badgeCls = 'bg-emerald-100 text-emerald-800';
+        msg = 'ما شاء الله! مستوى متميز يؤهلك للدرجة النهائية في امتحان الفصل الدراسي الأول.';
+        playTone('correct');
+      } else if (percent >= 75) {
+        grade = 'جيد جداً (Very Good)';
+        emoji = '🌟';
+        badgeCls = 'bg-blue-100 text-blue-800';
+        msg = 'أداء رائع جداً! قليل من المراجعة وستصل إلى القمة.';
+        playTone('correct');
+      } else if (percent >= 60) {
+        grade = 'جيد (Good)';
+        emoji = '👍';
+        badgeCls = 'bg-amber-100 text-amber-800';
+        msg = 'بداية جيدة! ركز على أسئلة إعادة الكتابة (Rewrite) والقطعة لزيادة درجاتك.';
+      }
+
+      document.getElementById('modalEmoji').textContent = emoji;
+      document.getElementById('modalGradeTitle').textContent = grade;
+      document.getElementById('modalExamName').textContent = exam.title;
+      document.getElementById('modalScoreFraction').textContent = `${score} / 30`;
+      const pctEl = document.getElementById('modalPercentage');
+      pctEl.textContent = `النسبة المئوية: ${percent}%`;
+      pctEl.className = `inline-block mt-2 px-3 py-1 rounded-full text-xs font-extrabold ${badgeCls}`;
+      document.getElementById('modalFeedbackMsg').textContent = msg;
+
+      document.getElementById('summaryModal').classList.remove('hidden');
+    }
+
+    function closeSummaryModal() {
+      document.getElementById('summaryModal').classList.add('hidden');
+    }
+
+    function goToNextExam() {
+      closeSummaryModal();
+      const nextIdx = (currentExamIndex + 1) % EXAMS_DATA.length;
+      selectExam(nextIdx);
+    }
+
+    function openResetConfirm() {
+      document.getElementById('resetModal').classList.remove('hidden');
+    }
+    function closeResetConfirm() {
+      document.getElementById('resetModal').classList.add('hidden');
+    }
+    function confirmResetExam() {
+      const exam = EXAMS_DATA[currentExamIndex];
+      delete examStates[exam.id];
+      closeResetConfirm();
+      renderExam();
+    }
+
+    /* ===========================================================
+       10. INITIALIZE APP ON LOAD
+    ============================================================ */
+    window.addEventListener('DOMContentLoaded', () => {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+      }
+      renderNavControls();
+      renderExam();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس إنجليزي - اختبارات الصف الأول الابتدائي (المعاصر ٢٠٢٦ / ٢٠٢٧)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1E40;
+      --crimson: #C8102E;
+      --bg-offwhite: #F8FAFC;
+      --success-green: #16A34A;
+      --success-tint: #DCFCE7;
+      --error-red: #DC2626;
+      --error-tint: #FEE2E2;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-offwhite);
+      color: var(--navy);
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .en-font {
+      font-family: 'Nunito', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    /* Four-line primary handwriting guide */
+    .handwriting-guide {
+      position: relative;
+      background-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        transparent 18%,
+        #93C5FD 19%,
+        transparent 20%,
+        transparent 44%,
+        #F87171 45%,
+        transparent 46%,
+        transparent 70%,
+        #F87171 71%,
+        transparent 72%,
+        transparent 94%,
+        #93C5FD 95%,
+        transparent 96%
+      );
+      background-size: 100% 64px;
+      line-height: 64px;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.92); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+
+    .animate-pop {
+      animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .animate-shake {
+      animation: shake 0.3s ease-in-out;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #E2E8F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0B1E40;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen bg-[#F8FAFC] text-[#0B1E40]">
+
+  <!-- Top Brand Header & Control Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-4 border-[#0B1E40] shadow-md">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        
+        <!-- Brand Logo SVG & Title -->
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <!-- Inline SVG Brand Logo: Dars English -->
+            <svg width="215" height="72" viewBox="0 0 340 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 drop-shadow-sm" aria-label="Dars English Logo">
+              <!-- Big Ben Silhouette on the Right -->
+              <g transform="translate(278, 6)">
+                <polygon points="18,0 10,18 26,18" fill="#0B1E40"/>
+                <rect x="16" y="0" width="4" height="5" fill="#C8102E"/>
+                <rect x="8" y="18" width="20" height="8" rx="1" fill="#0B1E40"/>
+                <rect x="6" y="26" width="24" height="24" rx="2" fill="#0B1E40"/>
+                <circle cx="18" cy="38" r="8" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+                <line x1="18" y1="38" x2="18" y2="33" stroke="#0B1E40" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="18" y1="38" x2="22" y2="38" stroke="#C8102E" stroke-width="1.8" stroke-linecap="round"/>
+                <rect x="8" y="50" width="20" height="44" fill="#0B1E40"/>
+                <line x1="13" y1="54" x2="13" y2="90" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.4"/>
+                <line x1="18" y1="54" x2="18" y2="90" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.4"/>
+                <line x1="23" y1="54" x2="23" y2="90" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.4"/>
+              </g>
+
+              <!-- Speech Bubble -->
+              <path d="M24 14 H246 C257 14 266 23 266 34 V56 C266 67 257 76 246 76 H95 L72 92 L78 76 H24 C13 76 4 67 4 56 V34 C4 23 13 14 24 14 Z" fill="#FFFFFF" stroke="#0B1E40" stroke-width="3.5"/>
+
+              <!-- ENGLISH Text inside Bubble -->
+              <text x="132" y="52" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="31" letter-spacing="1.5">
+                <tspan fill="#C8102E">ENG</tspan><tspan fill="#0B1E40">LISH</tspan>
+              </text>
+
+              <!-- Red Underline + 3 Dots -->
+              <rect x="58" y="58" width="122" height="3.5" rx="1.75" fill="#C8102E"/>
+              <circle cx="188" cy="59.75" r="2.3" fill="#0B1E40"/>
+              <circle cx="196" cy="59.75" r="2.3" fill="#C8102E"/>
+              <circle cx="204" cy="59.75" r="2.3" fill="#0B1E40"/>
+
+              <!-- Circular UK Flag Badge on Top Right of Bubble -->
+              <g transform="translate(256, 18)">
+                <circle cx="0" cy="0" r="15" fill="#012169" stroke="#FFFFFF" stroke-width="2.5"/>
+                <clipPath id="ukClip">
+                  <circle cx="0" cy="0" r="13.5"/>
+                </clipPath>
+                <g clip-path="url(#ukClip)">
+                  <path d="M-15,-15 L15,15 M15,-15 L-15,15" stroke="#FFFFFF" stroke-width="4.5"/>
+                  <path d="M-15,-15 L15,15 M15,-15 L-15,15" stroke="#C8102E" stroke-width="2.2"/>
+                  <path d="M0,-15 V15 M-15,0 H15" stroke="#FFFFFF" stroke-width="6.5"/>
+                  <path d="M0,-15 V15 M-15,0 H15" stroke="#C8102E" stroke-width="3.8"/>
+                </g>
+              </g>
+
+              <!-- Open Navy Book at Bottom -->
+              <g transform="translate(115, 84)">
+                <path d="M0 6 C14 0 28 2 36 10 C44 2 58 0 72 6 V22 C58 16 44 18 36 25 C28 18 14 16 0 22 Z" fill="#0B1E40"/>
+                <path d="M3 8 C15 3 27 5 35 12 V22 C27 16 15 14 3 19 Z" fill="#FFFFFF"/>
+                <path d="M69 8 C57 3 45 5 37 12 V22 C45 16 57 14 69 19 Z" fill="#FFFFFF"/>
+                <line x1="36" y1="10" x2="36" y2="25" stroke="#C8102E" stroke-width="2"/>
+              </g>
+            </svg>
+
+            <!-- Arabic Title & Tagline -->
+            <div class="flex flex-col">
+              <div class="flex items-center gap-2">
+                <h1 class="text-2xl sm:text-3xl font-black tracking-tight leading-none">
+                  <span class="text-[#0B1E40]">درس</span>
+                  <span class="text-[#C8102E]">إنجليزي</span>
+                </h1>
+                <!-- Red YouTube Play Icon -->
+                <span class="inline-flex items-center justify-center w-7 h-5 rounded-md bg-[#C8102E] text-white shadow-sm" title="قناة درس إنجليزي">
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </span>
+              </div>
+              <p class="text-xs sm:text-sm font-bold text-[#0B1E40]/80 mt-1">
+                • تعلم الإنجليزية .. بثقة وسهولة •
+              </p>
+              <span class="text-[11px] font-bold text-[#C8102E] mt-0.5">
+                الصف الأول الابتدائي • الترم الأول (المعاصر ٢٠٢٦ / ٢٠٢٧)
+              </span>
+            </div>
+          </div>
+
+          <!-- Mute Toggle for Mobile -->
+          <button id="muteBtnMobile" onclick="toggleMute()" class="lg:hidden p-2.5 rounded-xl border-2 border-[#0B1E40]/20 bg-slate-50 hover:bg-slate-100 text-[#0B1E40] transition" title="كتم / تشغيل الصوت">
+            <span class="mute-icon text-lg">🔊</span>
+          </button>
+        </div>
+
+        <!-- Exam Selector & Action Controls -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <!-- Sample Test Dropdown -->
+          <div class="flex-1 sm:flex-initial min-w-[210px]">
+            <label for="testSelector" class="sr-only">اختر الاختبار</label>
+            <select id="testSelector" onchange="selectTest(Number(this.value))" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1E40] text-white font-bold text-sm border-2 border-[#0B1E40] focus:outline-none focus:ring-2 focus:ring-[#C8102E] cursor-pointer shadow-sm">
+              <!-- Populated via JS -->
+            </select>
+          </div>
+
+          <!-- Shuffle Questions Button -->
+          <button id="shuffleBtn" onclick="toggleShuffle()" class="px-3.5 py-2.5 rounded-xl font-bold text-xs sm:text-sm border-2 border-[#0B1E40]/25 bg-white hover:bg-slate-100 text-[#0B1E40] flex items-center gap-1.5 transition shadow-sm">
+            <span>🔀</span>
+            <span>خلط الأسئلة</span>
+            <span id="shuffleBadge" class="px-1.5 py-0.5 text-[10px] rounded-md bg-slate-200 text-slate-700">مغلق</span>
+          </button>
+
+          <!-- Reset Test Button -->
+          <button onclick="resetCurrentTest()" class="px-3.5 py-2.5 rounded-xl font-bold text-xs sm:text-sm border-2 border-[#C8102E]/30 bg-[#FEE2E2]/50 hover:bg-[#FEE2E2] text-[#C8102E] flex items-center gap-1.5 transition shadow-sm">
+            <span>🔄</span>
+            <span>إعادة البدء</span>
+          </button>
+
+          <!-- Mute Toggle Desktop -->
+          <button id="muteBtnDesktop" onclick="toggleMute()" class="hidden lg:flex items-center gap-1.5 px-3 py-2.5 rounded-xl border-2 border-[#0B1E40]/20 bg-slate-50 hover:bg-slate-100 text-[#0B1E40] font-bold text-sm transition shadow-sm" title="كتم / تشغيل المؤثرات الصوتية">
+            <span class="mute-icon">🔊</span>
+            <span class="mute-label text-xs">الصوت</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar & Live Score Strip -->
+      <div class="mt-3 pt-2.5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span id="currentTestBadge" class="px-3 py-1 rounded-full bg-[#C8102E] text-white text-xs font-extrabold shadow-xs">
+            Sample Test 1 (On Unit 1)
+          </span>
+          <span class="text-xs sm:text-sm font-bold text-slate-600">
+            تم حل: <strong id="answeredCount" class="text-[#0B1E40]">0</strong> من <strong id="totalCount" class="text-[#0B1E40]">20</strong>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3 flex-1 max-w-md">
+          <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden p-0.5">
+            <div id="progressBar" class="h-full bg-gradient-to-l from-[#16A34A] to-[#0B1E40] rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div class="shrink-0 px-3 py-1 rounded-xl bg-[#DCFCE7] border border-[#16A34A]/30 text-[#16A34A] font-black text-xs sm:text-sm">
+            الدرجة: <span id="scoreDisplay">0</span> / <span id="maxScoreDisplay">20</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Exam Content Area -->
+  <main id="examContainer" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <!-- Sections rendered dynamically -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1E40] text-white py-5 px-4 mt-10 border-t-4 border-[#C8102E]">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-right">
+      <div>
+        <p class="font-black text-base">
+          درس <span class="text-[#C8102E] bg-white px-1.5 py-0.5 rounded-md">إنجليزي</span> • منصة التدريبات التفاعلية
+        </p>
+        <p class="text-xs text-slate-300 mt-1">
+          مراجعة المعاصر النهائية للصف الأول الابتدائي - الفصل الدراسي الأول ٢٠٢٦ / ٢٠٢٧
+        </p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="prevTest()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold transition">
+          ◀ الاختبار السابق
+        </button>
+        <button onclick="nextTest()" class="px-3.5 py-2 rounded-xl bg-[#C8102E] hover:bg-[#a50d25] text-xs font-bold transition">
+          الاختبار التالي ▶
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Celebratory Completion Modal -->
+  <div id="completionModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0B1E40]/75 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 border-4 border-[#0B1E40] shadow-2xl text-center animate-pop relative overflow-hidden">
+      <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-[#0B1E40] via-[#C8102E] to-[#16A34A]"></div>
+      
+      <div id="modalStars" class="text-4xl sm:text-5xl mb-3 tracking-widest">⭐⭐⭐</div>
+      <h2 id="modalTitle" class="text-2xl sm:text-3xl font-black text-[#0B1E40]">أحسنت يا بطل!</h2>
+      <p id="modalSubtitle" class="text-sm font-bold text-slate-600 mt-1">لقد أنهيت الاختبار بنجاح</p>
+
+      <div class="my-5 p-4 rounded-2xl bg-[#F8FAFC] border-2 border-slate-200 flex items-center justify-around">
+        <div>
+          <span class="block text-xs font-bold text-slate-500">النتيجة النهائية</span>
+          <span id="modalScore" class="text-2xl font-black text-[#16A34A]">20 / 20</span>
+        </div>
+        <div class="h-10 w-0.5 bg-slate-200"></div>
+        <div>
+          <span class="block text-xs font-bold text-slate-500">النسبة المئوية</span>
+          <span id="modalPercent" class="text-2xl font-black text-[#0B1E40]">100%</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5 mt-4">
+        <button onclick="closeModal(); resetCurrentTest();" class="flex-1 py-3 px-4 rounded-xl border-2 border-[#0B1E40] text-[#0B1E40] font-extrabold text-sm hover:bg-slate-100 transition">
+          🔄 إعادة الاختبار
+        </button>
+        <button id="modalNextBtn" onclick="closeModal(); nextTest();" class="flex-1 py-3 px-4 rounded-xl bg-[#C8102E] text-white font-extrabold text-sm hover:bg-[#a50d25] transition shadow-md">
+          الاختبار التالي ◀
+        </button>
+      </div>
+      <button onclick="closeModal()" class="mt-3 text-xs font-bold text-slate-500 hover:text-[#0B1E40] underline">
+        مراجعة إجاباتي في هذه الصفحة
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. WORD-TO-ILLUSTRATION DICTIONARY & COMPLETE 21 SAMPLE TESTS DATA
+    // =========================================================================
+    const WORD_ILLUSTRATIONS = {
+      // Unit 1
+      "teacher": "👩‍🏫", "tree": "🌳", "tomato": "🍅", "table": "🪑", "tiger": "🐯", "insect": "🐞",
+      "Hello": "👋", "bag": "🎒", "ink": "🖋️", "shake hands": "🤝", "book": "📖", "sit down": "🪑",
+      "board": "📋", "play": "⚽", "pencil": "✏️", "chair": "🪑", "friends": "👫", "ill": "🤒",
+      // Unit 2
+      "snake": "🐍", "spider": "🕷️", "ant": "🐜", "arrow": "🏹", "sun": "☀️", "star": "⭐",
+      "apple": "🍎", "triangle": "🔺", "spoon": "🥄", "flower": "🌸", "grass": "🌿", "yellow": "🟨",
+      "bird": "🐦", "green": "🟩", "axe": "🪓", "square": "🟧", "butterfly": "🦋", "blue": "🟦",
+      "red": "🟥", "circle": "⭕", "rectangle": "▭", "garden": "🏡", "sky": "🌌",
+      // Unit 3
+      "parrot": "🦜", "nose": "👃", "net": "🥅", "horse": "🐴", "hands": "🙌", "grandfather": "👴",
+      "duck": "🦆", "parents": "👨‍👩‍👧‍👦", "house": "🏠", "grandmother": "👵", "dog": "🐶", "car": "🚗",
+      "hair": "💇", "sister": "👧", "brother": "👦", "father": "👨", "mother": "👩", "family": "👨‍👩‍👧‍👦",
+      "panda": "🐼", "drum": "🥁", "nail": "🔩", "nurse": "👩‍⚕️", "pizza": "🍕", "eight": "8️⃣", "seven": "7️⃣",
+      // Unit 4
+      "robot": "🤖", "rocket": "🚀", "kangaroo": "🦘", "king": "👑", "cat": "🐱", "head": "🗣️",
+      "feet": "🦶", "smell": "👃🌸", "hear": "👂", "elephant": "🐘", "cup": "☕", "eggplant": "🍆",
+      "leg": "🦵", "mouth": "👄", "tongue": "👅", "arm": "💪", "toes": "🦶", "ear": "👂",
+      "eye": "👁️", "elbow": "💪", "kitchen": "🍳", "kite": "🪁", "key": "🔑", "cake": "🎂", "rabbit": "🐰",
+      // Unit 5
+      "girl": "👧", "guitar": "🎸", "frog": "🐸", "fork": "🍴", "milk": "🥛", "mango": "🥭",
+      "cow": "🐄", "moon": "🌙", "octopus": "🐙", "chicken": "🐔", "monkey": "🐒", "fish": "🐟",
+      "grapes": "🍇", "goat": "🐐", "olive": "🫒", "ostrich": "🦤", "gloves": "🧤", "mouse": "🐭",
+      "big": "🐘", "carrot": "🥕", "egg": "🥚", "fan": "🪭",
+      // Unit 6
+      "bike": "🚲", "unlock": "🔓", "up": "⬆️", "under": "⬇️", "lemon": "🍋", "lamp": "🪔",
+      "boy": "👦", "lion": "🦁", "umbrella": "☂️", "giraffe": "🦒", "cage": "🪺", "jellyfish": "🪼",
+      "banana": "🍌", "ball": "⚽", "turtle": "🐢", "leaf": "🍃", "lunch": "🍱", "jam": "🍓🫙",
+      "jeans": "👖", "jacket": "🧥", "jar": "🫙", "box": "📦", "doll": "🪆", "hat": "🎩",
+      "desk": "🪑", "door": "🚪", "neck": "🦒", "potato": "🥔", "stand up": "🧍", "couch": "🛋️",
+      "ring": "💍", "plane": "✈️", "taste": "👅🍦", "chick": "🐤", "phone": "📱", "new": "✨"
+    };
+
+    function getIllustration(word) {
+      return WORD_ILLUSTRATIONS[word] || WORD_ILLUSTRATIONS[word.toLowerCase()] || "🖼️";
+    }
+
+    const SAMPLE_TESTS = [
+      {
+        id: 1,
+        title: "Sample Test 1 (On Unit 1)",
+        arTitle: "الاختبار الأول (على الوحدة الأولى)",
+        listen: [
+          { target: "tree", options: ["teacher", "tree"] },
+          { target: "tomato", options: ["tomato", "tiger"] },
+          { target: "insect", options: ["insect", "ill"] }
+        ],
+        match: [
+          { icon: "👋", word: "Hello" },
+          { icon: "🎒", word: "bag" },
+          { icon: "🖋️", word: "ink" }
+        ],
+        tf: [
+          { icon: "🤝", word: "shake hands", match: true },
+          { icon: "📖", word: "book", match: true },
+          { icon: "🪑", word: "sit down", match: false }
+        ],
+        count: [
+          { icon: "✏️", label: "pencils", count: 3 },
+          { icon: "📖", label: "books", count: 5 },
+          { icon: "🎒", label: "bags", count: 2 },
+          { icon: "🍎", label: "apples", count: 4 }
+        ],
+        missing: [
+          { pattern: "tea_her", missing: "c", full: "teacher", icon: "👩‍🏫", choices: ["c", "s", "k"] },
+          { pattern: "b_ard", missing: "o", full: "board", icon: "📋", choices: ["o", "a", "u"] },
+          { pattern: "p_ay", missing: "l", full: "play", icon: "⚽", choices: ["l", "r", "n"] },
+          { pattern: "b_ok", missing: "o", full: "book", icon: "📖", choices: ["o", "e", "a"] }
+        ],
+        copy: "What's your name?"
+      },
+      {
+        id: 2,
+        title: "Sample Test 2 (On Unit 2)",
+        arTitle: "الاختبار الثاني (على الوحدة الثانية)",
+        listen: [
+          { target: "snake", options: ["snake", "spider"] },
+          { target: "ant", options: ["ant", "arrow"] },
+          { target: "star", options: ["sun", "star"] }
+        ],
+        match: [
+          { icon: "🍎", word: "apple" },
+          { icon: "🔺", word: "triangle" },
+          { icon: "🥄", word: "spoon" }
+        ],
+        tf: [
+          { icon: "🌸", word: "flower", match: true },
+          { icon: "🌿", word: "grass", match: true },
+          { icon: "🟦", word: "yellow", match: false }
+        ],
+        count: [
+          { icon: "🌸", label: "flowers", count: 4 },
+          { icon: "🐦", label: "birds", count: 3 },
+          { icon: "🦋", label: "butterflies", count: 5 },
+          { icon: "⭐", label: "stars", count: 6 }
+        ],
+        missing: [
+          { pattern: "bi_d", missing: "r", full: "bird", icon: "🐦", choices: ["r", "l", "n"] },
+          { pattern: "gr_en", missing: "e", full: "green", icon: "🟩", choices: ["e", "a", "o"] },
+          { pattern: "a_e", missing: "x", full: "axe", icon: "🪓", choices: ["x", "s", "z"] },
+          { pattern: "s_uare", missing: "q", full: "square", icon: "🟧", choices: ["q", "k", "c"] }
+        ],
+        copy: "The sky is blue."
+      },
+      {
+        id: 3,
+        title: "Sample Test 3 (On Unit 3)",
+        arTitle: "الاختبار الثالث (على الوحدة الثالثة)",
+        listen: [
+          { target: "parrot", options: ["pencil", "parrot"] },
+          { target: "net", options: ["nose", "net"] },
+          { target: "horse", options: ["horse", "hands"] }
+        ],
+        match: [
+          { icon: "🦆", word: "duck" },
+          { icon: "👨‍👩‍👧‍👦", word: "parents" },
+          { icon: "🏠", word: "house" }
+        ],
+        tf: [
+          { icon: "👵", word: "grandmother", match: true },
+          { icon: "🐶", word: "dog", match: true },
+          { icon: "🍕", word: "car", match: false }
+        ],
+        count: [
+          { icon: "🦜", label: "parrots", count: 2 },
+          { icon: "🐴", label: "horses", count: 4 },
+          { icon: "🦆", label: "ducks", count: 5 },
+          { icon: "🥁", label: "drums", count: 3 }
+        ],
+        missing: [
+          { pattern: "_air", missing: "h", full: "hair", icon: "💇", choices: ["h", "f", "b"] },
+          { pattern: "no_e", missing: "s", full: "nose", icon: "👃", choices: ["s", "z", "c"] },
+          { pattern: "si_ter", missing: "s", full: "sister", icon: "👧", choices: ["s", "t", "r"] },
+          { pattern: "p_nda", missing: "a", full: "panda", icon: "🐼", choices: ["a", "e", "o"] }
+        ],
+        copy: "This is my mother."
+      },
+      {
+        id: 4,
+        title: "Sample Test 4 (On Unit 4)",
+        arTitle: "الاختبار الرابع (على الوحدة الرابعة)",
+        listen: [
+          { target: "robot", options: ["robot", "rocket"] },
+          { target: "kangaroo", options: ["kangaroo", "king"] },
+          { target: "cat", options: ["cat", "head"] }
+        ],
+        match: [
+          { icon: "🦶", word: "feet" },
+          { icon: "👃🌸", word: "smell" },
+          { icon: "👂", word: "hear" }
+        ],
+        tf: [
+          { icon: "👃🌸", word: "smell", match: true },
+          { icon: "🚗", word: "car", match: true },
+          { icon: "🐘", word: "kitchen", match: false }
+        ],
+        count: [
+          { icon: "👁️", label: "eyes", count: 2 },
+          { icon: "🚀", label: "rockets", count: 3 },
+          { icon: "👑", label: "kings", count: 4 },
+          { icon: "☕", label: "cups", count: 5 }
+        ],
+        missing: [
+          { pattern: "c_p", missing: "u", full: "cup", icon: "☕", choices: ["u", "a", "o"] },
+          { pattern: "egg_lant", missing: "p", full: "eggplant", icon: "🍆", choices: ["p", "b", "d"] },
+          { pattern: "roc_et", missing: "k", full: "rocket", icon: "🚀", choices: ["k", "c", "g"] },
+          { pattern: "l_g", missing: "e", full: "leg", icon: "🦵", choices: ["e", "a", "i"] }
+        ],
+        copy: "I have 2 eyes."
+      },
+      {
+        id: 5,
+        title: "Sample Test 5 (On Unit 5)",
+        arTitle: "الاختبار الخامس (على الوحدة الخامسة)",
+        listen: [
+          { target: "guitar", options: ["girl", "guitar"] },
+          { target: "frog", options: ["frog", "fork"] },
+          { target: "milk", options: ["milk", "mango"] }
+        ],
+        match: [
+          { icon: "🐄", word: "cow" },
+          { icon: "🌙", word: "moon" },
+          { icon: "🐙", word: "octopus" }
+        ],
+        tf: [
+          { icon: "🐘", word: "elephant", match: true },
+          { icon: "🐔", word: "chicken", match: true },
+          { icon: "🍳", word: "kitchen", match: false }
+        ],
+        count: [
+          { icon: "🐄", label: "cows", count: 6 },
+          { icon: "🦆", label: "ducks", count: 7 },
+          { icon: "🐸", label: "frogs", count: 8 },
+          { icon: "🐐", label: "goats", count: 9 }
+        ],
+        missing: [
+          { pattern: "fo_k", missing: "r", full: "fork", icon: "🍴", choices: ["r", "l", "n"] },
+          { pattern: "mo_key", missing: "n", full: "monkey", icon: "🐒", choices: ["n", "m", "r"] },
+          { pattern: "_ish", missing: "f", full: "fish", icon: "🐟", choices: ["f", "v", "p"] },
+          { pattern: "g_apes", missing: "r", full: "grapes", icon: "🍇", choices: ["r", "l", "n"] }
+        ],
+        copy: "The duck is small."
+      },
+      {
+        id: 6,
+        title: "Sample Test 6 (On Unit 6)",
+        arTitle: "الاختبار السادس (على الوحدة السادسة)",
+        listen: [
+          { target: "bike", options: ["bike", "bird"] },
+          { target: "unlock", options: ["unlock", "up"] },
+          { target: "lamp", options: ["lemon", "lamp"] }
+        ],
+        match: [
+          { icon: "👦", word: "boy" },
+          { icon: "🍋", word: "lemon" },
+          { icon: "🦁", word: "lion" }
+        ],
+        tf: [
+          { icon: "☂️", word: "umbrella", match: true },
+          { icon: "🦁", word: "lion", match: true },
+          { icon: "🦒", word: "cage", match: false }
+        ],
+        count: [
+          { icon: "🍌", label: "bananas", count: 7 },
+          { icon: "⚽", label: "balls", count: 8 },
+          { icon: "🐢", label: "turtles", count: 5 },
+          { icon: "🍃", label: "leaves", count: 10 }
+        ],
+        missing: [
+          { pattern: "u_brella", missing: "m", full: "umbrella", icon: "☂️", choices: ["m", "n", "w"] },
+          { pattern: "jell_fish", missing: "y", full: "jellyfish", icon: "🪼", choices: ["y", "i", "e"] },
+          { pattern: "b_nana", missing: "a", full: "banana", icon: "🍌", choices: ["a", "e", "o"] },
+          { pattern: "_iger", missing: "t", full: "tiger", icon: "🐯", choices: ["t", "d", "l"] }
+        ],
+        copy: "Where is the monkey?"
+      },
+      {
+        id: 7,
+        title: "Sample Test 7 (General Revision)",
+        arTitle: "الاختبار السابع (مراجعة عامة)",
+        listen: [
+          { target: "jacket", options: ["jacket", "jar"] },
+          { target: "ink", options: ["ink", "insect"] },
+          { target: "nurse", options: ["nail", "nurse"] }
+        ],
+        match: [
+          { icon: "🎂", word: "cake" },
+          { icon: "👨", word: "father" },
+          { icon: "🦋", word: "butterfly" }
+        ],
+        tf: [
+          { icon: "👄", word: "mouth", match: true },
+          { icon: "🧤", word: "gloves", match: true },
+          { icon: "⭕", word: "triangle", match: false }
+        ],
+        count: [
+          { icon: "🦋", label: "butterflies", count: 4 },
+          { icon: "🎂", label: "cakes", count: 3 },
+          { icon: "🧥", label: "jackets", count: 2 },
+          { icon: "🔩", label: "nails", count: 6 }
+        ],
+        missing: [
+          { pattern: "d_or", missing: "o", full: "door", icon: "🚪", choices: ["o", "a", "u"] },
+          { pattern: "t_acher", missing: "e", full: "teacher", icon: "👩‍🏫", choices: ["e", "a", "i"] },
+          { pattern: "y_llow", missing: "e", full: "yellow", icon: "🟨", choices: ["e", "a", "o"] },
+          { pattern: "_lue", missing: "b", full: "blue", icon: "🟦", choices: ["b", "d", "p"] }
+        ],
+        copy: "This is my mother."
+      },
+      {
+        id: 8,
+        title: "Sample Test 8 (General Revision)",
+        arTitle: "الاختبار الثامن (مراجعة عامة)",
+        listen: [
+          { target: "potato", options: ["pizza", "potato"] },
+          { target: "fork", options: ["fork", "fan"] },
+          { target: "kite", options: ["king", "kite"] }
+        ],
+        match: [
+          { icon: "🕷️", word: "spider" },
+          { icon: "🧍", word: "stand up" },
+          { icon: "👅", word: "tongue" }
+        ],
+        tf: [
+          { icon: "🐄", word: "cow", match: true },
+          { icon: "🐴", word: "horse", match: true },
+          { icon: "👧", word: "brother", match: false }
+        ],
+        count: [
+          { icon: "🪁", label: "kites", count: 5 },
+          { icon: "🥔", label: "potatoes", count: 6 },
+          { icon: "🕷️", label: "spiders", count: 4 },
+          { icon: "🍴", label: "forks", count: 7 }
+        ],
+        missing: [
+          { pattern: "roc_et", missing: "k", full: "rocket", icon: "🚀", choices: ["k", "c", "g"] },
+          { pattern: "to_ch", missing: "u", full: "touch", icon: "👆", choices: ["u", "o", "a"] },
+          { pattern: "_ag", missing: "b", full: "bag", icon: "🎒", choices: ["b", "d", "p"] },
+          { pattern: "ca_rot", missing: "r", full: "carrot", icon: "🥕", choices: ["r", "l", "n"] }
+        ],
+        copy: "The elephant is big."
+      },
+      {
+        id: 9,
+        title: "Sample Test 9 (General Revision)",
+        arTitle: "الاختبار التاسع (مراجعة عامة)",
+        listen: [
+          { target: "grapes", options: ["goat", "grapes"] },
+          { target: "panda", options: ["panda", "pizza"] },
+          { target: "leaf", options: ["leaf", "lemon"] }
+        ],
+        match: [
+          { icon: "🎩", word: "hat" },
+          { icon: "🐢", word: "turtle" },
+          { icon: "💪", word: "arm" }
+        ],
+        tf: [
+          { icon: "🦶", word: "toes", match: true },
+          { icon: "👃", word: "nose", match: true },
+          { icon: "🐙", word: "fish", match: false }
+        ],
+        count: [
+          { icon: "🍇", label: "grapes", count: 8 },
+          { icon: "🐢", label: "turtles", count: 3 },
+          { icon: "🎩", label: "hats", count: 5 },
+          { icon: "🍃", label: "leaves", count: 6 }
+        ],
+        missing: [
+          { pattern: "ca_e", missing: "k", full: "cake", icon: "🎂", choices: ["k", "c", "t"] },
+          { pattern: "b_y", missing: "o", full: "boy", icon: "👦", choices: ["o", "a", "u"] },
+          { pattern: "_arden", missing: "g", full: "garden", icon: "🏡", choices: ["g", "j", "c"] },
+          { pattern: "rec_angle", missing: "t", full: "rectangle", icon: "▭", choices: ["t", "d", "k"] }
+        ],
+        copy: "There are 3 bees."
+      },
+      {
+        id: 10,
+        title: "Sample Test 10 (General Revision)",
+        arTitle: "الاختبار العاشر (مراجعة عامة)",
+        listen: [
+          { target: "table", options: ["tree", "table"] },
+          { target: "neck", options: ["neck", "nose"] },
+          { target: "cup", options: ["cup", "cat"] }
+        ],
+        match: [
+          { icon: "🐘", word: "elephant" },
+          { icon: "🌌", word: "sky" },
+          { icon: "🟨", word: "yellow" }
+        ],
+        tf: [
+          { icon: "🐟", word: "fish", match: true },
+          { icon: "🦒", word: "giraffe", match: true },
+          { icon: "🐶", word: "cat", match: false }
+        ],
+        count: [
+          { icon: "☕", label: "cups", count: 4 },
+          { icon: "🐘", label: "elephants", count: 2 },
+          { icon: "🐟", label: "fish", count: 7 },
+          { icon: "🦒", label: "giraffes", count: 3 }
+        ],
+        missing: [
+          { pattern: "boa_d", missing: "r", full: "board", icon: "📋", choices: ["r", "l", "n"] },
+          { pattern: "ph_ne", missing: "o", full: "phone", icon: "📱", choices: ["o", "a", "e"] },
+          { pattern: "man_o", missing: "g", full: "mango", icon: "🥭", choices: ["g", "j", "k"] },
+          { pattern: "o_topus", missing: "c", full: "octopus", icon: "🐙", choices: ["c", "k", "s"] }
+        ],
+        copy: "The grass is green."
+      },
+      {
+        id: 11,
+        title: "Sample Test 11 (General Revision)",
+        arTitle: "الاختبار الحادي عشر (مراجعة عامة)",
+        listen: [
+          { target: "up", options: ["up", "under"] },
+          { target: "gloves", options: ["gloves", "guitar"] },
+          { target: "spoon", options: ["spider", "spoon"] }
+        ],
+        match: [
+          { icon: "👨‍👩‍👧‍👦", word: "family" },
+          { icon: "🟥", word: "red" },
+          { icon: "🔺", word: "triangle" }
+        ],
+        tf: [
+          { icon: "⚽", word: "play", match: true },
+          { icon: "👖", word: "jeans", match: true },
+          { icon: "7️⃣", word: "eight", match: false }
+        ],
+        count: [
+          { icon: "🧤", label: "gloves", count: 6 },
+          { icon: "🥄", label: "spoons", count: 5 },
+          { icon: "🔺", label: "triangles", count: 4 },
+          { icon: "👖", label: "jeans", count: 2 }
+        ],
+        missing: [
+          { pattern: "duc_", missing: "k", full: "duck", icon: "🦆", choices: ["k", "c", "g"] },
+          { pattern: "eg_plant", missing: "g", full: "eggplant", icon: "🍆", choices: ["g", "j", "q"] },
+          { pattern: "grand_other", missing: "m", full: "grandmother", icon: "👵", choices: ["m", "n", "b"] },
+          { pattern: "p_ncil", missing: "e", full: "pencil", icon: "✏️", choices: ["e", "a", "i"] }
+        ],
+        copy: "Open your book."
+      },
+      {
+        id: 12,
+        title: "Sample Test 12 (General Revision)",
+        arTitle: "الاختبار الثاني عشر (مراجعة عامة)",
+        listen: [
+          { target: "monkey", options: ["monkey", "mouse"] },
+          { target: "tomato", options: ["tiger", "tomato"] },
+          { target: "axe", options: ["arrow", "axe"] }
+        ],
+        match: [
+          { icon: "🌸", word: "flower" },
+          { icon: "🍕", word: "pizza" },
+          { icon: "📦", word: "box" }
+        ],
+        tf: [
+          { icon: "🐘", word: "big", match: true },
+          { icon: "🐍", word: "snake", match: true },
+          { icon: "🪑", word: "chair", match: false }
+        ],
+        count: [
+          { icon: "🐒", label: "monkeys", count: 4 },
+          { icon: "🍅", label: "tomatoes", count: 6 },
+          { icon: "🍕", label: "pizzas", count: 3 },
+          { icon: "🐍", label: "snakes", count: 5 }
+        ],
+        missing: [
+          { pattern: "g_een", missing: "r", full: "green", icon: "🟩", choices: ["r", "l", "n"] },
+          { pattern: "butte_fly", missing: "r", full: "butterfly", icon: "🦋", choices: ["r", "l", "t"] },
+          { pattern: "k_te", missing: "i", full: "kite", icon: "🪁", choices: ["i", "e", "a"] },
+          { pattern: "e_e", missing: "y", full: "eye", icon: "👁️", choices: ["y", "i", "e"] }
+        ],
+        copy: "We love the jungle!"
+      },
+      {
+        id: 13,
+        title: "Sample Test 13 (General Revision)",
+        arTitle: "الاختبار الثالث عشر (مراجعة عامة)",
+        listen: [
+          { target: "jam", options: ["jam", "jeans"] },
+          { target: "banana", options: ["boy", "banana"] },
+          { target: "ostrich", options: ["ostrich", "olive"] }
+        ],
+        match: [
+          { icon: "🐴", word: "horse" },
+          { icon: "🪆", word: "doll" },
+          { icon: "👧", word: "sister" }
+        ],
+        tf: [
+          { icon: "⭕", word: "circle", match: true },
+          { icon: "🌙", word: "moon", match: true },
+          { icon: "☂️", word: "umbrella", match: false }
+        ],
+        count: [
+          { icon: "🍌", label: "bananas", count: 5 },
+          { icon: "🫒", label: "olives", count: 9 },
+          { icon: "🪆", label: "dolls", count: 3 },
+          { icon: "🌙", label: "moons", count: 4 }
+        ],
+        missing: [
+          { pattern: "frie_ds", missing: "n", full: "friends", icon: "👫", choices: ["n", "m", "r"] },
+          { pattern: "bo_", missing: "x", full: "box", icon: "📦", choices: ["x", "s", "z"] },
+          { pattern: "_unch", missing: "l", full: "lunch", icon: "🍱", choices: ["l", "r", "m"] },
+          { pattern: "mou_h", missing: "t", full: "mouth", icon: "👄", choices: ["t", "d", "s"] }
+        ],
+        copy: "I have 2 ears."
+      },
+      {
+        id: 14,
+        title: "Sample Test 14 (General Revision)",
+        arTitle: "الاختبار الرابع عشر (مراجعة عامة)",
+        listen: [
+          { target: "ring", options: ["ring", "rocket"] },
+          { target: "drum", options: ["door", "drum"] },
+          { target: "car", options: ["car", "cat"] }
+        ],
+        match: [
+          { icon: "🕷️", word: "spider" },
+          { icon: "🙌", word: "hands" },
+          { icon: "🐙", word: "octopus" }
+        ],
+        tf: [
+          { icon: "🪺", word: "cage", match: true },
+          { icon: "🛋️", word: "couch", match: true },
+          { icon: "🧍", word: "sit down", match: false }
+        ],
+        count: [
+          { icon: "💍", label: "rings", count: 4 },
+          { icon: "🥁", label: "drums", count: 3 },
+          { icon: "🚗", label: "cars", count: 5 },
+          { icon: "🐙", label: "octopuses", count: 2 }
+        ],
+        missing: [
+          { pattern: "ne_", missing: "w", full: "new", icon: "✨", choices: ["w", "u", "v"] },
+          { pattern: "carro_", missing: "t", full: "carrot", icon: "🥕", choices: ["t", "d", "k"] },
+          { pattern: "ho_se", missing: "r", full: "horse", icon: "🐴", choices: ["r", "u", "l"] },
+          { pattern: "yell_w", missing: "o", full: "yellow", icon: "🟨", choices: ["o", "a", "e"] }
+        ],
+        copy: "They are my parents."
+      },
+      {
+        id: 15,
+        title: "Sample Test 15 (General Revision)",
+        arTitle: "الاختبار الخامس عشر (مراجعة عامة)",
+        listen: [
+          { target: "ill", options: ["ink", "ill"] },
+          { target: "pencil", options: ["parrot", "pencil"] },
+          { target: "dog", options: ["dog", "duck"] }
+        ],
+        match: [
+          { icon: "🦒", word: "giraffe" },
+          { icon: "👦", word: "brother" },
+          { icon: "🐸", word: "frog" }
+        ],
+        tf: [
+          { icon: "👧", word: "girl", match: true },
+          { icon: "🐢", word: "turtle", match: true },
+          { icon: "🦁", word: "tiger", match: false }
+        ],
+        count: [
+          { icon: "✏️", label: "pencils", count: 6 },
+          { icon: "🐶", label: "dogs", count: 4 },
+          { icon: "🐸", label: "frogs", count: 5 },
+          { icon: "🐢", label: "turtles", count: 3 }
+        ],
+        missing: [
+          { pattern: "ton_ue", missing: "g", full: "tongue", icon: "👅", choices: ["g", "q", "k"] },
+          { pattern: "He_lo", missing: "l", full: "Hello", icon: "👋", choices: ["l", "r", "t"] },
+          { pattern: "blu_", missing: "e", full: "blue", icon: "🟦", choices: ["e", "a", "o"] },
+          { pattern: "_nake", missing: "s", full: "snake", icon: "🐍", choices: ["s", "c", "z"] }
+        ],
+        copy: "This is an ant."
+      },
+      {
+        id: 16,
+        title: "Sample Test 16 (General Revision)",
+        arTitle: "الاختبار السادس عشر (مراجعة عامة)",
+        listen: [
+          { target: "bird", options: ["bird", "ball"] },
+          { target: "jellyfish", options: ["jellyfish", "jar"] },
+          { target: "neck", options: ["nail", "neck"] }
+        ],
+        match: [
+          { icon: "▭", word: "rectangle" },
+          { icon: "💇", word: "hair" },
+          { icon: "👩‍🏫", word: "teacher" }
+        ],
+        tf: [
+          { icon: "👄", word: "mouth", match: true },
+          { icon: "🎩", word: "hat", match: true },
+          { icon: "🦒", word: "elephant", match: false }
+        ],
+        count: [
+          { icon: "🐦", label: "birds", count: 5 },
+          { icon: "🪼", label: "jellyfish", count: 4 },
+          { icon: "⚽", label: "balls", count: 7 },
+          { icon: "🎩", label: "hats", count: 3 }
+        ],
+        missing: [
+          { pattern: "_ow", missing: "c", full: "cow", icon: "🐄", choices: ["c", "k", "s"] },
+          { pattern: "de_k", missing: "s", full: "desk", icon: "🪑", choices: ["s", "c", "z"] },
+          { pattern: "_ick", missing: "k", full: "kick", icon: "⚽", choices: ["k", "c", "p"] },
+          { pattern: "lea_", missing: "f", full: "leaf", icon: "🍃", choices: ["f", "v", "p"] }
+        ],
+        copy: "Where is the dog?"
+      },
+      {
+        id: 17,
+        title: "Sample Test 17 (General Revision)",
+        arTitle: "الاختبار السابع عشر (مراجعة عامة)",
+        listen: [
+          { target: "ant", options: ["ant", "apple"] },
+          { target: "ostrich", options: ["triangle", "ostrich"] },
+          { target: "rabbit", options: ["rabbit", "robot"] }
+        ],
+        match: [
+          { icon: "🐙", word: "octopus" },
+          { icon: "🪑", word: "chair" },
+          { icon: "🤖", word: "robot" }
+        ],
+        tf: [
+          { icon: "🍇", word: "grapes", match: true },
+          { icon: "👂", word: "ear", match: true },
+          { icon: "🦅", word: "parrot", match: false }
+        ],
+        count: [
+          { icon: "🐜", label: "ants", count: 8 },
+          { icon: "🐰", label: "rabbits", count: 4 },
+          { icon: "🤖", label: "robots", count: 3 },
+          { icon: "🪑", label: "chairs", count: 5 }
+        ],
+        missing: [
+          { pattern: "ho_se", missing: "u", full: "house", icon: "🏠", choices: ["u", "o", "a"] },
+          { pattern: "penc_l", missing: "i", full: "pencil", icon: "✏️", choices: ["i", "e", "a"] },
+          { pattern: "_and", missing: "h", full: "hand", icon: "✋", choices: ["h", "s", "l"] },
+          { pattern: "grand_other", missing: "m", full: "grandmother", icon: "👵", choices: ["m", "n", "f"] }
+        ],
+        copy: "Open your book."
+      },
+      {
+        id: 18,
+        title: "Sample Test 18 (General Revision)",
+        arTitle: "الاختبار الثامن عشر (مراجعة عامة)",
+        listen: [
+          { target: "teacher", options: ["tree", "teacher"] },
+          { target: "spider", options: ["spoon", "spider"] },
+          { target: "nurse", options: ["nail", "nurse"] }
+        ],
+        match: [
+          { icon: "🦋", word: "butterfly" },
+          { icon: "📋", word: "board" },
+          { icon: "👦", word: "boy" }
+        ],
+        tf: [
+          { icon: "👩", word: "mother", match: true },
+          { icon: "🤝", word: "shake hands", match: true },
+          { icon: "🐶", word: "cat", match: false }
+        ],
+        count: [
+          { icon: "🦋", label: "butterflies", count: 6 },
+          { icon: "🕷️", label: "spiders", count: 5 },
+          { icon: "👩‍⚕️", label: "nurses", count: 2 },
+          { icon: "🌳", label: "trees", count: 4 }
+        ],
+        missing: [
+          { pattern: "s_ake", missing: "n", full: "snake", icon: "🐍", choices: ["n", "m", "h"] },
+          { pattern: "ye_low", missing: "l", full: "yellow", icon: "🟨", choices: ["l", "r", "t"] },
+          { pattern: "g_ass", missing: "r", full: "grass", icon: "🌿", choices: ["r", "l", "n"] },
+          { pattern: "c_p", missing: "u", full: "cup", icon: "☕", choices: ["u", "a", "o"] }
+        ],
+        copy: "The flower is red."
+      },
+      {
+        id: 19,
+        title: "Sample Test 19 (General Revision)",
+        arTitle: "الاختبار التاسع عشر (مراجعة عامة)",
+        listen: [
+          { target: "insect", options: ["insect", "ink"] },
+          { target: "axe", options: ["arrow", "axe"] },
+          { target: "bike", options: ["bike", "bird"] }
+        ],
+        match: [
+          { icon: "🍱", word: "lunch" },
+          { icon: "🐒", word: "monkey" },
+          { icon: "💇", word: "hair" }
+        ],
+        tf: [
+          { icon: "7️⃣", word: "seven", match: true },
+          { icon: "👃", word: "nose", match: true },
+          { icon: "🟥", word: "blue", match: false }
+        ],
+        count: [
+          { icon: "🐞", label: "insects", count: 7 },
+          { icon: "🚲", label: "bikes", count: 3 },
+          { icon: "🐒", label: "monkeys", count: 4 },
+          { icon: "🪓", label: "axes", count: 2 }
+        ],
+        missing: [
+          { pattern: "je_lyfish", missing: "l", full: "jellyfish", icon: "🪼", choices: ["l", "r", "t"] },
+          { pattern: "s_uare", missing: "q", full: "square", icon: "🟧", choices: ["q", "k", "c"] },
+          { pattern: "nur_e", missing: "s", full: "nurse", icon: "👩‍⚕️", choices: ["s", "c", "z"] },
+          { pattern: "pla_e", missing: "n", full: "plane", icon: "✈️", choices: ["n", "m", "t"] }
+        ],
+        copy: "What's your name?"
+      },
+      {
+        id: 20,
+        title: "Sample Test 20 (General Revision)",
+        arTitle: "الاختبار العشرون (مراجعة عامة)",
+        listen: [
+          { target: "doll", options: ["doll", "duck"] },
+          { target: "sun", options: ["snake", "sun"] },
+          { target: "gloves", options: ["guitar", "gloves"] }
+        ],
+        match: [
+          { icon: "🪑", word: "sit down" },
+          { icon: "🥁", word: "drum" },
+          { icon: "👅🍦", word: "taste" }
+        ],
+        tf: [
+          { icon: "💪", word: "elbow", match: true },
+          { icon: "🍎", word: "apples", match: true },
+          { icon: "🦓", word: "giraffe", match: false }
+        ],
+        count: [
+          { icon: "☀️", label: "suns", count: 4 },
+          { icon: "🍎", label: "apples", count: 6 },
+          { icon: "🪆", label: "dolls", count: 5 },
+          { icon: "🧤", label: "gloves", count: 8 }
+        ],
+        missing: [
+          { pattern: "pi_za", missing: "z", full: "pizza", icon: "🍕", choices: ["z", "s", "t"] },
+          { pattern: "app_e", missing: "l", full: "apple", icon: "🍎", choices: ["l", "r", "t"] },
+          { pattern: "rec_angle", missing: "t", full: "rectangle", icon: "▭", choices: ["t", "d", "k"] },
+          { pattern: "doo_", missing: "r", full: "door", icon: "🚪", choices: ["r", "l", "n"] }
+        ],
+        copy: "Where is the monkey?"
+      },
+      {
+        id: 21,
+        title: "Sample Test 21 (General Revision)",
+        arTitle: "الاختبار الحادي والعشرون (مراجعة عامة)",
+        listen: [
+          { target: "frog", options: ["frog", "fork"] },
+          { target: "king", options: ["kite", "king"] },
+          { target: "egg", options: ["egg", "eggplant"] }
+        ],
+        match: [
+          { icon: "👵", word: "grandmother" },
+          { icon: "🔑", word: "key" },
+          { icon: "🐔", word: "chicken" }
+        ],
+        tf: [
+          { icon: "🐤", word: "chick", match: true },
+          { icon: "🐄", word: "cow", match: true },
+          { icon: "🟩", word: "red", match: false }
+        ],
+        count: [
+          { icon: "🥚", label: "eggs", count: 9 },
+          { icon: "🔑", label: "keys", count: 5 },
+          { icon: "🐔", label: "chickens", count: 6 },
+          { icon: "👑", label: "kings", count: 3 }
+        ],
+        missing: [
+          { pattern: "_itchen", missing: "k", full: "kitchen", icon: "🍳", choices: ["k", "c", "g"] },
+          { pattern: "mon_ey", missing: "k", full: "monkey", icon: "🐒", choices: ["k", "c", "g"] },
+          { pattern: "e_e", missing: "y", full: "eye", icon: "👁️", choices: ["y", "i", "e"] },
+          { pattern: "f_n", missing: "a", full: "fan", icon: "🪭", choices: ["a", "e", "u"] }
+        ],
+        copy: "I have 1 mouth."
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & WEB AUDIO / SPEECH SYNTHESIS HELPERS
+    // =========================================================================
+    let currentTestId = 1;
+    let isShuffled = false;
+    let isMuted = false;
+    const testState = {};
+
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playSound(type) {
+      if (isMuted) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+
+        if (type === "success") {
+          const osc1 = ctx.createOscillator();
+          const osc2 = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc1.type = "sine";
+          osc2.type = "triangle";
+          osc1.frequency.setValueAtTime(523.25, now);
+          osc1.frequency.setValueAtTime(659.25, now + 0.1);
+          osc2.frequency.setValueAtTime(783.99, now + 0.18);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+          osc1.connect(gain);
+          osc2.connect(gain);
+          gain.connect(ctx.destination);
+          osc1.start(now);
+          osc2.start(now + 0.1);
+          osc1.stop(now + 0.42);
+          osc2.stop(now + 0.42);
+        } else if (type === "error") {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(210, now);
+          osc.frequency.linearRampToValueAtTime(150, now + 0.25);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.28);
+        } else if (type === "fanfare") {
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((freq, i) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + i * 0.11);
+            gain.gain.setValueAtTime(0.15, now + i * 0.11);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.11 + 0.35);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + i * 0.11);
+            osc.stop(now + i * 0.11 + 0.35);
+          });
+        }
+      } catch (e) {
+        // Ignore audio context errors on restricted devices
+      }
+    }
+
+    function speakWord(text, btnEl) {
+      if (btnEl) {
+        btnEl.classList.add("ring-4", "ring-[#C8102E]/40");
+        setTimeout(() => btnEl.classList.remove("ring-4", "ring-[#C8102E]/40"), 650);
+      }
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "en-US";
+        utter.rate = 0.85;
+        utter.pitch = 1.05;
+        window.speechSynthesis.speak(utter);
+      }
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    // =========================================================================
+    // 3. INITIALIZE & MANAGE TEST STATE
+    // =========================================================================
+    function initTestState(testId) {
+      const test = SAMPLE_TESTS.find(t => t.id === testId);
+      const listenItems = isShuffled ? shuffleArray(test.listen) : test.listen;
+      const tfItems = isShuffled ? shuffleArray(test.tf) : test.tf;
+      const countItems = isShuffled ? shuffleArray(test.count) : test.count;
+      const missingItems = isShuffled ? shuffleArray(test.missing) : test.missing;
+
+      const matchPairs = test.match.map((m, idx) => ({ id: idx, icon: m.icon, word: m.word }));
+      const leftList = isShuffled ? shuffleArray(matchPairs) : [...matchPairs];
+      const rightList = shuffleArray(matchPairs);
+
+      testState[testId] = {
+        listen: listenItems.map(item => ({
+          target: item.target,
+          displayOptions: isShuffled ? shuffleArray(item.options) : [...item.options],
+          selected: null,
+          status: "unanswered"
+        })),
+        match: {
+          left: leftList,
+          right: rightList,
+          selectedLeft: null,
+          selectedRight: null,
+          matchedIds: [],
+          wrongFlash: false
+        },
+        tf: tfItems.map(item => ({
+          ...item,
+          selected: null,
+          status: "unanswered"
+        })),
+        count: countItems.map(item => ({
+          ...item,
+          selected: null,
+          status: "unanswered"
+        })),
+        missing: missingItems.map(item => ({
+          ...item,
+          letterChoices: shuffleArray(item.choices),
+          userVal: "",
+          status: "unanswered"
+        })),
+        copy: {
+          target: test.copy,
+          userVal: "",
+          status: "unanswered"
+        },
+        modalShown: false
+      };
+    }
+
+    function getStats(testId) {
+      const st = testState[testId];
+      if (!st) return { score: 0, answered: 0, total: 18 };
+
+      let score = 0;
+      let answered = 0;
+      const total = 18; // 3 listen + 3 match + 3 tf + 4 count + 4 missing + 1 copy
+
+      st.listen.forEach(q => {
+        if (q.status === "correct") { score++; answered++; }
+        else if (q.status === "wrong") { answered++; }
+      });
+
+      score += st.match.matchedIds.length;
+      answered += st.match.matchedIds.length;
+
+      st.tf.forEach(q => {
+        if (q.status === "correct") { score++; answered++; }
+        else if (q.status === "wrong") { answered++; }
+      });
+
+      st.count.forEach(q => {
+        if (q.status === "correct") { score++; answered++; }
+        else if (q.status === "wrong") { answered++; }
+      });
+
+      st.missing.forEach(q => {
+        if (q.status === "correct") { score++; answered++; }
+        else if (q.status === "wrong") { answered++; }
+      });
+
+      if (st.copy.status === "correct") { score++; answered++; }
+      else if (st.copy.status === "wrong") { answered++; }
+
+      return { score, answered, total };
+    }
+
+    function updateHeaderStats() {
+      const { score, answered, total } = getStats(currentTestId);
+      const test = SAMPLE_TESTS.find(t => t.id === currentTestId);
+
+      document.getElementById("currentTestBadge").textContent = test.title;
+      document.getElementById("answeredCount").textContent = answered;
+      document.getElementById("totalCount").textContent = total;
+      document.getElementById("scoreDisplay").textContent = score;
+      document.getElementById("maxScoreDisplay").textContent = total;
+
+      const pct = Math.round((answered / total) * 100);
+      document.getElementById("progressBar").style.width = `${pct}%`;
+
+      const st = testState[currentTestId];
+      if (answered === total && !st.modalShown) {
+        st.modalShown = true;
+        setTimeout(() => showCompletionModal(score, total), 500);
+      }
+    }
+
+    // =========================================================================
+    // 4. INTERACTIVE QUESTION HANDLERS
+    // =========================================================================
+    // Section 1: Listen & Circle
+    function handleListenSelect(idx, choice) {
+      const st = testState[currentTestId];
+      const q = st.listen[idx];
+      if (q.status === "correct") return;
+
+      q.selected = choice;
+      if (choice.toLowerCase() === q.target.toLowerCase()) {
+        q.status = "correct";
+        playSound("success");
+      } else {
+        q.status = "wrong";
+        playSound("error");
+      }
+      renderExam();
+    }
+
+    function retryListen(idx) {
+      const q = testState[currentTestId].listen[idx];
+      q.selected = null;
+      q.status = "unanswered";
+      renderExam();
+    }
+
+    function revealListen(idx) {
+      const q = testState[currentTestId].listen[idx];
+      q.selected = q.target;
+      q.status = "correct";
+      playSound("success");
+      renderExam();
+    }
+
+    // Section 2: Match Picture with Word
+    function handleMatchSelect(side, id) {
+      const m = testState[currentTestId].match;
+      if (m.matchedIds.includes(id)) return;
+
+      if (side === "left") {
+        m.selectedLeft = m.selectedLeft === id ? null : id;
+      } else {
+        m.selectedRight = m.selectedRight === id ? null : id;
+        const wordObj = m.right.find(item => item.id === id);
+        if (wordObj) speakWord(wordObj.word);
+      }
+
+      if (m.selectedLeft !== null && m.selectedRight !== null) {
+        if (m.selectedLeft === m.selectedRight) {
+          m.matchedIds.push(m.selectedLeft);
+          m.selectedLeft = null;
+          m.selectedRight = null;
+          playSound("success");
+          renderExam();
+        } else {
+          m.wrongFlash = true;
+          playSound("error");
+          renderExam();
+          setTimeout(() => {
+            m.selectedLeft = null;
+            m.selectedRight = null;
+            m.wrongFlash = false;
+            renderExam();
+          }, 550);
+        }
+      } else {
+        renderExam();
+      }
+    }
+
+    // Section 3: Put (✔) or (✘)
+    function handleTfSelect(idx, val) {
+      const q = testState[currentTestId].tf[idx];
+      if (q.status === "correct") return;
+
+      q.selected = val;
+      if (val === q.match) {
+        q.status = "correct";
+        playSound("success");
+      } else {
+        q.status = "wrong";
+        playSound("error");
+      }
+      renderExam();
+    }
+
+    function retryTf(idx) {
+      const q = testState[currentTestId].tf[idx];
+      q.selected = null;
+      q.status = "unanswered";
+      renderExam();
+    }
+
+    function revealTf(idx) {
+      const q = testState[currentTestId].tf[idx];
+      q.selected = q.match;
+      q.status = "correct";
+      playSound("success");
+      renderExam();
+    }
+
+    // Section 4: Count & Write Number
+    function handleCountSelect(idx, num) {
+      const q = testState[currentTestId].count[idx];
+      if (q.status === "correct") return;
+
+      q.selected = num;
+      if (num === q.count) {
+        q.status = "correct";
+        playSound("success");
+      } else {
+        q.status = "wrong";
+        playSound("error");
+      }
+      renderExam();
+    }
+
+    function retryCount(idx) {
+      const q = testState[currentTestId].count[idx];
+      q.selected = null;
+      q.status = "unanswered";
+      renderExam();
+    }
+
+    function revealCount(idx) {
+      const q = testState[currentTestId].count[idx];
+      q.selected = q.count;
+      q.status = "correct";
+      playSound("success");
+      renderExam();
+    }
+
+    // Section 5: Missing Letter
+    function handleMissingLetter(idx, rawVal) {
+      const q = testState[currentTestId].missing[idx];
+      if (q.status === "correct") return;
+
+      const clean = (rawVal || "").trim().slice(-1);
+      q.userVal = clean;
+      if (!clean) {
+        q.status = "unanswered";
+        renderExam();
+        return;
+      }
+
+      if (clean.toLowerCase() === q.missing.toLowerCase()) {
+        q.status = "correct";
+        playSound("success");
+      } else {
+        q.status = "wrong";
+        playSound("error");
+      }
+      renderExam();
+    }
+
+    function retryMissing(idx) {
+      const q = testState[currentTestId].missing[idx];
+      q.userVal = "";
+      q.status = "unanswered";
+      renderExam();
+    }
+
+    function revealMissing(idx) {
+      const q = testState[currentTestId].missing[idx];
+      q.userVal = q.missing;
+      q.status = "correct";
+      playSound("success");
+      renderExam();
+    }
+
+    // Section 6: Copy Sentence
+    function handleCopyCheck() {
+      const st = testState[currentTestId];
+      const inputEl = document.getElementById("copyInputField");
+      if (!inputEl) return;
+
+      const val = inputEl.value.trim().replace(/\s+/g, " ");
+      st.copy.userVal = val;
+
+      if (!val) return;
+
+      const normalize = s => s.replace(/\s+([?.!])/g, "$1").trim();
+      if (normalize(val) === normalize(st.copy.target)) {
+        st.copy.status = "correct";
+        playSound("success");
+      } else {
+        st.copy.status = "wrong";
+        playSound("error");
+      }
+      renderExam();
+    }
+
+    function retryCopy() {
+      const st = testState[currentTestId];
+      st.copy.userVal = "";
+      st.copy.status = "unanswered";
+      renderExam();
+    }
+
+    function revealCopy() {
+      const st = testState[currentTestId];
+      st.copy.userVal = st.copy.target;
+      st.copy.status = "correct";
+      playSound("success");
+      renderExam();
+    }
+
+    // =========================================================================
+    // 5. FEEDBACK UI HELPER
+    // =========================================================================
+    function renderFeedbackBar(status, retryFn, revealFn) {
+      if (status === "correct") {
+        return `
+          <div class="mt-3 px-3 py-2 rounded-xl bg-[#DCFCE7] border border-[#16A34A] text-[#16A34A] font-extrabold text-xs sm:text-sm flex items-center justify-center gap-1.5 animate-pop">
+            <span>✔</span>
+            <span>أحسنت! إجابة صحيحة</span>
+          </div>
+        `;
+      }
+      if (status === "wrong") {
+        return `
+          <div class="mt-3 p-2.5 rounded-xl bg-[#FEE2E2] border border-[#DC2626] text-[#DC2626] animate-shake">
+            <div class="font-extrabold text-xs sm:text-sm flex items-center justify-center gap-1.5 mb-2">
+              <span>✘</span>
+              <span>حاول مرة أخرى</span>
+            </div>
+            <div class="flex items-center justify-center gap-2">
+              <button onclick="${retryFn}" class="px-2.5 py-1 rounded-lg bg-white border border-[#DC2626]/40 text-[#DC2626] font-bold text-xs hover:bg-red-50 transition">
+                🔄 إعادة المحاولة
+              </button>
+              <button onclick="${revealFn}" class="px-2.5 py-1 rounded-lg bg-[#0B1E40] text-white font-bold text-xs hover:bg-[#0B1E40]/90 transition">
+                👁️ إظهار الإجابة
+              </button>
+            </div>
+          </div>
+        `;
+      }
+      return "";
+    }
+
+    // =========================================================================
+    // 6. MAIN RENDER FUNCTION
+    // =========================================================================
+    function renderExam() {
+      const test = SAMPLE_TESTS.find(t => t.id === currentTestId);
+      const st = testState[currentTestId];
+      const container = document.getElementById("examContainer");
+
+      const pairColors = [
+        "bg-[#DCFCE7] border-[#16A34A] text-[#16A34A]",
+        "bg-blue-100 border-blue-600 text-blue-800",
+        "bg-amber-100 border-amber-600 text-amber-800"
+      ];
+
+      container.innerHTML = `
+        <!-- Exam Title Banner -->
+        <div class="bg-gradient-to-l from-[#0B1E40] to-[#153166] text-white rounded-3xl p-5 sm:p-6 shadow-lg border-b-4 border-[#C8102E] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold mb-2">
+              مراجعة المعاصر النهائية • الصف الأول الابتدائي
+            </span>
+            <h2 class="en-font text-2xl sm:text-3xl font-black tracking-tight">${test.title}</h2>
+            <p class="text-sm sm:text-base font-bold text-slate-200 mt-0.5">${test.arTitle}</p>
+          </div>
+          <div class="flex items-center gap-2 self-start sm:self-center">
+            <button onclick="prevTest()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs sm:text-sm font-bold transition">
+              ◀ السابق
+            </button>
+            <button onclick="nextTest()" class="px-3.5 py-2 rounded-xl bg-[#C8102E] hover:bg-[#a50d25] text-xs sm:text-sm font-bold shadow-md transition">
+              التالي ▶
+            </button>
+          </div>
+        </div>
+
+        <!-- SECTION 1: LISTEN AND CIRCLE THE WORD YOU HEAR -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">1</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Listen and circle the word you hear.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">استمع للكلمة وانظر إلى الصورة ثم ضع دائرة حول الكلمة الصحيحة من الكلمتين</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3 py-1 rounded-xl bg-slate-100 text-[#0B1E40] font-extrabold text-xs">
+              ٣ نقاط
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${st.listen.map((q, idx) => {
+              const targetIcon = getIllustration(q.target);
+              return `
+                <div class="p-4 rounded-2xl border-2 ${q.status === 'correct' ? 'border-[#16A34A] bg-[#DCFCE7]/25' : q.status === 'wrong' ? 'border-[#DC2626] bg-[#FEE2E2]/20' : 'border-slate-200 bg-[#F8FAFC]'} flex flex-col justify-between transition">
+                  <div>
+                    <div class="flex items-center justify-between mb-3">
+                      <span class="w-7 h-7 rounded-full bg-[#0B1E40]/10 text-[#0B1E40] font-black text-xs flex items-center justify-center">${idx + 1}</span>
+                      <button onclick="speakWord('${q.target}', this)" class="px-4 py-2 rounded-xl bg-[#C8102E] hover:bg-[#a50d25] text-white font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-md transition transform active:scale-95">
+                        <span>🔊</span>
+                        <span>Listen / استمع</span>
+                      </button>
+                    </div>
+
+                    <!-- ONE Single Picture representing the Target Word -->
+                    <div class="w-28 h-28 mx-auto my-2 rounded-3xl bg-white border-2 border-slate-200 shadow-2xs flex items-center justify-center text-6xl select-none">
+                      ${targetIcon}
+                    </div>
+
+                    <!-- TWO Word Options to Circle/Select -->
+                    <div class="grid grid-cols-2 gap-2.5 mt-3" dir="ltr">
+                      ${q.displayOptions.map(opt => {
+                        const isSelected = q.selected === opt;
+                        let btnClass = "bg-white border-slate-300 text-[#0B1E40] hover:border-[#0B1E40] hover:bg-slate-50";
+                        let badge = "";
+                        if (isSelected && q.status === "correct") {
+                          btnClass = "bg-[#DCFCE7] border-[#16A34A] text-[#16A34A] ring-2 ring-[#16A34A]/40 rounded-full";
+                          badge = `<span class="text-sm font-black">✔</span>`;
+                        } else if (isSelected && q.status === "wrong") {
+                          btnClass = "bg-[#FEE2E2] border-[#DC2626] text-[#DC2626] ring-2 ring-[#DC2626]/40 rounded-full";
+                          badge = `<span class="text-sm font-black">✘</span>`;
+                        }
+                        return `
+                          <button onclick="handleListenSelect(${idx}, '${opt}')" class="en-font py-3 px-3 rounded-2xl border-2 font-extrabold text-base sm:text-lg transition shadow-2xs flex items-center justify-center gap-1.5 ${btnClass}">
+                            <span>${opt}</span>
+                            ${badge}
+                          </button>
+                        `;
+                      }).join("")}
+                    </div>
+                  </div>
+
+                  ${renderFeedbackBar(q.status, `retryListen(${idx})`, `revealListen(${idx})`)}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </section>
+
+        <!-- SECTION 2: MATCH PICTURE WITH WORD -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">2</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Match the picture with the correct word.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">اضغط على الصورة ثم اضغط على الكلمة المطابقة لها لتوصيلهما</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3 py-1 rounded-xl bg-slate-100 text-[#0B1E40] font-extrabold text-xs">
+              ${st.match.matchedIds.length} / 3 مكتمل
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 sm:gap-8 max-w-2xl mx-auto">
+            <!-- Pictures Column -->
+            <div class="space-y-3">
+              <div class="text-center text-xs font-extrabold text-slate-500 mb-1">الصور (Pictures)</div>
+              ${st.match.left.map(item => {
+                const matchedIdx = st.match.matchedIds.indexOf(item.id);
+                const isMatched = matchedIdx !== -1;
+                const isSelected = st.match.selectedLeft === item.id;
+                let cardStyle = "bg-[#F8FAFC] border-slate-300 hover:border-[#0B1E40]";
+                if (isMatched) {
+                  cardStyle = `${pairColors[matchedIdx]} cursor-default`;
+                } else if (isSelected) {
+                  cardStyle = st.match.wrongFlash
+                    ? "bg-[#FEE2E2] border-[#DC2626] animate-shake"
+                    : "bg-[#0B1E40] border-[#0B1E40] text-white scale-[1.02] shadow-md";
+                }
+                return `
+                  <button onclick="handleMatchSelect('left', ${item.id})" ${isMatched ? "disabled" : ""} class="w-full h-20 rounded-2xl border-2 flex items-center justify-center gap-3 transition ${cardStyle}">
+                    <span class="text-4xl select-none">${item.icon}</span>
+                    ${isMatched ? '<span class="text-sm font-black">✔</span>' : ''}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+
+            <!-- Words Column -->
+            <div class="space-y-3" dir="ltr">
+              <div class="text-center text-xs font-extrabold text-slate-500 mb-1" dir="rtl">الكلمات (Words)</div>
+              ${st.match.right.map(item => {
+                const matchedIdx = st.match.matchedIds.indexOf(item.id);
+                const isMatched = matchedIdx !== -1;
+                const isSelected = st.match.selectedRight === item.id;
+                let cardStyle = "bg-white border-slate-300 text-[#0B1E40] hover:border-[#C8102E]";
+                if (isMatched) {
+                  cardStyle = `${pairColors[matchedIdx]} cursor-default`;
+                } else if (isSelected) {
+                  cardStyle = st.match.wrongFlash
+                    ? "bg-[#FEE2E2] border-[#DC2626] text-[#DC2626] animate-shake"
+                    : "bg-[#C8102E] border-[#C8102E] text-white scale-[1.02] shadow-md";
+                }
+                return `
+                  <button onclick="handleMatchSelect('right', ${item.id})" ${isMatched ? "disabled" : ""} class="en-font w-full h-20 rounded-2xl border-2 font-extrabold text-lg sm:text-xl flex items-center justify-center gap-2 transition ${cardStyle}">
+                    <span>${item.word}</span>
+                    ${isMatched ? '<span class="text-sm">✔</span>' : ''}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          </div>
+
+          ${st.match.matchedIds.length === 3 ? `
+            <div class="mt-4 max-w-2xl mx-auto px-4 py-2.5 rounded-xl bg-[#DCFCE7] border border-[#16A34A] text-[#16A34A] font-extrabold text-sm text-center animate-pop">
+              ✔ رائع! تم توصيل جميع الصور بالكلمات الصحيحة بنجاح 🌟
+            </div>
+          ` : ''}
+        </section>
+
+        <!-- SECTION 3: LOOK AND CHOOSE (✔) OR (✘) -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">3</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Put (✔) if the word matches the picture, and (✘) if it doesn't.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">انظر للصورة والكلمة ثم اختر (✔) إذا كانت مطابقة أو (✘) إذا كانت غير مطابقة</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3 py-1 rounded-xl bg-slate-100 text-[#0B1E40] font-extrabold text-xs">
+              ٣ نقاط
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${st.tf.map((q, idx) => `
+              <div class="p-4 rounded-2xl border-2 ${q.status === 'correct' ? 'border-[#16A34A] bg-[#DCFCE7]/25' : q.status === 'wrong' ? 'border-[#DC2626] bg-[#FEE2E2]/20' : 'border-slate-200 bg-[#F8FAFC]'} flex flex-col justify-between text-center transition">
+                <div>
+                  <div class="flex justify-between items-center mb-2">
+                    <span class="w-7 h-7 rounded-full bg-[#0B1E40]/10 text-[#0B1E40] font-black text-xs flex items-center justify-center">${idx + 1}</span>
+                    <button onclick="speakWord('${q.word}')" class="text-xs font-bold text-slate-500 hover:text-[#0B1E40] px-2 py-1 rounded-lg bg-white border border-slate-200">
+                      🔊 نطق
+                    </button>
+                  </div>
+
+                  <div class="w-24 h-24 mx-auto rounded-2xl bg-white border-2 border-slate-200 flex items-center justify-center text-5xl shadow-2xs my-2 select-none">
+                    ${q.icon}
+                  </div>
+                  <div class="en-font text-xl font-black text-[#0B1E40] mb-3">${q.word}</div>
+
+                  <div class="grid grid-cols-2 gap-3" dir="ltr">
+                    <button onclick="handleTfSelect(${idx}, true)" class="py-3 rounded-xl border-2 font-black text-xl transition ${
+                      q.selected === true
+                        ? (q.status === 'correct' ? 'bg-[#16A34A] border-[#16A34A] text-white' : 'bg-[#DC2626] border-[#DC2626] text-white')
+                        : 'bg-white border-slate-300 text-[#16A34A] hover:bg-[#DCFCE7]/50 hover:border-[#16A34A]'
+                    }">
+                      ✔
+                    </button>
+                    <button onclick="handleTfSelect(${idx}, false)" class="py-3 rounded-xl border-2 font-black text-xl transition ${
+                      q.selected === false
+                        ? (q.status === 'correct' ? 'bg-[#16A34A] border-[#16A34A] text-white' : 'bg-[#DC2626] border-[#DC2626] text-white')
+                        : 'bg-white border-slate-300 text-[#DC2626] hover:bg-[#FEE2E2]/50 hover:border-[#DC2626]'
+                    }">
+                      ✘
+                    </button>
+                  </div>
+                </div>
+
+                ${renderFeedbackBar(q.status, `retryTf(${idx})`, `revealTf(${idx})`)}
+              </div>
+            `).join("")}
+          </div>
+        </section>
+
+        <!-- SECTION 4: COUNT AND CHOOSE / WRITE THE NUMBER -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">4</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Count and write the number.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">عدّ العناصر في كل بطاقة ثم اختر الرقم الصحيح من (١ إلى ١٠)</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3 py-1 rounded-xl bg-slate-100 text-[#0B1E40] font-extrabold text-xs">
+              ٤ نقاط
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${st.count.map((q, idx) => {
+              const itemsEmoji = Array(q.count).fill(q.icon).join(" ");
+              return `
+                <div class="p-4 rounded-2xl border-2 ${q.status === 'correct' ? 'border-[#16A34A] bg-[#DCFCE7]/25' : q.status === 'wrong' ? 'border-[#DC2626] bg-[#FEE2E2]/20' : 'border-slate-200 bg-[#F8FAFC]'} flex flex-col justify-between transition">
+                  <div>
+                    <div class="flex items-center justify-between mb-2">
+                      <span class="w-7 h-7 rounded-full bg-[#0B1E40]/10 text-[#0B1E40] font-black text-xs flex items-center justify-center">${idx + 1}</span>
+                      <span class="en-font text-xs font-extrabold text-slate-500 uppercase tracking-wider">How many ${q.label}?</span>
+                    </div>
+
+                    <div class="min-h-[76px] p-3 rounded-2xl bg-white border-2 border-slate-200 flex flex-wrap items-center justify-center gap-2 text-3xl sm:text-4xl select-none my-2">
+                      ${itemsEmoji}
+                    </div>
+
+                    <!-- Number Keypad 1..10 -->
+                    <div class="grid grid-cols-5 gap-1.5 mt-3" dir="ltr">
+                      ${[1,2,3,4,5,6,7,8,9,10].map(num => {
+                        const isSelected = q.selected === num;
+                        let btnStyle = "bg-white border-slate-300 text-[#0B1E40] hover:border-[#0B1E40] hover:bg-slate-100";
+                        if (isSelected && q.status === "correct") {
+                          btnStyle = "bg-[#16A34A] border-[#16A34A] text-white shadow-sm";
+                        } else if (isSelected && q.status === "wrong") {
+                          btnStyle = "bg-[#DC2626] border-[#DC2626] text-white shadow-sm";
+                        }
+                        return `
+                          <button onclick="handleCountSelect(${idx}, ${num})" class="en-font py-2 rounded-xl border-2 font-black text-base transition ${btnStyle}">
+                            ${num}
+                          </button>
+                        `;
+                      }).join("")}
+                    </div>
+                  </div>
+
+                  ${renderFeedbackBar(q.status, `retryCount(${idx})`, `revealCount(${idx})`)}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </section>
+
+        <!-- SECTION 5: WRITE THE MISSING LETTER -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">5</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Write the missing letter.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">اكتب الحرف الناقص أو اضغط على الحرف الصحيح من البطاقات المساعدة</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3 py-1 rounded-xl bg-slate-100 text-[#0B1E40] font-extrabold text-xs">
+              ٤ نقاط
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            ${st.missing.map((q, idx) => {
+              const parts = q.pattern.split("_");
+              const prefix = parts[0] || "";
+              const suffix = parts[1] || "";
+              return `
+                <div class="p-4 rounded-2xl border-2 ${q.status === 'correct' ? 'border-[#16A34A] bg-[#DCFCE7]/25' : q.status === 'wrong' ? 'border-[#DC2626] bg-[#FEE2E2]/20' : 'border-slate-200 bg-[#F8FAFC]'} flex flex-col justify-between text-center transition">
+                  <div>
+                    <div class="flex items-center justify-between mb-1">
+                      <span class="w-6 h-6 rounded-full bg-[#0B1E40]/10 text-[#0B1E40] font-black text-xs flex items-center justify-center">${idx + 1}</span>
+                      <button onclick="speakWord('${q.full}')" class="text-xs font-bold text-[#0B1E40] bg-white px-2 py-0.5 rounded-lg border border-slate-200 hover:bg-slate-100">
+                        🔊 استمع
+                      </button>
+                    </div>
+
+                    <div class="text-4xl my-2 select-none">${q.icon}</div>
+
+                    <!-- Word with interactive input box -->
+                    <div class="en-font inline-flex items-center justify-center bg-white px-3 py-2 rounded-xl border-2 border-slate-200 text-2xl font-black text-[#0B1E40] tracking-wide my-2" dir="ltr">
+                      <span>${prefix}</span>
+                      <input
+                        type="text"
+                        maxlength="1"
+                        value="${q.userVal}"
+                        ${q.status === 'correct' ? 'disabled' : ''}
+                        oninput="handleMissingLetter(${idx}, this.value)"
+                        aria-label="Missing letter"
+                        class="en-font w-9 h-10 mx-0.5 text-center rounded-lg border-2 font-black text-xl focus:outline-none ${
+                          q.status === 'correct'
+                            ? 'bg-[#DCFCE7] border-[#16A34A] text-[#16A34A]'
+                            : q.status === 'wrong'
+                            ? 'bg-[#FEE2E2] border-[#DC2626] text-[#DC2626]'
+                            : 'bg-amber-50 border-[#C8102E] text-[#C8102E] focus:ring-2 focus:ring-[#0B1E40]'
+                        }"
+                      />
+                      <span>${suffix}</span>
+                    </div>
+
+                    <!-- Helper Letter Tiles for Primary 1 -->
+                    <div class="flex items-center justify-center gap-1.5 mt-2" dir="ltr">
+                      ${q.letterChoices.map(ch => `
+                        <button
+                          onclick="handleMissingLetter(${idx}, '${ch}')"
+                          ${q.status === 'correct' ? 'disabled' : ''}
+                          class="en-font w-9 h-9 rounded-lg border-2 font-extrabold text-base transition ${
+                            q.userVal.toLowerCase() === ch.toLowerCase() && q.status === 'correct'
+                              ? 'bg-[#16A34A] border-[#16A34A] text-white'
+                              : 'bg-white border-slate-300 text-[#0B1E40] hover:border-[#0B1E40] hover:bg-slate-100'
+                          }"
+                        >
+                          ${ch}
+                        </button>
+                      `).join("")}
+                    </div>
+                  </div>
+
+                  ${renderFeedbackBar(q.status, `retryMissing(${idx})`, `revealMissing(${idx})`)}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </section>
+
+        <!-- SECTION 6: COPY THE FOLLOWING SENTENCE -->
+        <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-slate-200/80">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-slate-100">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-2xl bg-[#0B1E40] text-white font-black flex items-center justify-center text-lg shadow-sm">6</span>
+              <div>
+                <h3 class="en-font text-base sm:text-lg font-extrabold text-[#0B1E40]">Copy the following sentence.</h3>
+                <p class="text-xs sm:text-sm font-bold text-slate-500">انسخ الجملة الآتية بدقة مع مراعاة الحروف الكبيرة وعلامات الترقيم</p>
+              </div>
+            </div>
+            <button onclick="speakWord(\`${st.copy.target.replace(/'/g, "\\'")}\`)" class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-[#0B1E40] text-white font-bold text-xs flex items-center gap-1.5 hover:bg-[#0B1E40]/90 transition">
+              <span>🔊</span>
+              <span>استمع للجملة</span>
+            </button>
+          </div>
+
+          <div class="max-w-2xl mx-auto space-y-4">
+            <!-- Model Sentence on Primary 4-Line Guide -->
+            <div class="p-4 rounded-2xl bg-[#F8FAFC] border-2 border-slate-200">
+              <div class="text-xs font-bold text-slate-500 mb-1">الجملة المطلوبة (Model Sentence):</div>
+              <div class="handwriting-guide en-font px-4 rounded-xl bg-white border border-slate-300 text-2xl sm:text-3xl font-extrabold text-[#0B1E40] tracking-wide select-all" dir="ltr">
+                ${st.copy.target}
+              </div>
+            </div>
+
+            <!-- Student Input Area -->
+            <div class="space-y-2">
+              <label for="copyInputField" class="block text-xs font-bold text-slate-600">اكتب الجملة هنا (Your Handwriting / Typing):</label>
+              <div class="flex flex-col sm:flex-row gap-2.5" dir="ltr">
+                <input
+                  id="copyInputField"
+                  type="text"
+                  value="${st.copy.userVal.replace(/"/g, '&quot;')}"
+                  ${st.copy.status === 'correct' ? 'disabled' : ''}
+                  placeholder="Type the sentence here..."
+                  onkeydown="if(event.key === 'Enter') handleCopyCheck()"
+                  class="en-font flex-1 px-4 py-3.5 rounded-xl border-2 text-xl sm:text-2xl font-bold focus:outline-none ${
+                    st.copy.status === 'correct'
+                      ? 'bg-[#DCFCE7]/40 border-[#16A34A] text-[#16A34A]'
+                      : st.copy.status === 'wrong'
+                      ? 'bg-[#FEE2E2]/40 border-[#DC2626] text-[#DC2626]'
+                      : 'bg-white border-[#0B1E40]/30 text-[#0B1E40] focus:border-[#0B1E40]'
+                  }"
+                />
+                <button
+                  onclick="handleCopyCheck()"
+                  ${st.copy.status === 'correct' ? 'disabled' : ''}
+                  class="px-6 py-3.5 rounded-xl bg-[#16A34A] hover:bg-[#15803d] disabled:opacity-50 text-white font-extrabold text-sm sm:text-base shadow-md transition shrink-0"
+                >
+                  Check / تحقق ✔
+                </button>
+              </div>
+            </div>
+
+            ${renderFeedbackBar(st.copy.status, "retryCopy()", "revealCopy()")}
+          </div>
+        </section>
+      `;
+
+      updateHeaderStats();
+    }
+
+    // =========================================================================
+    // 7. NAVIGATION, SHUFFLE, MUTE & COMPLETION MODAL
+    // =========================================================================
+    function populateTestSelector() {
+      const selector = document.getElementById("testSelector");
+      selector.innerHTML = SAMPLE_TESTS.map(t => `
+        <option value="${t.id}">
+          ${t.id <= 6 ? `Sample Test ${t.id} • Unit ${t.id}` : `Sample Test ${t.id} • مراجعة عامة`}
+        </option>
+      `).join("");
+      selector.value = currentTestId;
+    }
+
+    function selectTest(id) {
+      currentTestId = id;
+      document.getElementById("testSelector").value = id;
+      if (!testState[id]) {
+        initTestState(id);
+      }
+      renderExam();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function prevTest() {
+      const prev = currentTestId > 1 ? currentTestId - 1 : SAMPLE_TESTS.length;
+      selectTest(prev);
+    }
+
+    function nextTest() {
+      const next = currentTestId < SAMPLE_TESTS.length ? currentTestId + 1 : 1;
+      selectTest(next);
+    }
+
+    function toggleShuffle() {
+      isShuffled = !isShuffled;
+      const badge = document.getElementById("shuffleBadge");
+      const btn = document.getElementById("shuffleBtn");
+      if (isShuffled) {
+        badge.textContent = "مفعل";
+        badge.className = "px-1.5 py-0.5 text-[10px] rounded-md bg-[#16A34A] text-white";
+        btn.classList.add("border-[#16A34A]", "bg-[#DCFCE7]/30");
+      } else {
+        badge.textContent = "مغلق";
+        badge.className = "px-1.5 py-0.5 text-[10px] rounded-md bg-slate-200 text-slate-700";
+        btn.classList.remove("border-[#16A34A]", "bg-[#DCFCE7]/30");
+      }
+      initTestState(currentTestId);
+      renderExam();
+    }
+
+    function resetCurrentTest() {
+      initTestState(currentTestId);
+      renderExam();
+    }
+
+    function toggleMute() {
+      isMuted = !isMuted;
+      document.querySelectorAll(".mute-icon").forEach(el => {
+        el.textContent = isMuted ? "🔇" : "🔊";
+      });
+      document.querySelectorAll(".mute-label").forEach(el => {
+        el.textContent = isMuted ? "صامت" : "الصوت";
+      });
+    }
+
+    function showCompletionModal(score, total) {
+      playSound("fanfare");
+      const pct = Math.round((score / total) * 100);
+      const modal = document.getElementById("completionModal");
+
+      let stars = "⭐";
+      let title = "محاولة جيدة!";
+      if (pct >= 90) {
+        stars = "⭐⭐⭐";
+        title = "ممتاز يا بطل! أداء رائع";
+      } else if (pct >= 70) {
+        stars = "⭐⭐";
+        title = "أحسنت! نتيجة جميلة";
+      }
+
+      document.getElementById("modalStars").textContent = stars;
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalScore").textContent = `${score} / ${total}`;
+      document.getElementById("modalPercent").textContent = `${pct}%`;
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("completionModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // Boot application
+    window.addEventListener("DOMContentLoaded", () => {
+      populateTestSelector();
+      initTestState(1);
+      renderExam();
+      // Preload voices for speechSynthesis
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.getVoices();
+      }
+    });
+  </script>
+</body>
+</html>

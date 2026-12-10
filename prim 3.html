@@ -1,0 +1,2692 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس إنجليزي | اختبارات الصف الثالث الابتدائي (21 اختبار تفاعلي)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B1E40',
+            crimson: '#C8102E',
+            offwhite: '#F8FAFC',
+          },
+          fontFamily: {
+            ar: ['Cairo', 'sans-serif'],
+            en: ['Nunito', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #F8FAFC;
+      color: #0B1E40;
+      min-height: 100vh;
+    }
+    .en-text {
+      font-family: 'Nunito', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.95); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop {
+      animation: popIn 0.25s ease-out forwards;
+    }
+    .state-correct {
+      background-color: #DCFCE7 !important;
+      border-color: #16A34A !important;
+    }
+    .state-wrong {
+      background-color: #FEE2E2 !important;
+      border-color: #DC2626 !important;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0B1E40] flex flex-col min-h-screen">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-[#0B1E40]/15 shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        
+        <!-- Brand Logo (Inline SVG Recreation of Dars English) -->
+        <div class="flex items-center gap-3">
+          <div class="w-40 sm:w-48 shrink-0" aria-label="درس إنجليزي">
+            <svg viewBox="0 0 320 135" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+              <!-- Top-left 3 navy accent lines -->
+              <line x1="22" y1="24" x2="10" y2="14" stroke="#0B1E40" stroke-width="3.5" stroke-linecap="round"/>
+              <line x1="18" y1="34" x2="4" y2="30" stroke="#0B1E40" stroke-width="3.5" stroke-linecap="round"/>
+              <line x1="20" y1="45" x2="8" y2="48" stroke="#0B1E40" stroke-width="3.5" stroke-linecap="round"/>
+
+              <!-- Speech bubble outline -->
+              <path d="M40,18 H185 A16,16 0 0,1 201,34 V56 A16,16 0 0,1 185,72 H72 L52,86 L56,72 H40 A16,16 0 0,1 24,56 V34 A16,16 0 0,1 40,18 Z"
+                    fill="#FFFFFF" stroke="#0B1E40" stroke-width="4" stroke-linejoin="round"/>
+
+              <!-- ENG in Crimson Red, LISH in Deep Navy -->
+              <text x="40" y="54" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="31" fill="#C8102E" letter-spacing="1">ENG</text>
+              <text x="109" y="54" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="31" fill="#0B1E40" letter-spacing="1">LISH</text>
+
+              <!-- Red underline under ENG -->
+              <line x1="40" y1="60" x2="105" y2="60" stroke="#C8102E" stroke-width="3.5" stroke-linecap="round"/>
+
+              <!-- Three dots bottom right inside speech bubble -->
+              <circle cx="172" cy="61" r="2.5" fill="#0B1E40"/>
+              <circle cx="180" cy="61" r="2.5" fill="#C8102E"/>
+              <circle cx="188" cy="61" r="2.5" fill="#0B1E40"/>
+
+              <!-- Circular UK flag badge on top-right of speech bubble -->
+              <g transform="translate(201, 20)">
+                <circle cx="0" cy="0" r="14" fill="#012169" stroke="#0B1E40" stroke-width="2.5"/>
+                <clipPath id="ukClip">
+                  <circle cx="0" cy="0" r="12.5"/>
+                </clipPath>
+                <g clip-path="url(#ukClip)">
+                  <path d="M-14,-14 L14,14 M14,-14 L-14,14" stroke="#FFFFFF" stroke-width="4"/>
+                  <path d="M-14,-14 L14,14 M14,-14 L-14,14" stroke="#C8102E" stroke-width="2"/>
+                  <path d="M0,-14 V14 M-14,0 H14" stroke="#FFFFFF" stroke-width="5"/>
+                  <path d="M0,-14 V14 M-14,0 H14" stroke="#C8102E" stroke-width="3"/>
+                </g>
+              </g>
+
+              <!-- Big Ben clock tower silhouette on the right in #0B1E40 -->
+              <g transform="translate(258, 8)" fill="#0B1E40">
+                <polygon points="18,0 12,18 24,18"/>
+                <rect x="11" y="18" width="14" height="8" rx="1"/>
+                <polygon points="11,26 7,33 29,33 25,26"/>
+                <rect x="7" y="33" width="22" height="22" rx="2"/>
+                <circle cx="18" cy="44" r="7.5" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.5"/>
+                <line x1="18" y1="44" x2="18" y2="39" stroke="#0B1E40" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="18" y1="44" x2="22" y2="44" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="9" y="55" width="18" height="48"/>
+                <line x1="13" y1="59" x2="13" y2="99" stroke="#FFFFFF" stroke-width="1.2"/>
+                <line x1="18" y1="59" x2="18" y2="99" stroke="#FFFFFF" stroke-width="1.2"/>
+                <line x1="23" y1="59" x2="23" y2="99" stroke="#FFFFFF" stroke-width="1.2"/>
+              </g>
+
+              <!-- Bold Arabic calligraphy "درس إنجليزي" -->
+              <text x="242" y="95" text-anchor="end" font-family="Cairo, sans-serif" font-weight="900" font-size="27" fill="#0B1E40">درس</text>
+              <text x="176" y="95" text-anchor="end" font-family="Cairo, sans-serif" font-weight="900" font-size="27" fill="#C8102E">إنجليزي</text>
+
+              <!-- Open book arcs below -->
+              <path d="M55,103 Q115,96 155,107 Q195,96 255,103" fill="none" stroke="#0B1E40" stroke-width="3" stroke-linecap="round"/>
+              <path d="M68,108 Q118,102 155,111 Q192,102 242,108" fill="none" stroke="#C8102E" stroke-width="2.5" stroke-linecap="round"/>
+
+              <!-- Red YouTube play icon flanked by horizontal navy lines -->
+              <line x1="40" y1="120" x2="132" y2="120" stroke="#0B1E40" stroke-width="2" stroke-linecap="round"/>
+              <rect x="139" y="112" width="24" height="16" rx="4" fill="#C8102E"/>
+              <polygon points="148,116 148,124 155,120" fill="#FFFFFF"/>
+              <line x1="170" y1="120" x2="262" y2="120" stroke="#0B1E40" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Tagline -->
+              <text x="155" y="133" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="700" font-size="9.5" fill="#0B1E40">• تعلم الإنجليزية .. بثقة وسهولة •</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Exam Title & Subtitle -->
+        <div class="flex-1 min-w-[200px] text-center sm:text-right">
+          <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-[#0B1E40]/10 text-[#0B1E40] text-xs font-bold mb-1">
+            <span>الصف الثالث الابتدائي - الترم الأول</span>
+            <span>•</span>
+            <span id="examBadgeCategory" class="text-[#C8102E]">اختبارات الوحدات</span>
+          </div>
+          <h1 id="headerExamTitle" class="text-base sm:text-xl font-extrabold text-[#0B1E40] leading-tight">
+            Sample Test 1 (On Unit 1)
+          </h1>
+        </div>
+
+        <!-- Score & Action Controls -->
+        <div class="flex flex-wrap items-center justify-center sm:justify-end gap-2 w-full lg:w-auto">
+          <!-- Live Score Pill -->
+          <div class="flex items-center gap-2 bg-[#0B1E40] text-white px-3.5 py-2 rounded-xl font-bold text-sm shadow-sm">
+            <span>الدرجة:</span>
+            <span id="scoreDisplay" class="en-text text-base text-yellow-300 font-black">0 / 0</span>
+          </div>
+
+          <!-- Exam Switcher Modal Button -->
+          <button onclick="openExamModal()" class="flex items-center gap-1.5 bg-[#C8102E] hover:bg-[#a50d26] text-white px-3.5 py-2 rounded-xl font-bold text-sm shadow-sm transition active:scale-95">
+            <span>📋</span>
+            <span>قائمة الامتحانات (21)</span>
+          </button>
+
+          <!-- Prev / Next Test Quick Buttons -->
+          <div class="flex items-center bg-slate-100 rounded-xl p-0.5 border border-slate-200">
+            <button id="prevExamBtn" onclick="switchExam(currentExamIdx - 1)" title="الاختبار السابق" class="px-2.5 py-1.5 rounded-lg text-xs font-bold hover:bg-white disabled:opacity-40 transition">
+              ◀ السابق
+            </button>
+            <button id="nextExamBtn" onclick="switchExam(currentExamIdx + 1)" title="الاختبار التالي" class="px-2.5 py-1.5 rounded-lg text-xs font-bold hover:bg-white disabled:opacity-40 transition">
+              التالي ▶
+            </button>
+          </div>
+
+          <!-- Shuffle -->
+          <button onclick="shuffleCurrentExam()" title="خلط ترتيب الأسئلة والخيارات" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-xs sm:text-sm border border-slate-200 transition active:scale-95">
+            🔀 خلط
+          </button>
+
+          <!-- Reset -->
+          <button onclick="resetCurrentExam()" title="إعادة بدء الاختبار الحالي" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-xs sm:text-sm border border-slate-200 transition active:scale-95">
+            🔄 إعادة
+          </button>
+
+          <!-- Audio Toggle -->
+          <button id="soundToggleBtn" onclick="toggleSound()" title="تشغيل/كتم المؤثرات الصوتية" class="p-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs sm:text-sm border border-emerald-200 transition active:scale-95">
+            🔊 الصوت
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mt-2.5 w-full bg-slate-200 rounded-full h-2 overflow-hidden">
+        <div id="progressBar" class="bg-gradient-to-l from-[#C8102E] to-[#0B1E40] h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Section Quick-Jump Pill Bar -->
+    <nav class="bg-slate-50 border-t border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-3 sm:px-6 py-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar text-xs font-bold">
+        <span class="text-slate-500 shrink-0 ml-1">الانتقال السريع:</span>
+        <a href="#sec-1" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">1. Listen</a>
+        <a href="#sec-2" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">2. Choose</a>
+        <a href="#sec-3" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">3. Read & Complete</a>
+        <a href="#sec-4" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">4. Rearrange</a>
+        <a href="#sec-5" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">5. Reading</a>
+        <a href="#sec-6" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">6. Reorder</a>
+        <a href="#sec-7" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">7. Punctuate</a>
+        <a href="#sec-8" class="shrink-0 px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-[#0B1E40] hover:text-[#C8102E] transition">8. Paragraph</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Exam Content Container -->
+  <main id="examContainer" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <!-- Rendered dynamically by JavaScript -->
+  </main>
+
+  <!-- Bottom Action Bar -->
+  <div class="max-w-5xl w-full mx-auto px-3 sm:px-6 pb-10">
+    <div class="bg-white border-2 border-[#0B1E40]/15 rounded-2xl p-4 sm:p-6 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <h3 class="font-extrabold text-lg text-[#0B1E40]">هل انتهيت من حل جميع الأسئلة؟</h3>
+        <p class="text-sm text-slate-600">يمكنك مراجعة نتيجتك النهائية أو الانتقال إلى الاختبار التالي من سلسلة المعاصر.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button onclick="showSummaryModal()" class="px-5 py-3 rounded-xl bg-[#0B1E40] hover:bg-[#153266] text-white font-extrabold text-sm shadow transition active:scale-95">
+          🏆 عرض النتيجة النهائية
+        </button>
+        <button id="bottomNextBtn" onclick="switchExam(currentExamIdx + 1)" class="px-5 py-3 rounded-xl bg-[#C8102E] hover:bg-[#a50d26] text-white font-extrabold text-sm shadow transition active:scale-95">
+          الاختبار التالي ◀
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1E40] text-white py-5 text-center text-xs sm:text-sm">
+    <p class="font-bold">منصة درس إنجليزي (Dars English) • تعلم الإنجليزية .. بثقة وسهولة</p>
+    <p class="text-slate-300 mt-1">المراجعة النهائية للصف الثالث الابتدائي - الترم الأول (21 اختبار تفاعلي)</p>
+  </footer>
+
+  <!-- Exam Switcher Modal -->
+  <div id="examModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[88vh] flex flex-col shadow-2xl border-2 border-[#0B1E40] overflow-hidden animate-pop">
+      <div class="bg-[#0B1E40] text-white px-5 py-4 flex items-center justify-between">
+        <div>
+          <h2 class="text-lg sm:text-xl font-extrabold">اختر الاختبار التفاعلي (21 اختبار)</h2>
+          <p class="text-xs text-slate-300">المراجعة النهائية - الصف الثالث الابتدائي الترم الأول</p>
+        </div>
+        <button onclick="closeExamModal()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold text-lg">✕</button>
+      </div>
+
+      <!-- Modal Tabs -->
+      <div class="flex border-b border-slate-200 bg-slate-50 px-4 pt-3 gap-2">
+        <button id="tabUnitsBtn" onclick="setModalTab('units')" class="px-4 py-2.5 rounded-t-xl font-extrabold text-sm bg-white text-[#C8102E] border-t-2 border-x border-[#C8102E]">
+          اختبارات الوحدات (Tests 1–6)
+        </button>
+        <button id="tabGeneralBtn" onclick="setModalTab('general')" class="px-4 py-2.5 rounded-t-xl font-extrabold text-sm text-slate-600 hover:text-[#0B1E40]">
+          الاختبارات العامة على المنهج (Tests 7–21)
+        </button>
+      </div>
+
+      <!-- Modal Grid -->
+      <div id="examGrid" class="p-4 sm:p-6 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Completion Summary Modal -->
+  <div id="summaryModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border-2 border-[#0B1E40] animate-pop">
+      <div id="summaryEmoji" class="text-6xl mb-3">🏆</div>
+      <h2 class="text-2xl font-black text-[#0B1E40] mb-1">نتيجة الاختبار</h2>
+      <p id="summaryExamName" class="text-sm font-bold text-[#C8102E] mb-4">Sample Test 1</p>
+
+      <div class="bg-[#F8FAFC] border-2 border-slate-200 rounded-2xl p-4 mb-5">
+        <div class="text-3xl font-black text-[#0B1E40] en-text" id="summaryScoreText">0 / 0</div>
+        <div class="text-sm font-bold text-emerald-700 mt-1" id="summaryPercentText">النسبة المئوية: 0%</div>
+        <p id="summaryMessage" class="text-xs sm:text-sm font-semibold text-slate-600 mt-2">أحسنت! استمر في التدريب.</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5 justify-center">
+        <button onclick="closeSummaryModal(); resetCurrentExam();" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#0B1E40] font-bold text-sm">
+          🔄 إعادة الاختبار
+        </button>
+        <button id="summaryNextBtn" onclick="closeSummaryModal(); switchExam(currentExamIdx + 1);" class="px-5 py-2.5 rounded-xl bg-[#C8102E] hover:bg-[#a50d26] text-white font-bold text-sm">
+          الانتقال للاختبار التالي ◀
+        </button>
+        <button onclick="closeSummaryModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-600 font-bold text-sm">
+          إغلاق
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // COMPLETE DATASET OF ALL 21 EXAMS (EL-MOASSER PRIMARY 3 FIRST TERM)
+    // =========================================================================
+    const EXAMS_DATA = [
+      // SAMPLE TEST 1 (On Unit 1)
+      {
+        id: 1,
+        title: "Sample Test 1 (On Unit 1)",
+        category: "units",
+        q1: [
+          { pattern: "___ at", missing: "wh", full: "what" },
+          { pattern: "___ ite", missing: "wh", full: "white" },
+          { pattern: "___ ale", missing: "wh", full: "whale" },
+          { pattern: "___ en", missing: "wh", full: "when" }
+        ],
+        q2: [
+          { q: "He _______ brown hair.", opts: ["have", "has", "is"], ans: 1 },
+          { q: "I'm _______ years old.", opts: ["nine", "Lina", "meet"], ans: 0 },
+          { q: "I brush my _______ before I sleep.", opts: ["eyes", "teeth", "hands"], ans: 1 },
+          { q: "Hany and I _______ to school by bus.", opts: ["go", "brush", "eat"], ans: 0 },
+          { q: "Amina _______ lunch at home.", opts: ["eating", "eats", "eat"], ans: 1 },
+          { q: "Don't _______ in the library.", opts: ["shout", "shouted", "shouting"], ans: 0 }
+        ],
+        q3: {
+          bank: ["watch", "sleep", "play"],
+          text: "After school, I go home and do my homework in my room. Then I [1] with my friends and enjoy my day. I [2] TV for some time.",
+          answers: ["play", "watch"]
+        },
+        q4: [
+          { letters: "n g a r y", word: "angry", icon: "😠" },
+          { letters: "l p e s e", word: "sleep", icon: "😴" },
+          { letters: "i d n k", word: "kind", icon: "🤝" }
+        ],
+        q5: {
+          passage: "I am Zyad. I wake up at 6 a.m. I brush my teeth and get dressed. After I have breakfast, I go to school. I learn and play with my friends. After school, I go home and do my homework.",
+          mcqs: [
+            { q: "Zyad brushes his _______ and gets dressed.", opts: ["car", "teeth", "clothes"], ans: 1 },
+            { q: "At school, Zyad learns and plays with his _______.", opts: ["friends", "brothers", "fathers"], ans: 0 }
+          ],
+          open: [
+            { q: "When does Zyad wake up?", keywords: ["6"], model: "He wakes up at 6 a.m." },
+            { q: "What does Zyad do after having breakfast?", keywords: ["school"], model: "He goes to school." }
+          ]
+        },
+        q6: [
+          { words: ["have", "I", "brown eyes", "curly hair", "and"], end: ".", answers: ["I have curly hair and brown eyes.", "I have brown eyes and curly hair."] },
+          { words: ["your", "What", "name", "is"], end: "?", answers: ["What is your name?"] }
+        ],
+        q7: [
+          { raw: "how old are you", ans: "How old are you?" },
+          { raw: "my name is Lina", ans: "My name is Lina." }
+        ],
+        q8: {
+          title: "Your daily routine",
+          words: ["get dressed", "breakfast", "friends"],
+          model: "I wake up at 6 a.m. I brush my teeth and get dressed. After breakfast, I go to school and play with my friends."
+        }
+      },
+
+      // SAMPLE TEST 2 (On Unit 2)
+      {
+        id: 2,
+        title: "Sample Test 2 (On Unit 2)",
+        category: "units",
+        q1: [
+          { pattern: "e ___ it", missing: "x", full: "exit" },
+          { pattern: "___ one", missing: "ph", full: "phone" },
+          { pattern: "al ___ abet", missing: "ph", full: "alphabet" },
+          { pattern: "e ___ amine", missing: "x", full: "examine" }
+        ],
+        q2: [
+          { q: "My father _______ me a story.", opts: ["takes", "reads", "cooks"], ans: 1 },
+          { q: "My grandfather has a farm. _______ farm is big.", opts: ["My", "Her", "His"], ans: 2 },
+          { q: "This is Ziad. _______ bag is heavy.", opts: ["His", "Her", "My"], ans: 0 },
+          { q: "This is Sara. _______ book is blue.", opts: ["His", "Her", "My"], ans: 1 },
+          { q: "My mother _______ us food every day.", opts: ["takes", "travels", "cooks"], ans: 2 },
+          { q: "He wants to be a _______ to travel around the world.", opts: ["farmer", "pilot", "baker"], ans: 1 }
+        ],
+        q3: {
+          bank: ["brave", "favorite", "October"],
+          text: "My favorite celebration is the 6th of [1]. It reminds us how the Egyptian soldiers are [2]. It is a very important day in our history. We celebrate it every year with pride and respect.",
+          answers: ["October", "brave"]
+        },
+        q4: [
+          { letters: "s i e r t s", word: "sister", icon: "👧" },
+          { letters: "t e h m o r", word: "mother", icon: "👩" },
+          { letters: "a y l i m f", word: "family", icon: "👨‍👩‍👧‍👦" }
+        ],
+        q5: {
+          passage: "Ali has a good life. His father is a pilot. He travels around the world and visits many countries. Ali brushes his teeth every day to stay clean. Yesterday, he played tennis with his friends after school. He was very happy.",
+          mcqs: [
+            { q: "Ali's father is a _______.", opts: ["baker", "pilot", "teacher"], ans: 1 },
+            { q: "Ali _______ his teeth every day.", opts: ["brushes", "walks", "plays"], ans: 0 }
+          ],
+          open: [
+            { q: "Where does Ali's father travel?", keywords: ["world"], model: "He travels around the world." },
+            { q: "When did Ali play tennis?", keywords: ["yesterday"], model: "He played tennis yesterday after school." }
+          ]
+        },
+        q6: [
+          { words: ["aunt", "My", "a", "is", "doctor"], end: ".", answers: ["My aunt is a doctor."] },
+          { words: ["bakes", "delicious", "bread", "The baker"], end: ".", answers: ["The baker bakes delicious bread."] }
+        ],
+        q7: [
+          { raw: "my father is a pilot", ans: "My father is a pilot." },
+          { raw: "what do you want to be", ans: "What do you want to be?" }
+        ],
+        q8: {
+          title: "How your family helps you",
+          words: ["food", "homework", "story"],
+          model: "I love my family. My mother cooks us food every day. My brother helps me do my homework, and my grandmother reads me a story."
+        }
+      },
+
+      // SAMPLE TEST 3 (On Unit 3)
+      {
+        id: 3,
+        title: "Sample Test 3 (On Unit 3)",
+        category: "units",
+        q1: [
+          { pattern: "mi ___", missing: "ss", full: "miss" },
+          { pattern: "bu ___", missing: "zz", full: "buzz" },
+          { pattern: "ba ___", missing: "ck", full: "back" },
+          { pattern: "gra ___", missing: "ss", full: "grass" }
+        ],
+        q2: [
+          { q: "They _______ the tree yesterday.", opts: ["climbs", "climbed", "climbing"], ans: 1 },
+          { q: "The school is _______ the restaurant.", opts: ["on", "between", "next to"], ans: 2 },
+          { q: "The cat is _______ of the box.", opts: ["between", "in front", "next"], ans: 1 },
+          { q: "We visited _______ of Giza.", opts: ["the Pyramids", "library", "garden"], ans: 0 },
+          { q: "We go to the _______ to travel to another city by train.", opts: ["zoo", "park", "train station"], ans: 2 },
+          { q: "She used a _______ to pull her toy out from under the couch.", opts: ["snack", "stick", "soap"], ans: 1 }
+        ],
+        q3: {
+          bank: ["stick", "stuck", "car"],
+          text: "Samy was playing in his room when his toy [1] rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he checked between the two chairs. Samy found the car but it was stuck. He used a [2] to pull it out.",
+          answers: ["car", "stick"]
+        },
+        q4: [
+          { letters: "e s u h o", word: "house", icon: "🏠" },
+          { letters: "b r a r y l i", word: "library", icon: "📚" },
+          { letters: "i t s c k", word: "stick", icon: "🪵" }
+        ],
+        q5: {
+          passage: "Last Sunday, Grade three students went on a trip to the Pyramids in Giza. They went by bus. At the Pyramids, they saw camels and horses. They rode horses and took photos. For lunch, they ate sandwiches and chips. They drank juice and water. Everyone had a good day!",
+          mcqs: [
+            { q: "The best title to the text is \"A trip to _______\".", opts: ["The Pyramids", "Cairo Tower", "Alexandria"], ans: 0 },
+            { q: "They ate sandwiches and _______ for lunch.", opts: ["cookies", "candies", "chips"], ans: 2 }
+          ],
+          open: [
+            { q: "When did the students go to the Pyramids?", keywords: ["sunday"], model: "They went to the Pyramids last Sunday." },
+            { q: "What animals did they see?", keywords: ["camels"], model: "They saw camels and horses." }
+          ]
+        },
+        q6: [
+          { words: ["you", "food", "Where", "buy", "do"], end: "?", answers: ["Where do you buy food?"] },
+          { words: ["played", "He", "at", "park", "the"], end: ".", answers: ["He played at the park."] }
+        ],
+        q7: [
+          { raw: "i went to the museum last weekend", ans: "I went to the museum last weekend." },
+          { raw: "where do you live", ans: "Where do you live?" }
+        ],
+        q8: {
+          title: "A place you visited in Egypt",
+          words: ["visit", "Cairo Tower", "pictures"],
+          model: "I had a nice holiday with my family. We visited the Cairo Tower. We took pictures and saw the whole city."
+        }
+      },
+
+      // SAMPLE TEST 4 (On Unit 4)
+      {
+        id: 4,
+        title: "Sample Test 4 (On Unit 4)",
+        category: "units",
+        q1: [
+          { pattern: "qui ___ ly", missing: "ck", full: "quickly" },
+          { pattern: "___ up", missing: "c", full: "cup" },
+          { pattern: "___ old", missing: "c", full: "cold" },
+          { pattern: "___ arefully", missing: "c", full: "carefully" }
+        ],
+        q2: [
+          { q: "We _______ happy when we went to the birthday party.", opts: ["have", "were", "was"], ans: 1 },
+          { q: "He was tired _______ he slept late.", opts: ["or", "for", "because"], ans: 2 },
+          { q: "He was _______ when he won the prize.", opts: ["excited", "unhappy", "sad"], ans: 0 },
+          { q: "She _______ a picture.", opts: ["helped", "played", "drew"], ans: 2 },
+          { q: "What _______ you do yesterday?", opts: ["do", "am", "did"], ans: 2 },
+          { q: "She feels _______. She wants to sleep.", opts: ["excited", "tired", "scared"], ans: 1 }
+        ],
+        q3: {
+          bank: ["goal", "mistakes", "football"],
+          text: "Omar was nervous before his first football match. When the match started, he was worried about making [1]. But after he scored a [2], Omar felt proud of himself.",
+          answers: ["mistakes", "goal"]
+        },
+        q4: [
+          { letters: "o b r e d", word: "bored", icon: "🥱" },
+          { letters: "w g n i s", word: "swing", icon: "🛝" },
+          { letters: "a e m g", word: "game", icon: "⚽" }
+        ],
+        q5: {
+          passage: "Yara went to the garden with her friend. She played on the swings. Then, she fell and hurt her leg. Her friend helped her. Yara felt sad and scared, but her friend was kind. She helped Yara stand up slowly. Yara said, \"Thank you.\" Then, they sat together and rested.",
+          mcqs: [
+            { q: "Yara played on _______.", opts: ["swings", "floor", "table"], ans: 0 },
+            { q: "Yara hurt her _______.", opts: ["arm", "leg", "hand"], ans: 1 }
+          ],
+          open: [
+            { q: "Where did Yara go with her friend?", keywords: ["garden"], model: "She went to the garden." },
+            { q: "How did Yara feel when she fell?", keywords: ["sad"], model: "She felt sad and scared." }
+          ]
+        },
+        q6: [
+          { words: ["do", "feel", "How", "you"], end: "?", answers: ["How do you feel?"] },
+          { words: ["saw", "cat", "trouble", "They", "in", "a"], end: ".", answers: ["They saw a cat in trouble."] }
+        ],
+        q7: [
+          { raw: "do they play together", ans: "Do they play together?" },
+          { raw: "eyad was shy when he fell in the garden", ans: "Eyad was shy when he fell in the garden." }
+        ],
+        q8: {
+          title: "Your feelings",
+          words: ["feel", "worried", "tired"],
+          model: "Yesterday was my first football match and I felt nervous. I was worried about making mistakes. After the match, I was tired, but I felt happy."
+        }
+      },
+
+      // SAMPLE TEST 5 (On Unit 5)
+      {
+        id: 5,
+        title: "Sample Test 5 (On Unit 5)",
+        category: "units",
+        q1: [
+          { pattern: "___ reen", missing: "g", full: "green" },
+          { pattern: "___ ame", missing: "g", full: "game" },
+          { pattern: "___ ood", missing: "g", full: "good" },
+          { pattern: "E ___ ypt", missing: "g", full: "Egypt" }
+        ],
+        q2: [
+          { q: "Omar _______ the football match.", opts: ["plants", "wins", "cleans"], ans: 1 },
+          { q: "Jana _______ with friends.", opts: ["plays", "play", "playing"], ans: 0 },
+          { q: "My brother can't _______ his key.", opts: ["find", "fix", "plan"], ans: 0 },
+          { q: "_______ play in the park.", opts: ["We", "He", "She"], ans: 0 },
+          { q: "We help our mom _______ the house.", opts: ["cheer", "plant", "clean"], ans: 2 },
+          { q: "They _______ on what to do.", opts: ["agrees", "agree", "agreeing"], ans: 1 }
+        ],
+        q3: {
+          bank: ["Teamwork", "neighborhood", "happy"],
+          text: "Hady and Salma want to help their neighborhood. Everyone is [1]. Their teacher says, \"Well done!\" Hady and Salma smile. They are proud to help. [2] makes the community better.",
+          answers: ["happy", "Teamwork"]
+        },
+        q4: [
+          { letters: "r h s e a", word: "share", icon: "🤲" },
+          { letters: "l t p n a", word: "plant", icon: "🌱" },
+          { letters: "r c e h e", word: "cheer", icon: "🎉" }
+        ],
+        q5: {
+          passage: "Omar, Youssef, and Ziad went to the park. They saw green plants everywhere. Then they found a big puddle. It was too big to jump over. Omar got a piece of wood. Youssef and Ziad helped him make a bridge. They crossed over it and played.",
+          mcqs: [
+            { q: "Omar, Youssef, and Ziad went to the _______.", opts: ["park", "school", "zoo"], ans: 0 },
+            { q: "Omar found a piece of _______.", opts: ["paper", "wood", "glass"], ans: 1 }
+          ],
+          open: [
+            { q: "What did the boys see in the park?", keywords: ["plants"], model: "They saw green plants and a big puddle." },
+            { q: "How did they cross the puddle?", keywords: ["bridge"], model: "They made a bridge from a piece of wood and crossed over it." }
+          ]
+        },
+        q6: [
+          { words: ["a", "puddle", "They", "big", "saw"], end: ".", answers: ["They saw a big puddle."] },
+          { words: ["sister", "with", "food", "shares", "Sara", "her"], end: ".", answers: ["Sara shares food with her sister."] }
+        ],
+        q7: [
+          { raw: "who scored the goal", ans: "Who scored the goal?" },
+          { raw: "finally, everyone is happy", ans: "Finally, everyone is happy." }
+        ],
+        q8: {
+          title: "Doing a school project",
+          words: ["share", "ideas", "start"],
+          model: "I had a project at school with my friend. We started to share ideas. We worked together and finished the project."
+        }
+      },
+
+      // SAMPLE TEST 6 (On Unit 6)
+      {
+        id: 6,
+        title: "Sample Test 6 (On Unit 6)",
+        category: "units",
+        q1: [
+          { pattern: "___ ing", missing: "spr", full: "spring" },
+          { pattern: "___ een", missing: "scr", full: "screen" },
+          { pattern: "___ ing", missing: "str", full: "string" },
+          { pattern: "___ eet", missing: "str", full: "street" }
+        ],
+        q2: [
+          { q: "They are _______ to win the match.", opts: ["trying", "tries", "try"], ans: 0 },
+          { q: "To reach a goal, I make a _______.", opts: ["try", "plan", "step"], ans: 1 },
+          { q: "I _______ every day to be better.", opts: ["practice", "celebrate", "achieve"], ans: 0 },
+          { q: "They _______ football now.", opts: ["are playing", "plays", "play"], ans: 0 },
+          { q: "Youssef is _______ a goal.", opts: ["scored", "scoring", "score"], ans: 1 },
+          { q: "The _______ can run very fast.", opts: ["runner", "question", "field"], ans: 0 }
+        ],
+        q3: {
+          bank: ["toy", "splash", "spraying"],
+          text: "It is spring. Sara is playing outside. She is [1] water and laughing as it makes a big splash. She runs down the street, playing with her [2] car.",
+          answers: ["spraying", "toy"]
+        },
+        q4: [
+          { letters: "t e s p", word: "step", icon: "👣" },
+          { letters: "x m a e", word: "exam", icon: "📝" },
+          { letters: "i k c k", word: "kick", icon: "⚽" }
+        ],
+        q5: {
+          passage: "Tamer studied hard every day for his math exam. On the exam day, he felt nervous. Then, he answered all the questions. Later, the teacher told him that he got full marks. Tamer felt very proud and happy. He celebrated with his family at home. They clapped, smiled, and said, \"Well done!\". It was a great day.",
+          mcqs: [
+            { q: "\"nervous\" has the same meaning as _______.", opts: ["worried", "happy", "excited"], ans: 0 },
+            { q: "Tamer studied hard for his _______ exam.", opts: ["Arabic", "English", "math"], ans: 2 }
+          ],
+          open: [
+            { q: "Give a suitable title to the text.", keywords: ["tamer"], model: "Tamer's Success" },
+            { q: "Who did Tamer celebrate with?", keywords: ["family"], model: "He celebrated with his family at home." }
+          ]
+        },
+        q6: [
+          { words: ["passing", "Mariam", "exam", "the", "celebrates"], end: ".", answers: ["Mariam celebrates passing the exam."] },
+          { words: ["learning", "Mona", "is", "how", "ride", "to", "a bike"], end: ".", answers: ["Mona is learning how to ride a bike."] }
+        ],
+        q7: [
+          { raw: "samer is trying to get better at football", ans: "Samer is trying to get better at football." },
+          { raw: "who did Tamer celebrate with", ans: "Who did Tamer celebrate with?" }
+        ],
+        q8: {
+          title: "A good runner",
+          words: ["fast", "run", "races"],
+          model: "My brother is a fast runner. We run together every day in the park. He helps me get ready for my running races at school."
+        }
+      },
+
+      // SAMPLE TEST 7
+      {
+        id: 7,
+        title: "Sample Test 7",
+        category: "general",
+        q1: [
+          { pattern: "___ atch", missing: "scr", full: "scratch" },
+          { pattern: "___ ood", missing: "g", full: "good" },
+          { pattern: "qui ___ ly", missing: "ck", full: "quickly" },
+          { pattern: "ele ___ ant", missing: "ph", full: "elephant" }
+        ],
+        q2: [
+          { q: "My grandmother _______ kind.", opts: ["is", "am", "are"], ans: 0 },
+          { q: "The cat is _______ the box and the table.", opts: ["in", "on", "between"], ans: 2 },
+          { q: "He has a cat. _______ cat is cute.", opts: ["Her", "His", "My"], ans: 1 },
+          { q: "She is a _______. She travels around the world.", opts: ["teacher", "baker", "pilot"], ans: 2 },
+          { q: "For lunch, they _______ sandwiches and chips.", opts: ["ate", "drank", "played"], ans: 0 },
+          { q: "I bought a _______ for my mom's birthday.", opts: ["bridge", "team", "gift"], ans: 2 }
+        ],
+        q3: {
+          bank: ["doctor", "teacher", "want"],
+          text: "Esraa: Hello, Soha. What do you want to be? Soha: I [1] to be a doctor. Esraa: Why do you want to be a [2]? Soha: Because I want to help patients.",
+          answers: ["want", "doctor"]
+        },
+        q4: [
+          { letters: "t c u s k", word: "stuck", icon: "🚗" },
+          { letters: "d i r t e", word: "tired", icon: "😫" },
+          { letters: "n l a e c", word: "clean", icon: "🧹" }
+        ],
+        q5: {
+          passage: "Ziad is trying to get better at football. He is training every day. He is kicking the ball and splashing in the mud. Now, he is playing a match with his friends. He is scoring a goal and is feeling very happy.",
+          mcqs: [
+            { q: "Ziad is playing a match with his _______.", opts: ["cousins", "friends", "family"], ans: 1 },
+            { q: "The underlined word \"happy\" is the opposite of _______.", opts: ["excited", "proud", "sad"], ans: 2 }
+          ],
+          open: [
+            { q: "What is Ziad trying to get better at?", keywords: ["football"], model: "He is trying to get better at football." },
+            { q: "What is the text about?", keywords: ["football"], model: "Ziad's football training and match." }
+          ]
+        },
+        q6: [
+          { words: ["are", "doing", "What", "you"], end: "?", answers: ["What are you doing?"] },
+          { words: ["takes", "school", "to", "My father", "me"], end: ".", answers: ["My father takes me to school."] }
+        ],
+        q7: [
+          { raw: "we went on a trip to the zoo", ans: "We went on a trip to the zoo." },
+          { raw: "what time do you wake up", ans: "What time do you wake up?" }
+        ],
+        q8: {
+          title: "Your daily routine",
+          words: ["breakfast", "brush", "bed"],
+          model: "I wake up early and brush my teeth. I eat my breakfast with my family. At night, I make my bed and go to sleep."
+        }
+      },
+
+      // SAMPLE TEST 8
+      {
+        id: 8,
+        title: "Sample Test 8",
+        category: "general",
+        q1: [
+          { pattern: "e ___ amine", missing: "x", full: "examine" },
+          { pattern: "___ eel", missing: "wh", full: "wheel" },
+          { pattern: "gra ___", missing: "ss", full: "grass" },
+          { pattern: "al ___ abet", missing: "ph", full: "alphabet" }
+        ],
+        q2: [
+          { q: "I _______ grandmother yesterday.", opts: ["visit", "visits", "visited"], ans: 2 },
+          { q: "My sister _______ a delicious cake last week.", opts: ["made", "make", "makes"], ans: 0 },
+          { q: "I usually _______ to school by bus.", opts: ["go", "goes", "going"], ans: 0 },
+          { q: "My _______ helps me learn new things at school.", opts: ["doctor", "pilot", "teacher"], ans: 2 },
+          { q: "My favorite _______ is the 6th of October.", opts: ["job", "celebration", "food"], ans: 1 },
+          { q: "We go to the _______ to travel to another city by train.", opts: ["train station", "zoo", "park"], ans: 0 }
+        ],
+        q3: {
+          bank: ["happy", "drew", "smiled"],
+          text: "Sondos went to the park because she was bored. She [1] a picture with her pencil. She was very [2] and excited.",
+          answers: ["drew", "happy"]
+        },
+        q4: [
+          { letters: "n e k e", word: "knee", icon: "🦵" },
+          { letters: "o g d", word: "dog", icon: "🐕" },
+          { letters: "f i t g", word: "gift", icon: "🎁" }
+        ],
+        q5: {
+          passage: "I am Mazen. I have a goal to be a doctor. I want to help patients. I want to wear a white coat one day. I will study hard at school to reach my goal.",
+          mcqs: [
+            { q: "The text is about \"_______\".", opts: ["Mazen's goal", "Mazen's school", "Mazen's house"], ans: 0 },
+            { q: "Mazen has a goal to be a _______.", opts: ["doctor", "pilot", "baker"], ans: 0 }
+          ],
+          open: [
+            { q: "Who does Mazen want to help?", keywords: ["patients"], model: "He wants to help patients." },
+            { q: "What will Mazen do to reach his goal?", keywords: ["study"], model: "He will study hard at school." }
+          ]
+        },
+        q6: [
+          { words: ["your", "What", "name", "is"], end: "?", answers: ["What is your name?"] },
+          { words: ["are", "brave", "The Egyptian", "very", "soldiers"], end: ".", answers: ["The Egyptian soldiers are very brave."] }
+        ],
+        q7: [
+          { raw: "i have blue eyes", ans: "I have blue eyes." },
+          { raw: "where was he playing", ans: "Where was he playing?" }
+        ],
+        q8: {
+          title: "Your feelings",
+          words: ["feel", "happy", "excited"],
+          model: "Today is my birthday and I feel very happy. I am excited to play with my friends. We have a great time together."
+        }
+      },
+
+      // SAMPLE TEST 9
+      {
+        id: 9,
+        title: "Sample Test 9",
+        category: "general",
+        q1: [
+          { pattern: "e ___ ample", missing: "x", full: "example" },
+          { pattern: "so ___", missing: "ck", full: "sock" },
+          { pattern: "bu ___", missing: "zz", full: "buzz" },
+          { pattern: "sta ___", missing: "ff", full: "staff" }
+        ],
+        q2: [
+          { q: "Where did you _______ yesterday?", opts: ["go", "goes", "went"], ans: 0 },
+          { q: "Don't _______ in class.", opts: ["ran", "runs", "run"], ans: 2 },
+          { q: "She has a new dress. _______ dress is beautiful.", opts: ["Her", "His", "Your"], ans: 0 },
+          { q: "My father is the tallest member in my _______.", opts: ["pets", "family", "clothes"], ans: 1 },
+          { q: "My brother helps me _______ homework.", opts: ["do", "grow", "play"], ans: 0 },
+          { q: "The room is dark because the _______ is closed.", opts: ["clock", "curtain", "fan"], ans: 1 }
+        ],
+        q3: {
+          bank: ["proud", "garden", "birds"],
+          text: "I am Reham. I like to play in the [1]. There are many flowers and trees. I see butterflies and [2]. The garden is a beautiful place.",
+          answers: ["garden", "birds"]
+        },
+        q4: [
+          { letters: "g w i s n", word: "swing", icon: "🛝" },
+          { letters: "t o e n d a", word: "donate", icon: "📦" },
+          { letters: "o y t", word: "toy", icon: "🧸" }
+        ],
+        q5: {
+          passage: "I am Mohamed. Yesterday, I went to the zoo with my family. We saw many animals. I liked the lions and the monkeys. The elephants were very big. We took many pictures and ate ice cream. It was a happy day.",
+          mcqs: [
+            { q: "The text is about \"_______\".", opts: ["A visit to the zoo", "Healthy habits", "Daily routine"], ans: 0 },
+            { q: "The underlined word \"big\" is the opposite of _______.", opts: ["huge", "tall", "small"], ans: 2 }
+          ],
+          open: [
+            { q: "Where did Mohamed go yesterday?", keywords: ["zoo"], model: "He went to the zoo with his family." },
+            { q: "What animals did Mohamed like?", keywords: ["lions"], model: "He liked the lions and the monkeys." }
+          ]
+        },
+        q6: [
+          { words: ["do", "at school", "Who", "help", "you"], end: "?", answers: ["Who do you help at school?"] },
+          { words: ["in", "saw", "trouble", "They", "a cat"], end: ".", answers: ["They saw a cat in trouble."] }
+        ],
+        q7: [
+          { raw: "what did you see", ans: "What did you see?" },
+          { raw: "my mom went shopping at the supermarket", ans: "My mom went shopping at the supermarket." }
+        ],
+        q8: {
+          title: "How your family helps you",
+          words: ["help", "grow", "father"],
+          model: "I love my family because they help me grow. My father takes me to school every day. My mother cooks healthy food for us."
+        }
+      },
+
+      // SAMPLE TEST 10
+      {
+        id: 10,
+        title: "Sample Test 10",
+        category: "general",
+        q1: [
+          { pattern: "be ___", missing: "ll", full: "bell" },
+          { pattern: "ne ___", missing: "ck", full: "neck" },
+          { pattern: "___ at", missing: "c", full: "cat" },
+          { pattern: "___ um", missing: "g", full: "gum" }
+        ],
+        q2: [
+          { q: "How _______ are you? - I am 8 years old.", opts: ["old", "name", "job"], ans: 0 },
+          { q: "My father is a teacher. He works at a _______.", opts: ["hotel", "school", "hospital"], ans: 1 },
+          { q: "He looks _______ after watching a sad movie.", opts: ["excited", "shy", "sad"], ans: 2 },
+          { q: "Did you _______ going to the amusement park?", opts: ["like", "likes", "liked"], ans: 0 },
+          { q: "The boys _______ celebrating.", opts: ["is", "are", "am"], ans: 1 },
+          { q: "She _______ curly hair.", opts: ["have", "has", "are"], ans: 1 }
+        ],
+        q3: {
+          bank: ["photos", "gift", "remind"],
+          text: "I am Omar. Today is Mother's Day. I give my mother a [1]. My mother is very happy. We have cake and take many [2]. Mother's Day is a special day for all mothers.",
+          answers: ["gift", "photos"]
+        },
+        q4: [
+          { letters: "u y n s n", word: "sunny", icon: "☀️" },
+          { letters: "r t i w e", word: "write", icon: "✍️" },
+          { letters: "y a l i m f", word: "family", icon: "👨‍👩‍👧‍👦" }
+        ],
+        q5: {
+          passage: "I am Maged. I always follow the classroom rules. I listen to my teacher and raise my hand to speak. I keep my desk clean and I help my friends. I don't run or shout in class. Good students always follow the rules.",
+          mcqs: [
+            { q: "The main idea of the text is about \"_______\".", opts: ["Classroom rules", "A trip", "Family"], ans: 0 },
+            { q: "Maged keeps his _______ clean.", opts: ["room", "desk", "bag"], ans: 1 }
+          ],
+          open: [
+            { q: "What does Maged do before speaking?", keywords: ["hand"], model: "He raises his hand." },
+            { q: "Who does Maged help?", keywords: ["friends"], model: "He helps his friends." }
+          ]
+        },
+        q6: [
+          { words: ["loved", "camels", "Laila", "the"], end: ".", answers: ["Laila loved the camels."] },
+          { words: ["saved", "cat", "They", "the"], end: ".", answers: ["They saved the cat."] }
+        ],
+        q7: [
+          { raw: "the boys cheer for Omar in his football match", ans: "The boys cheer for Omar in his football match." },
+          { raw: "what is your plan for the future", ans: "What is your plan for the future?" }
+        ],
+        q8: {
+          title: "Describing your friend",
+          words: ["helpful", "hair", "eyes"],
+          model: "My friend Ali is very helpful and kind. He has short curly hair and brown eyes. We play together at school."
+        }
+      },
+
+      // SAMPLE TEST 11
+      {
+        id: 11,
+        title: "Sample Test 11",
+        category: "general",
+        q1: [
+          { pattern: "___ at", missing: "wh", full: "what" },
+          { pattern: "e ___ ist", missing: "x", full: "exist" },
+          { pattern: "cla ___", missing: "ss", full: "class" },
+          { pattern: "bi ___", missing: "g", full: "big" }
+        ],
+        q2: [
+          { q: "Ali is _______. He can reach the top shelf.", opts: ["funny", "tall", "short"], ans: 1 },
+          { q: "I went to the _______ with my family because I like watching animals.", opts: ["supermarket", "zoo", "library"], ans: 1 },
+          { q: "Don't _______ in the classroom.", opts: ["learn", "shout", "answer"], ans: 1 },
+          { q: "Hany is _______ the ball.", opts: ["kicks", "kicking", "kick"], ans: 1 },
+          { q: "I saw a big cat _______ the chair.", opts: ["in", "between", "under"], ans: 2 },
+          { q: "_______ father helps me do my homework.", opts: ["He", "My", "I"], ans: 1 }
+        ],
+        q3: {
+          bank: ["patients", "delicious", "teacher"],
+          text: "Everyone in my family has a different job. My mother is a [1]. She works at school. My father is a doctor. He helps [2]. My parents work hard to help others.",
+          answers: ["teacher", "patients"]
+        },
+        q4: [
+          { letters: "i p o l t", word: "pilot", icon: "👨‍✈️" },
+          { letters: "a i l b r y r", word: "library", icon: "📚" },
+          { letters: "e t k t i c", word: "ticket", icon: "🎟️" }
+        ],
+        q5: {
+          passage: "Yara is a friendly girl. She is in primary three. Every day, Yara wakes up at 6 a.m. She brushes her teeth before she has her breakfast. Yara's dad takes her to school. After school, Yara goes home. She does her homework at 5 o'clock. In the evening, Yara watches TV with her family.",
+          mcqs: [
+            { q: "The underlined word \"friendly\" means _______.", opts: ["nervous", "kind", "funny"], ans: 1 },
+            { q: "Yara's _______ takes her to school.", opts: ["dad", "grandpa", "mom"], ans: 0 }
+          ],
+          open: [
+            { q: "When does Yara wake up?", keywords: ["6"], model: "She wakes up at 6 a.m." },
+            { q: "What does Yara do in the evening?", keywords: ["tv"], model: "She watches TV with her family." }
+          ]
+        },
+        q6: [
+          { words: ["am", "clean", "the", "I", "park", "helping"], end: ".", answers: ["I am helping clean the park."] },
+          { words: ["nervous", "Omar", "was", "match", "before", "the"], end: ".", answers: ["Omar was nervous before the match."] }
+        ],
+        q7: [
+          { raw: "last monday, students went on a trip to the zoo.", ans: "Last Monday, students went on a trip to the zoo." },
+          { raw: "what are you doing", ans: "What are you doing?" }
+        ],
+        q8: {
+          title: "Helping your neighborhood",
+          words: ["teamwork", "trees", "donate"],
+          model: "We work together to help our neighborhood. We plant trees and donate clothes to children. Teamwork makes our community better."
+        }
+      },
+
+      // SAMPLE TEST 12
+      {
+        id: 12,
+        title: "Sample Test 12",
+        category: "general",
+        q1: [
+          { pattern: "___ at", missing: "wh", full: "what" },
+          { pattern: "e ___ ample", missing: "x", full: "example" },
+          { pattern: "o ___", missing: "ff", full: "off" },
+          { pattern: "___ ry", missing: "c", full: "cry" }
+        ],
+        q2: [
+          { q: "Every morning, I _______ my hair before going to school.", opts: ["write", "read", "brush"], ans: 2 },
+          { q: "Nader bought a new car. _______ car is blue.", opts: ["His", "Her", "Your"], ans: 0 },
+          { q: "There is a table in front _______ the chair.", opts: ["to", "off", "of"], ans: 2 },
+          { q: "He sometimes _______ TV in the evening.", opts: ["watching", "watches", "watch"], ans: 1 },
+          { q: "The _______ is full of old things from the past.", opts: ["supermarket", "museum", "beach"], ans: 1 },
+          { q: "My favorite animal is the _______.", opts: ["monkey", "pencil", "bus"], ans: 0 }
+        ],
+        q3: {
+          bank: ["played", "cheered", "match"],
+          text: "I am Fady. Yesterday, I went to a football [1]. My favorite team played very well. I [2] for my team. It was an exciting and happy day.",
+          answers: ["match", "cheered"]
+        },
+        q4: [
+          { letters: "c l o o h s", word: "school", icon: "🏫" },
+          { letters: "u n a t", word: "aunt", icon: "👩" },
+          { letters: "e u u s m m", word: "museum", icon: "🏛️" }
+        ],
+        q5: {
+          passage: "I am Adam. I have a new friend. His name is Ahmed. He is funny. He makes me laugh. Ahmed has short hair and green eyes. He likes to play football and draw pictures. I like to spend time with my friend because he is very kind.",
+          mcqs: [
+            { q: "Ahmed is _______.", opts: ["funny", "fat", "short"], ans: 0 },
+            { q: "The underlined word \"short\" is the opposite of _______.", opts: ["long", "happy", "tired"], ans: 0 }
+          ],
+          open: [
+            { q: "Why does Adam like to spend time with his friend?", keywords: ["kind"], model: "Because he is very kind." },
+            { q: "What does Ahmed like to do?", keywords: ["football"], model: "He likes to play football and draw pictures." }
+          ]
+        },
+        q6: [
+          { words: ["is", "goal", "She", "a", "scoring"], end: ".", answers: ["She is scoring a goal."] },
+          { words: ["go", "bathroom", "May", "the", "to", "I"], end: "?", answers: ["May I go to the bathroom?"] }
+        ],
+        q7: [
+          { raw: "where were you last week", ans: "Where were you last week?" },
+          { raw: "they are happy to help", ans: "They are happy to help." }
+        ],
+        q8: {
+          title: "Your favorite place",
+          words: ["library", "read", "books"],
+          model: "My favorite place is the library. I go there with my friends. We read fun books and learn new things."
+        }
+      },
+
+      // SAMPLE TEST 13
+      {
+        id: 13,
+        title: "Sample Test 13",
+        category: "general",
+        q1: [
+          { pattern: "___ eet", missing: "str", full: "street" },
+          { pattern: "pu ___", missing: "ll", full: "pull" },
+          { pattern: "___ ity", missing: "c", full: "city" },
+          { pattern: "___ ite", missing: "wh", full: "white" }
+        ],
+        q2: [
+          { q: "I like _______ stories.", opts: ["washing", "brushing", "reading"], ans: 2 },
+          { q: "Eid Al-Fitr is one of my favorite _______.", opts: ["celebrations", "jobs", "toys"], ans: 0 },
+          { q: "Every Friday, I go shopping with my mom at the _______.", opts: ["museum", "supermarket", "library"], ans: 1 },
+          { q: "My sister _______ straight hair.", opts: ["having", "has", "have"], ans: 1 },
+          { q: "My mom _______ us a delicious cake last night.", opts: ["bake", "baking", "baked"], ans: 2 },
+          { q: "There is a ball _______ the table.", opts: ["between", "under", "next"], ans: 1 }
+        ],
+        q3: {
+          bank: ["teamwork", "plant", "park"],
+          text: "Sara: Hello, Rana. What are you doing? Rana: I am helping clean the [1]. Sara: Can I help, too? Rana: Yes. You can [2] flowers. Sara: That's great! Let's work together.",
+          answers: ["park", "plant"]
+        },
+        q4: [
+          { letters: "d b g r i e", word: "bridge", icon: "🌉" },
+          { letters: "d s r c a e", word: "scared", icon: "😨" },
+          { letters: "i p t l o", word: "pilot", icon: "👨‍✈️" }
+        ],
+        q5: {
+          passage: "Hoda and her cousins went on a trip to the zoo last Friday. They went by bus. At the zoo, they saw different animals; lions, monkeys, and elephants. The ticket was 20 pounds. Hoda and her cousins had lunch together. They ate sandwiches and chips. They drank juice and water. They had a good day!",
+          mcqs: [
+            { q: "Hoda and her cousins went on a trip last _______.", opts: ["Saturday", "Monday", "Friday"], ans: 2 },
+            { q: "The underlined word \"good\" is the opposite of _______.", opts: ["easy", "angry", "bad"], ans: 2 }
+          ],
+          open: [
+            { q: "How did Hoda and her cousins go to the zoo?", keywords: ["bus"], model: "They went by bus." },
+            { q: "What animals did they see at the zoo?", keywords: ["lions"], model: "They saw lions, monkeys, and elephants." }
+          ]
+        },
+        q6: [
+          { words: ["was", "his", "Samy", "room", "playing", "in"], end: ".", answers: ["Samy was playing in his room."] },
+          { words: ["breakfast", "do", "for", "What", "eat", "you"], end: "?", answers: ["What do you eat for breakfast?"] }
+        ],
+        q7: [
+          { raw: "they run every day at the school field", ans: "They run every day at the school field." },
+          { raw: "what did Basel do yesterday", ans: "What did Basel do yesterday?" }
+        ],
+        q8: {
+          title: "Your holiday",
+          words: ["fun", "travel", "picture"],
+          model: "Last holiday, I traveled to Alexandria with my family. We visited the library and took many pictures. It was a very fun holiday."
+        }
+      },
+
+      // SAMPLE TEST 14
+      {
+        id: 14,
+        title: "Sample Test 14",
+        category: "general",
+        q1: [
+          { pattern: "gra ___", missing: "ph", full: "graph" },
+          { pattern: "te ___", missing: "ll", full: "tell" },
+          { pattern: "___ ame", missing: "c", full: "came" },
+          { pattern: "do ___", missing: "g", full: "dog" }
+        ],
+        q2: [
+          { q: "She practiced very hard, _______ she got better.", opts: ["than", "so", "but"], ans: 1 },
+          { q: "The teacher is in _______ of the board.", opts: ["between", "next", "front"], ans: 2 },
+          { q: "We must _______ our hands before eating.", opts: ["wash", "paint", "read"], ans: 0 },
+          { q: "He is _______ a match with his friends.", opts: ["play", "plays", "playing"], ans: 2 },
+          { q: "Amr is a good _______. He can swim very fast.", opts: ["runner", "swimmer", "singer"], ans: 1 },
+          { q: "The new student in our class is _______ and kind.", opts: ["friendly", "angry", "noisy"], ans: 0 }
+        ],
+        q3: {
+          bank: ["train", "park", "supermarket"],
+          text: "There are many places in my town. I go to the [1] to play with my friends. I go to the library to read books. I go to the [2] to buy food. I love my town very much.",
+          answers: ["park", "supermarket"]
+        },
+        q4: [
+          { letters: "s u h e o", word: "house", icon: "🏠" },
+          { letters: "o a g l", word: "goal", icon: "🥅" },
+          { letters: "e h r e c", word: "cheer", icon: "🎉" }
+        ],
+        q5: {
+          passage: "My name is Nehal. There are four people in my family. My father is a doctor. He helps patients. My mother is a teacher. She teaches children at school. My brother is a baker. He bakes delicious bread and cake. I love my family very much.",
+          mcqs: [
+            { q: "Nehal's mother works in a _______.", opts: ["school", "hospital", "zoo"], ans: 0 },
+            { q: "This text is about Nehal's _______.", opts: ["friends", "school", "family"], ans: 2 }
+          ],
+          open: [
+            { q: "What is Nehal's father's job?", keywords: ["doctor"], model: "He is a doctor." },
+            { q: "How many people are there in Nehal's family?", keywords: ["four"], model: "There are four people in her family." }
+          ]
+        },
+        q6: [
+          { words: ["do", "you", "What", "want", "be", "to"], end: "?", answers: ["What do you want to be?"] },
+          { words: ["a", "police", "My", "officer", "is", "uncle"], end: ".", answers: ["My uncle is a police officer."] }
+        ],
+        q7: [
+          { raw: "who do you help at school", ans: "Who do you help at school?" },
+          { raw: "they saw a cat in trouble", ans: "They saw a cat in trouble." }
+        ],
+        q8: {
+          title: "Egypt's landmarks",
+          words: ["Cairo Tower", "explore", "Alexandria Library"],
+          model: "Egypt has many great landmarks to explore. We can visit the Cairo Tower and see the whole city. We can also read books at the Alexandria Library."
+        }
+      },
+
+      // SAMPLE TEST 15
+      {
+        id: 15,
+        title: "Sample Test 15",
+        category: "general",
+        q1: [
+          { pattern: "i ___ e", missing: "c", full: "ice" },
+          { pattern: "le ___", missing: "ss", full: "less" },
+          { pattern: "stu ___", missing: "ck", full: "stuck" },
+          { pattern: "___ one", missing: "ph", full: "phone" }
+        ],
+        q2: [
+          { q: "We felt _______ after we won the match.", opts: ["scared", "proud", "angry"], ans: 1 },
+          { q: "I live in a big _______ with my family.", opts: ["house", "library", "museum"], ans: 0 },
+          { q: "I learned that practice brings _______.", opts: ["success", "mistakes", "problems"], ans: 0 },
+          { q: "There is a pencil _______ the book.", opts: ["on", "next", "in front"], ans: 0 },
+          { q: "Last Friday, our grandma _______ us delicious breakfast.", opts: ["preparing", "prepared", "prepare"], ans: 1 },
+          { q: "They are _______ to music.", opts: ["listening", "listen", "listens"], ans: 0 }
+        ],
+        q3: {
+          bank: ["laugh", "curly", "eyes"],
+          text: "Tamer is my friend. He is tall. He has short hair and brown [1]. Tamer is funny. He always makes me [2].",
+          answers: ["eyes", "laugh"]
+        },
+        q4: [
+          { letters: "t r w i e", word: "write", icon: "✍️" },
+          { letters: "e k a b r", word: "baker", icon: "👨‍🍳" },
+          { letters: "t e n d s u t", word: "student", icon: "🎒" }
+        ],
+        q5: {
+          passage: "I have a big family. Youssef is my older brother. He likes sports. His favorite sport is football. Last month was Youssef's first football match. He was nervous before the match. When the match started, Youssef was worried about making mistakes. But after he scored a goal, Youssef felt proud of himself.",
+          mcqs: [
+            { q: "_______ is Youssef's favorite sport.", opts: ["Tennis", "Football", "Swimming"], ans: 1 },
+            { q: "Youssef was _______ when the match started.", opts: ["excited", "happy", "worried"], ans: 2 }
+          ],
+          open: [
+            { q: "What is the main idea of the text?", keywords: ["football"], model: "Youssef's first football match." },
+            { q: "How did Youssef feel after scoring a goal?", keywords: ["proud"], model: "He felt proud of himself." }
+          ]
+        },
+        q6: [
+          { words: ["plant", "near", "They", "trees", "the school"], end: ".", answers: ["They plant trees near the school."] },
+          { words: ["do", "Where", "buy", "you", "food"], end: "?", answers: ["Where do you buy food?"] }
+        ],
+        q7: [
+          { raw: "What did laila see at the Pyramids", ans: "What did Laila see at the Pyramids?" },
+          { raw: "my brother plays with me", ans: "My brother plays with me." }
+        ],
+        q8: {
+          title: "Your visit to the zoo",
+          words: ["family", "picture", "animals"],
+          model: "Last week, I went to the zoo with my family. We saw many animals like lions and monkeys. We took many pictures and had fun."
+        }
+      },
+
+      // SAMPLE TEST 16
+      {
+        id: 16,
+        title: "Sample Test 16",
+        category: "general",
+        q1: [
+          { pattern: "___ y", missing: "wh", full: "why" },
+          { pattern: "fu ___", missing: "zz", full: "fuzz" },
+          { pattern: "___ arry", missing: "c", full: "carry" },
+          { pattern: "___ it", missing: "ex", full: "exit" }
+        ],
+        q2: [
+          { q: "I want to be _______ teacher.", opts: ["a", "an", "in"], ans: 0 },
+          { q: "The doctor works in a _______ and helps patients.", opts: ["tower", "museum", "hospital"], ans: 2 },
+          { q: "The girl is very _______ to talk to new people.", opts: ["shy", "tall", "lazy"], ans: 0 },
+          { q: "My mother cooks food in the _______.", opts: ["bathroom", "kitchen", "library"], ans: 1 },
+          { q: "You must brush _______ teeth twice a day.", opts: ["my", "your", "her"], ans: 1 },
+          { q: "What do you _______ after school?", opts: ["did", "doing", "do"], ans: 2 }
+        ],
+        q3: {
+          bank: ["photos", "sunny", "house"],
+          text: "I am Youssef. Last Friday, I went to the beach with my family. The weather was [1]. We swam in the sea. My father took many [2]. It was a day to remember.",
+          answers: ["sunny", "photos"]
+        },
+        q4: [
+          { letters: "h r a s e", word: "share", icon: "🤲" },
+          { letters: "n r g a y", word: "angry", icon: "😠" },
+          { letters: "e a l m c", word: "camel", icon: "🐪" }
+        ],
+        q5: {
+          passage: "I am Yasmeen. I help my family at home. We all work together to keep our house clean. I wash the dishes. My brother cleans the floor. My mother cooks delicious food. Teamwork makes our chores easy and fun.",
+          mcqs: [
+            { q: "Yasmeen washes the _______.", opts: ["clothes", "dishes", "tables"], ans: 1 },
+            { q: "The underlined word \"easy\" means _______.", opts: ["simple", "clean", "helpful"], ans: 0 }
+          ],
+          open: [
+            { q: "Who cleans the floor?", keywords: ["brother"], model: "Her brother cleans the floor." },
+            { q: "What makes chores easy and fun?", keywords: ["teamwork"], model: "Teamwork makes chores easy and fun." }
+          ]
+        },
+        q6: [
+          { words: ["put", "the table", "on", "He", "car", "the toy"], end: ".", answers: ["He put the toy car on the table."] },
+          { words: ["feel", "I", "happy"], end: ".", answers: ["I feel happy."] }
+        ],
+        q7: [
+          { raw: "i am from Egypt", ans: "I am from Egypt." },
+          { raw: "how old are you", ans: "How old are you?" }
+        ],
+        q8: {
+          title: "Helping others succeed",
+          words: ["practice", "runner", "cheers"],
+          model: "My brother is a fast runner. I help him practice every day in the park. Everyone cheers for him in the race."
+        }
+      },
+
+      // SAMPLE TEST 17
+      {
+        id: 17,
+        title: "Sample Test 17",
+        category: "general",
+        q1: [
+          { pattern: "mi ___", missing: "ss", full: "miss" },
+          { pattern: "lo ___", missing: "ck", full: "lock" },
+          { pattern: "li ___ ed", missing: "ck", full: "licked" },
+          { pattern: "___ ent", missing: "c", full: "cent" }
+        ],
+        q2: [
+          { q: "We celebrated our success with big _______.", opts: ["mistakes", "cheers", "cries"], ans: 1 },
+          { q: "Nora felt _______ when she fell in front of everyone.", opts: ["shy", "excited", "happy"], ans: 0 },
+          { q: "Supermarkets, parks, _______ and museums are important places around us.", opts: ["curtains", "books", "libraries"], ans: 2 },
+          { q: "The boy _______ in the garden.", opts: ["running", "are running", "runs"], ans: 2 },
+          { q: "Hala puts her book _______ the shelf.", opts: ["between", "front", "on"], ans: 2 },
+          { q: "Last week, I _______ to Alexandria.", opts: ["traveling", "traveled", "travels"], ans: 1 }
+        ],
+        q3: {
+          bank: ["score", "street", "donate"],
+          text: "We should work together to help our community. We can clean the [1]. We can [2] clothes and toys for children. Teamwork makes our community better.",
+          answers: ["street", "donate"]
+        },
+        q4: [
+          { letters: "h o b t r e r", word: "brother", icon: "👦" },
+          { letters: "r y c l u", word: "curly", icon: "🦱" },
+          { letters: "e h e t a c r", word: "teacher", icon: "👩‍🏫" }
+        ],
+        q5: {
+          passage: "Noura, Laila, and Karim are in primary three. Everyone of them has a goal. Noura wants to be a doctor because she likes helping people. Laila tries hard to be a great swimmer. Karim likes sports. He wants to be a football player, so he trains in the sports club every day.",
+          mcqs: [
+            { q: "Laila tries hard to be a great _______.", opts: ["doctor", "swimmer", "teacher"], ans: 1 },
+            { q: "Karim trains in the _______ every day.", opts: ["school field", "school library", "sports club"], ans: 2 }
+          ],
+          open: [
+            { q: "Why does Noura want to be a doctor?", keywords: ["helping"], model: "Because she likes helping people." },
+            { q: "What is the main idea of the text?", keywords: ["goal"], model: "Goals of Noura, Laila, and Karim." }
+          ]
+        },
+        q6: [
+          { words: ["should", "bed", "You", "your", "tidy up"], end: ".", answers: ["You should tidy up your bed."] },
+          { words: ["played", "at", "Who", "school", "football"], end: "?", answers: ["Who played football at school?"] }
+        ],
+        q7: [
+          { raw: "i love to play with my cousins", ans: "I love to play with my cousins." },
+          { raw: "what do you do in the garden", ans: "What do you do in the garden?" }
+        ],
+        q8: {
+          title: "Your favorite celebration",
+          words: ["play", "garden", "salted fish"],
+          model: "My favorite celebration is Sham El-Nessim. We go to the garden and play together. We eat salted fish with our family."
+        }
+      },
+
+      // SAMPLE TEST 18
+      {
+        id: 18,
+        title: "Sample Test 18",
+        category: "general",
+        q1: [
+          { pattern: "pa ___", missing: "ck", full: "pack" },
+          { pattern: "___ ash", missing: "spl", full: "splash" },
+          { pattern: "___ oat", missing: "c", full: "coat" },
+          { pattern: "tru ___", missing: "ck", full: "truck" }
+        ],
+        q2: [
+          { q: "The _______ listen carefully to their teacher.", opts: ["doctors", "drivers", "students"], ans: 2 },
+          { q: "He felt _______ because he couldn't find his bag.", opts: ["happy", "worried", "friendly"], ans: 1 },
+          { q: "She _______ hard for her exams.", opts: ["study", "studies", "studying"], ans: 1 },
+          { q: "When class starts, we _______.", opts: ["sit down", "play", "shout"], ans: 0 },
+          { q: "I take _______ bag to school every day.", opts: ["my", "his", "her"], ans: 0 },
+          { q: "The ball is _______ the chair.", opts: ["between", "under", "front"], ans: 1 }
+        ],
+        q3: {
+          bank: ["homework", "time", "brush"],
+          text: "Nahla: Hello, Nermeen. What [1] do you wake up? Nermeen: Hello, Nahla. I wake up at 6:30 a.m. Nahla: What do you do after school? Nermeen: I do my [2] and go to sleep.",
+          answers: ["time", "homework"]
+        },
+        q4: [
+          { letters: "a c t m h", word: "match", icon: "⚽" },
+          { letters: "o c r e s", word: "score", icon: "🥅" },
+          { letters: "i k b e", word: "bike", icon: "🚲" }
+        ],
+        q5: {
+          passage: "One day, Tarek was playing in his room when his toy car rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he checked between the two chairs. Tarek found the car but it was stuck. His sister came to help. She used a stick to pull it out from under the couch. Tarek was so happy! He put the toy car on the table and smiled.",
+          mcqs: [
+            { q: "Tarek was playing in his _______.", opts: ["room", "kitchen", "bathroom"], ans: 0 },
+            { q: "Tarek's sister used a _______ to pull the toy car out.", opts: ["paper", "stick", "pen"], ans: 1 }
+          ],
+          open: [
+            { q: "What was Tarek playing with?", keywords: ["car"], model: "He was playing with his toy car." },
+            { q: "Why couldn't Tarek get the car out?", keywords: ["stuck"], model: "Because it was stuck under the couch." }
+          ]
+        },
+        q6: [
+          { words: ["trees", "school", "the", "He", "near", "plants"], end: ".", answers: ["He plants trees near the school."] },
+          { words: ["traveled", "They", "Alexandria", "to"], end: ".", answers: ["They traveled to Alexandria."] }
+        ],
+        q7: [
+          { raw: "how are you", ans: "How are you?" },
+          { raw: "i am tall and funny", ans: "I am tall and funny." }
+        ],
+        q8: {
+          title: "School project",
+          words: ["start", "ideas", "finish"],
+          model: "We started a school project together. We shared many good ideas. Finally, we finished our project and felt proud."
+        }
+      },
+
+      // SAMPLE TEST 19
+      {
+        id: 19,
+        title: "Sample Test 19",
+        category: "general",
+        q1: [
+          { pattern: "ni ___ e", missing: "c", full: "nice" },
+          { pattern: "we ___", missing: "ll", full: "well" },
+          { pattern: "ba ___", missing: "ck", full: "back" },
+          { pattern: "___ um", missing: "g", full: "gum" }
+        ],
+        q2: [
+          { q: "Mai was _______ of the dog at first.", opts: ["scared", "shy", "tired"], ans: 0 },
+          { q: "Omar and Ziad _______ a bridge across the stream.", opts: ["are building", "building", "builds"], ans: 0 },
+          { q: "Look! The cat _______ on the chair.", opts: ["jumps", "jump", "is jumping"], ans: 2 },
+          { q: "A _______ flies the airplane.", opts: ["pilot", "doctor", "teacher"], ans: 0 },
+          { q: "The girl is playing with _______ doll.", opts: ["her", "he", "she"], ans: 0 },
+          { q: "He was so happy to _______ a goal for his team.", opts: ["wash", "score", "draw"], ans: 1 }
+        ],
+        q3: {
+          bank: ["fish", "soldiers", "students"],
+          text: "My favorite celebration is 6th of October. It reminds us how brave the Egyptian [1] are. I also love Sham El-Nessim. We go to the garden to play and eat salted [2].",
+          answers: ["soldiers", "fish"]
+        },
+        q4: [
+          { letters: "e l o h l", word: "hello", icon: "👋" },
+          { letters: "o k o c", word: "cook", icon: "👨‍🍳" },
+          { letters: "t h r o s", word: "short", icon: "📏" }
+        ],
+        q5: {
+          passage: "I am Hossam. Last Sunday, I visited the Pyramids of Giza with my friends. They are very big. I saw camels and many tourists there. The weather was sunny. It was a fun day.",
+          mcqs: [
+            { q: "The text is about \"A visit to the _______\".", opts: ["Pyramids", "schools", "friends"], ans: 0 },
+            { q: "The weather was _______.", opts: ["sunny", "cold", "foggy"], ans: 0 }
+          ],
+          open: [
+            { q: "When did Hossam visit the Pyramids?", keywords: ["sunday"], model: "He visited the Pyramids last Sunday." },
+            { q: "What did Hossam see at the Pyramids?", keywords: ["camels"], model: "He saw camels and many tourists." }
+          ]
+        },
+        q6: [
+          { words: ["is", "The clown", "funny"], end: ".", answers: ["The clown is funny."] },
+          { words: ["T-shirt", "blue", "His", "is"], end: ".", answers: ["His T-shirt is blue."] }
+        ],
+        q7: [
+          { raw: "the supermarket is near my house", ans: "The supermarket is near my house." },
+          { raw: "where do you read books", ans: "Where do you read books?" }
+        ],
+        q8: {
+          title: "A place you visit",
+          words: ["library", "books", "read"],
+          model: "I like visiting the library near my house. There are many interesting books there. I read stories with my friends."
+        }
+      },
+
+      // SAMPLE TEST 20
+      {
+        id: 20,
+        title: "Sample Test 20",
+        category: "general",
+        q1: [
+          { pattern: "___ ing", missing: "str", full: "string" },
+          { pattern: "___ up", missing: "c", full: "cup" },
+          { pattern: "pen ___ il", missing: "c", full: "pencil" },
+          { pattern: "al ___ abet", missing: "ph", full: "alphabet" }
+        ],
+        q2: [
+          { q: "The _______ helped his team win the football match.", opts: ["baker", "coach", "pilot"], ans: 1 },
+          { q: "I like fruits and vegetables. They are healthy and _______.", opts: ["brave", "bad", "delicious"], ans: 2 },
+          { q: "We need a _______ to get into the museum.", opts: ["sandwich", "ticket", "toy"], ans: 1 },
+          { q: "Omar likes swimming. _______ favorite sport is swimming.", opts: ["His", "My", "Her"], ans: 0 },
+          { q: "Nora _______ sandwiches and drank juice.", opts: ["ate", "eat", "eating"], ans: 0 },
+          { q: "My bike is _______ the bus and the car.", opts: ["in", "between", "on"], ans: 1 }
+        ],
+        q3: {
+          bank: ["pedals", "bike", "practicing"],
+          text: "Asser is a young boy. He is learning how to ride his blue [1]. First, he is holding his bike and walking with it. Then, he is pushing his feet on the [2]. Now, Asser is riding around the garden path.",
+          answers: ["bike", "pedals"]
+        },
+        q4: [
+          { letters: "u d p e l d", word: "puddle", icon: "💧" },
+          { letters: "a p i t n e t", word: "patient", icon: "🤒" },
+          { letters: "c h o u c", word: "couch", icon: "🛋️" }
+        ],
+        q5: {
+          passage: "Tamer and Ahmed live in a big house in Alexandria. Every Friday, they do some chores to help their mother. Tamer tidies up the living room. Ahmed cleans the table and the floor. They are very happy because their house looks clean.",
+          mcqs: [
+            { q: "Ahmed and Tamer do some chores every _______.", opts: ["Sunday", "Friday", "Monday"], ans: 1 },
+            { q: "The underlined word \"clean\" is the opposite of _______.", opts: ["friendly", "helpful", "dirty"], ans: 2 }
+          ],
+          open: [
+            { q: "Where do Tamer and Ahmed live?", keywords: ["alexandria"], model: "They live in a big house in Alexandria." },
+            { q: "Who tidies up the living room?", keywords: ["tamer"], model: "Tamer tidies up the living room." }
+          ]
+        },
+        q6: [
+          { words: ["food", "with", "Sara", "shares", "sister", "her"], end: ".", answers: ["Sara shares food with her sister."] },
+          { words: ["toys", "children", "They", "donate", "to"], end: ".", answers: ["They donate toys to children."] }
+        ],
+        q7: [
+          { raw: "the car bumps into a rock", ans: "The car bumps into a rock." },
+          { raw: "What do Hady and salma want", ans: "What do Hady and Salma want?" }
+        ],
+        q8: {
+          title: "Places around us",
+          words: ["museum", "food", "supermarket"],
+          model: "There are many places around us. We visit the museum to see old things. We go to the supermarket to buy food."
+        }
+      },
+
+      // SAMPLE TEST 21
+      {
+        id: 21,
+        title: "Sample Test 21",
+        category: "general",
+        q1: [
+          { pattern: "___ ale", missing: "wh", full: "whale" },
+          { pattern: "___ at", missing: "c", full: "cat" },
+          { pattern: "e ___ ist", missing: "x", full: "exist" },
+          { pattern: "ja ___", missing: "zz", full: "jazz" }
+        ],
+        q2: [
+          { q: "My friend Sara has curly _______.", opts: ["nose", "hair", "eyes"], ans: 1 },
+          { q: "There is a yellow _______ in the living room.", opts: ["couch", "shower", "bed"], ans: 0 },
+          { q: "Omar is a _______ boy. He always says \"please\" and \"thank you\".", opts: ["polite", "nervous", "worried"], ans: 0 },
+          { q: "I have two brothers. _______ brothers are brave.", opts: ["Her", "His", "My"], ans: 2 },
+          { q: "My grandma _______ in Aswan two years ago.", opts: ["living", "live", "lived"], ans: 2 },
+          { q: "Maged and his sister _______ drawing pictures.", opts: ["are", "am", "is"], ans: 0 }
+        ],
+        q3: {
+          bank: ["help", "clean", "community"],
+          text: "Manar: Hello, Mai. What are you doing? Mai: I am helping [1] the park. Manar: That is great! Can I [2], too? Mai: Yes! Let's work together.",
+          answers: ["clean", "help"]
+        },
+        q4: [
+          { letters: "o y t s", word: "toys", icon: "🧸" },
+          { letters: "a l t l", word: "tall", icon: "🦒" },
+          { letters: "e r t i w", word: "write", icon: "✍️" }
+        ],
+        q5: {
+          passage: "My name is Sohila. I went to the supermarket with my mother yesterday. We bought apples, milk and bread. I helped my mother put the things in the bag. It was a fun shopping day!",
+          mcqs: [
+            { q: "Sohila went to the supermarket with her _______.", opts: ["father", "mother", "brother"], ans: 1 },
+            { q: "Sohila put the things they bought in the _______.", opts: ["bag", "car", "basket"], ans: 0 }
+          ],
+          open: [
+            { q: "What did Sohila and her mother buy?", keywords: ["apples"], model: "They bought apples, milk, and bread." },
+            { q: "What is the main idea of the text?", keywords: ["shopping"], model: "Sohila's shopping trip with her mother." }
+          ]
+        },
+        q6: [
+          { words: ["celebrated", "He", "his", "family", "with"], end: ".", answers: ["He celebrated with his family."] },
+          { words: ["to", "old", "the library", "She", "books", "donates"], end: ".", answers: ["She donates old books to the library."] }
+        ],
+        q7: [
+          { raw: "this is my cousin", ans: "This is my cousin." },
+          { raw: "what do you do after school", ans: "What do you do after school?" }
+        ],
+        q8: {
+          title: "Holiday adventure",
+          words: ["visit", "love", "travel"],
+          model: "I love going on a holiday adventure with my family. Last summer, we traveled to Giza. We visited the Pyramids and took photos."
+        }
+      }
+    ];
+
+    // =========================================================================
+    // APP STATE & AUDIO ENGINE
+    // =========================================================================
+    let currentExamIdx = 0;
+    let soundEnabled = true;
+    let modalTab = 'units';
+    let examProgress = {}; // { [examId]: { score, total, completed } }
+    let activeState = {};
+
+    // Web Audio API Sound Synthesizer
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playSound(type) {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        if (type === 'correct') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.setValueAtTime(659.25, now + 0.09); // E5
+          osc.frequency.setValueAtTime(783.99, now + 0.18); // G5
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+          osc.start(now);
+          osc.stop(now + 0.36);
+        } else if (type === 'wrong') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.linearRampToValueAtTime(175, now + 0.25);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+          osc.start(now);
+          osc.stop(now + 0.32);
+        } else if (type === 'click') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(420, now);
+          gain.gain.setValueAtTime(0.06, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+          osc.start(now);
+          osc.stop(now + 0.07);
+        }
+      } catch (e) {
+        // Ignore audio errors on restricted devices
+      }
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      const btn = document.getElementById('soundToggleBtn');
+      if (soundEnabled) {
+        btn.innerHTML = '🔊 الصوت';
+        btn.className = 'p-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs sm:text-sm border border-emerald-200 transition active:scale-95';
+        playSound('click');
+      } else {
+        btn.innerHTML = '🔇 مكتوم';
+        btn.className = 'p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-500 font-bold text-xs sm:text-sm border border-slate-200 transition active:scale-95';
+      }
+    }
+
+    // Speech Synthesis TTS
+    function speakText(text, rate = 0.88) {
+      playSound('click');
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = rate;
+        utter.pitch = 1.05;
+        window.speechSynthesis.speak(utter);
+      }
+    }
+
+    // Utility: Shuffle array copy
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    // =========================================================================
+    // STATE INITIALIZATION & SCORING
+    // =========================================================================
+    function initExamState(exam, doShuffle = false) {
+      // Deep clone exam items so shuffling doesn't mutate original
+      const q1Items = doShuffle ? shuffleArray(exam.q1) : [...exam.q1];
+      const q2Items = (doShuffle ? shuffleArray(exam.q2) : [...exam.q2]).map(item => {
+        if (!doShuffle) return { ...item };
+        const indexed = item.opts.map((text, idx) => ({ text, isAns: idx === item.ans }));
+        const shuffledOpts = shuffleArray(indexed);
+        return {
+          q: item.q,
+          opts: shuffledOpts.map(o => o.text),
+          ans: shuffledOpts.findIndex(o => o.isAns)
+        };
+      });
+
+      const q4Items = (doShuffle ? shuffleArray(exam.q4) : [...exam.q4]).map(item => {
+        const rawChars = item.letters.split(/\s+/).filter(Boolean);
+        return {
+          ...item,
+          tiles: shuffleArray(rawChars.map((ch, idx) => ({ id: idx, char: ch, used: false }))),
+          placed: []
+        };
+      });
+
+      const q6Items = (doShuffle ? shuffleArray(exam.q6) : [...exam.q6]).map(item => {
+        return {
+          ...item,
+          chips: shuffleArray(item.words.map((w, idx) => ({ id: idx, word: w, used: false }))),
+          placed: []
+        };
+      });
+
+      activeState = {
+        examId: exam.id,
+        q1: q1Items.map(item => ({ ...item, userVal: '', status: null })), // status: 'correct' | 'wrong' | null
+        q2: q2Items.map(item => ({ ...item, selected: null, status: null })),
+        q3: {
+          bank: doShuffle ? shuffleArray(exam.q3.bank) : [...exam.q3.bank],
+          text: exam.q3.text,
+          answers: [...exam.q3.answers],
+          slots: [null, null],
+          statuses: [null, null],
+          checked: false
+        },
+        q4: q4Items.map(item => ({ ...item, status: null })),
+        q5: {
+          passage: exam.q5.passage,
+          mcqs: exam.q5.mcqs.map(m => ({ ...m, selected: null, status: null })),
+          open: exam.q5.open.map(o => ({ ...o, userVal: '', status: null, showModel: false }))
+        },
+        q6: q6Items.map(item => ({ ...item, status: null })),
+        q7: exam.q7.map(item => ({ ...item, userVal: item.raw, status: null })),
+        q8: {
+          title: exam.q8.title,
+          words: [...exam.q8.words],
+          model: exam.q8.model,
+          userVal: '',
+          checked: false
+        }
+      };
+    }
+
+    function calculateScore() {
+      let score = 0;
+      let total = 0;
+      let answeredCount = 0;
+
+      // Q1: 4 items
+      activeState.q1.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q2: 6 items
+      activeState.q2.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q3: 2 blanks
+      activeState.q3.statuses.forEach(st => {
+        total++;
+        if (st === 'correct') score++;
+        if (st !== null) answeredCount++;
+      });
+
+      // Q4: 3 items
+      activeState.q4.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q5: 2 MCQs + 2 Open
+      activeState.q5.mcqs.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+      activeState.q5.open.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q6: 2 items
+      activeState.q6.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q7: 2 items
+      activeState.q7.forEach(item => {
+        total++;
+        if (item.status === 'correct') score++;
+        if (item.status !== null) answeredCount++;
+      });
+
+      // Q8: 1 paragraph (graded if checked & at least 2 guiding words or 3 sentences used)
+      total++;
+      if (activeState.q8.checked) {
+        score++;
+        answeredCount++;
+      }
+
+      document.getElementById('scoreDisplay').textContent = `${score} / ${total}`;
+      const pct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+
+      examProgress[activeState.examId] = {
+        score,
+        total,
+        completed: answeredCount === total
+      };
+
+      return { score, total, answeredCount };
+    }
+
+    // =========================================================================
+    // RENDERING ENGINE
+    // =========================================================================
+    function renderExam() {
+      const exam = EXAMS_DATA[currentExamIdx];
+      document.getElementById('headerExamTitle').textContent = exam.title;
+      document.getElementById('examBadgeCategory').textContent =
+        exam.category === 'units' ? 'اختبارات الوحدات (1–6)' : 'الاختبارات العامة (7–21)';
+
+      document.getElementById('prevExamBtn').disabled = currentExamIdx === 0;
+      document.getElementById('nextExamBtn').disabled = currentExamIdx === EXAMS_DATA.length - 1;
+      document.getElementById('bottomNextBtn').disabled = currentExamIdx === EXAMS_DATA.length - 1;
+
+      const container = document.getElementById('examContainer');
+      container.innerHTML = `
+        ${renderSection1()}
+        ${renderSection2()}
+        ${renderSection3()}
+        ${renderSection4()}
+        ${renderSection5()}
+        ${renderSection6()}
+        ${renderSection7()}
+        ${renderSection8()}
+      `;
+
+      calculateScore();
+    }
+
+    function feedbackBadgeHtml(status, retryFn, showAnsFn) {
+      if (status === 'correct') {
+        return `<div class="mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#16A34A] text-white text-xs font-extrabold animate-pop">
+          <span>✔ أحسنت! إجابة صحيحة</span>
+        </div>`;
+      }
+      if (status === 'wrong') {
+        return `<div class="mt-2.5 flex flex-wrap items-center gap-2 animate-pop">
+          <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DC2626] text-white text-xs font-extrabold">
+            ✘ حاول مرة أخرى
+          </span>
+          <button onclick="${retryFn}" class="px-3 py-1 rounded-full bg-white border border-[#DC2626] text-[#DC2626] hover:bg-red-50 text-xs font-bold transition">
+            🔄 إعادة المحاولة
+          </button>
+          <button onclick="${showAnsFn}" class="px-3 py-1 rounded-full bg-[#0B1E40] text-white hover:bg-[#16346b] text-xs font-bold transition">
+            👁️ إظهار الإجابة
+          </button>
+        </div>`;
+      }
+      return '';
+    }
+
+    // SECTION 1: Listen & Write Missing Letter(s)
+    function renderSection1() {
+      const cards = activeState.q1.map((item, idx) => {
+        const stateCls = item.status === 'correct' ? 'state-correct' : item.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        const parts = item.pattern.split('___');
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="w-7 h-7 rounded-full bg-[#0B1E40] text-white text-xs font-extrabold flex items-center justify-center en-text">${idx + 1}</span>
+              <button onclick="speakText('${item.full}', 0.8)" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#C8102E] hover:bg-[#a50d26] text-white text-xs font-bold shadow-sm transition active:scale-95">
+                <span>🔊</span>
+                <span>استمع للكلمة</span>
+              </button>
+            </div>
+            <div class="en-text flex items-center justify-center gap-1 text-2xl font-black text-[#0B1E40] my-2">
+              <span>${parts[0] || ''}</span>
+              <input type="text" maxlength="4" value="${item.userVal}"
+                oninput="activeState.q1[${idx}].userVal = this.value"
+                onkeydown="if(event.key==='Enter') checkQ1(${idx})"
+                placeholder="..."
+                aria-label="Missing letters for item ${idx + 1}"
+                class="w-16 text-center border-b-4 border-[#0B1E40] bg-white rounded-lg py-1 text-xl font-black text-[#C8102E] focus:outline-none focus:border-[#C8102E]" />
+              <span>${parts[1] || ''}</span>
+            </div>
+            <div class="mt-3 flex justify-center">
+              <button onclick="checkQ1(${idx})" class="px-4 py-1.5 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs font-bold transition">
+                تحقق ✔
+              </button>
+            </div>
+            <div class="text-center">
+              ${feedbackBadgeHtml(item.status, `retryQ1(${idx})`, `showAnsQ1(${idx})`)}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-1" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
+            <div>
+              <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 1 • الاستماع</span>
+              <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">1. Listen and write the missing letter(s).</h2>
+              <p class="text-xs text-slate-500 mt-0.5">اضغط على زر الصوت للاستماع للكلمة كاملة ثم اكتب الحروف الناقصة.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    function checkQ1(idx) {
+      const item = activeState.q1[idx];
+      const cleaned = item.userVal.trim().toLowerCase();
+      if (!cleaned) return;
+      if (cleaned === item.missing.toLowerCase()) {
+        item.status = 'correct';
+        playSound('correct');
+      } else {
+        item.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ1(idx) {
+      activeState.q1[idx].userVal = '';
+      activeState.q1[idx].status = null;
+      renderExam();
+    }
+    function showAnsQ1(idx) {
+      activeState.q1[idx].userVal = activeState.q1[idx].missing;
+      activeState.q1[idx].status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 2: Choose the Correct Answer (a, b, c)
+    function renderSection2() {
+      const letters = ['a', 'b', 'c'];
+      const cards = activeState.q2.map((item, idx) => {
+        const stateCls = item.status === 'correct' ? 'state-correct' : item.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        const optsHtml = item.opts.map((opt, oIdx) => {
+          let btnCls = 'bg-white border-slate-300 text-[#0B1E40] hover:border-[#0B1E40]';
+          if (item.selected === oIdx) {
+            btnCls = oIdx === item.ans
+              ? 'bg-[#16A34A] border-[#16A34A] text-white'
+              : 'bg-[#DC2626] border-[#DC2626] text-white';
+          }
+          return `
+            <button onclick="selectQ2(${idx}, ${oIdx})"
+              class="en-text flex items-center gap-2 px-3.5 py-2.5 rounded-xl border-2 font-bold text-sm sm:text-base transition active:scale-95 ${btnCls}">
+              <span class="w-6 h-6 rounded-full bg-black/10 flex items-center justify-center text-xs font-black">${letters[oIdx]}</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <div class="flex items-start gap-2.5 mb-3">
+              <span class="w-7 h-7 shrink-0 rounded-full bg-[#0B1E40] text-white text-xs font-extrabold flex items-center justify-center en-text mt-0.5">${idx + 1}</span>
+              <p class="en-text text-base sm:text-lg font-extrabold text-[#0B1E40] leading-snug">${item.q}</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              ${optsHtml}
+            </div>
+            ${feedbackBadgeHtml(item.status, `retryQ2(${idx})`, `showAnsQ2(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-2" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 2 • الاختيار من متعدد</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">2. Choose the correct answer from a, b or c.</h2>
+            <p class="text-xs text-slate-500 mt-0.5">اختر الإجابة الصحيحة وسيتم التصحيح فورًا.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    function selectQ2(qIdx, oIdx) {
+      const item = activeState.q2[qIdx];
+      item.selected = oIdx;
+      if (oIdx === item.ans) {
+        item.status = 'correct';
+        playSound('correct');
+      } else {
+        item.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ2(qIdx) {
+      activeState.q2[qIdx].selected = null;
+      activeState.q2[qIdx].status = null;
+      renderExam();
+    }
+    function showAnsQ2(qIdx) {
+      activeState.q2[qIdx].selected = activeState.q2[qIdx].ans;
+      activeState.q2[qIdx].status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 3: Read & Complete
+    function renderSection3() {
+      const q3 = activeState.q3;
+      const bankHtml = q3.bank.map(word => {
+        const isUsed = q3.slots.includes(word);
+        return `
+          <button onclick="pickQ3Word('${word}')" ${isUsed ? 'disabled' : ''}
+            class="en-text px-4 py-2 rounded-xl border-2 font-extrabold text-sm sm:text-base transition ${
+              isUsed
+                ? 'bg-slate-200 border-slate-300 text-slate-400 cursor-not-allowed line-through'
+                : 'bg-white border-[#0B1E40] text-[#0B1E40] hover:bg-[#0B1E40] hover:text-white shadow-sm active:scale-95'
+            }">
+            ${word}
+          </button>
+        `;
+      }).join('');
+
+      // Replace [1] and [2] with interactive buttons
+      let formattedText = q3.text;
+      [0, 1].forEach(slotIdx => {
+        const val = q3.slots[slotIdx];
+        const st = q3.statuses[slotIdx];
+        let slotCls = 'border-[#0B1E40] bg-white text-[#C8102E]';
+        if (st === 'correct') slotCls = 'border-[#16A34A] bg-[#DCFCE7] text-[#16A34A]';
+        if (st === 'wrong') slotCls = 'border-[#DC2626] bg-[#FEE2E2] text-[#DC2626]';
+
+        const slotBtn = `<button onclick="clearQ3Slot(${slotIdx})" title="اضغط لإزالة الكلمة"
+          class="inline-flex items-center justify-center min-w-[95px] px-3 py-0.5 mx-1 rounded-lg border-b-4 font-black text-base transition ${slotCls}">
+          ${val ? val : `[${slotIdx + 1}]`}
+        </button>`;
+        formattedText = formattedText.replace(`[${slotIdx + 1}]`, slotBtn);
+      });
+
+      const allCorrect = q3.statuses[0] === 'correct' && q3.statuses[1] === 'correct';
+      const hasWrong = q3.statuses.includes('wrong');
+
+      return `
+        <section id="sec-3" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 3 • أكمل الفراغات</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">3. Read and complete with the words below.</h2>
+            <p class="text-xs text-slate-500 mt-0.5">اضغط على الكلمات من بنك الكلمات لملء الفراغات (ولإزالة كلمة اضغط عليها داخل القطعة).</p>
+          </div>
+
+          <!-- Word Bank -->
+          <div class="bg-[#0B1E40]/5 border border-[#0B1E40]/15 rounded-2xl p-3.5 mb-4 flex flex-wrap items-center justify-center gap-3">
+            ${bankHtml}
+          </div>
+
+          <!-- Passage -->
+          <div class="en-text bg-slate-50 border-2 border-slate-200 rounded-2xl p-4 sm:p-5 text-base sm:text-lg font-bold text-[#0B1E40] leading-loose">
+            ${formattedText}
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center gap-2.5">
+            <button onclick="checkQ3()" class="px-5 py-2 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-sm font-bold transition">
+              تحقق من الإجابات ✔
+            </button>
+            ${allCorrect ? `<span class="px-3 py-1 rounded-full bg-[#16A34A] text-white text-xs font-extrabold">✔ أحسنت! جميع الفراغات صحيحة</span>` : ''}
+            ${hasWrong ? `
+              <span class="px-3 py-1 rounded-full bg-[#DC2626] text-white text-xs font-extrabold">✘ يوجد خطأ، حاول مرة أخرى</span>
+              <button onclick="retryQ3()" class="px-3 py-1 rounded-full bg-white border border-[#DC2626] text-[#DC2626] text-xs font-bold">🔄 إعادة المحاولة</button>
+              <button onclick="showAnsQ3()" class="px-3 py-1 rounded-full bg-[#0B1E40] text-white text-xs font-bold">👁️ إظهار الإجابة</button>
+            ` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function pickQ3Word(word) {
+      const q3 = activeState.q3;
+      const emptyIdx = q3.slots.findIndex(s => s === null);
+      if (emptyIdx === -1) return;
+      q3.slots[emptyIdx] = word;
+      q3.statuses[emptyIdx] = null;
+      playSound('click');
+      renderExam();
+    }
+    function clearQ3Slot(slotIdx) {
+      const q3 = activeState.q3;
+      if (q3.slots[slotIdx] === null) return;
+      q3.slots[slotIdx] = null;
+      q3.statuses[slotIdx] = null;
+      playSound('click');
+      renderExam();
+    }
+    function checkQ3() {
+      const q3 = activeState.q3;
+      if (q3.slots.includes(null)) return;
+      let ok = true;
+      [0, 1].forEach(i => {
+        if (q3.slots[i].toLowerCase() === q3.answers[i].toLowerCase()) {
+          q3.statuses[i] = 'correct';
+        } else {
+          q3.statuses[i] = 'wrong';
+          ok = false;
+        }
+      });
+      playSound(ok ? 'correct' : 'wrong');
+      renderExam();
+    }
+    function retryQ3() {
+      activeState.q3.slots = [null, null];
+      activeState.q3.statuses = [null, null];
+      renderExam();
+    }
+    function showAnsQ3() {
+      activeState.q3.slots = [...activeState.q3.answers];
+      activeState.q3.statuses = ['correct', 'correct'];
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 4: Look & Rearrange Letters
+    function renderSection4() {
+      const cards = activeState.q4.map((item, idx) => {
+        const stateCls = item.status === 'correct' ? 'state-correct' : item.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        const wordLen = item.word.length;
+
+        // Slots for placed letters
+        let slotsHtml = '';
+        for (let i = 0; i < wordLen; i++) {
+          const placedTile = item.placed[i];
+          slotsHtml += `
+            <button onclick="removeQ4Letter(${idx}, ${i})"
+              class="en-text w-9 h-10 sm:w-10 sm:h-11 rounded-xl border-2 font-black text-lg flex items-center justify-center transition ${
+                placedTile
+                  ? 'bg-[#0B1E40] border-[#0B1E40] text-white shadow-sm'
+                  : 'bg-white border-dashed border-slate-400 text-slate-300'
+              }">
+              ${placedTile ? placedTile.char : ''}
+            </button>
+          `;
+        }
+
+        // Scrambled letter tiles
+        const tilesHtml = item.tiles.map(t => `
+          <button onclick="pickQ4Letter(${idx}, ${t.id})" ${t.used ? 'disabled' : ''}
+            class="en-text w-9 h-10 sm:w-10 sm:h-11 rounded-xl border-2 font-black text-lg transition ${
+              t.used
+                ? 'bg-slate-200 border-slate-200 text-slate-400 opacity-40 cursor-not-allowed'
+                : 'bg-white border-[#C8102E] text-[#C8102E] hover:bg-[#C8102E] hover:text-white shadow-sm active:scale-90'
+            }">
+            ${t.char}
+          </button>
+        `).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 flex flex-col items-center text-center transition-all ${stateCls}">
+            <div class="w-full flex items-center justify-between mb-1">
+              <span class="w-7 h-7 rounded-full bg-[#0B1E40] text-white text-xs font-extrabold flex items-center justify-center en-text">${idx + 1}</span>
+              <button onclick="speakText('${item.word}', 0.85)" class="text-xs font-bold text-slate-500 hover:text-[#C8102E]">🔊 نطق</button>
+            </div>
+            <div class="text-5xl my-2 select-none" role="img" aria-label="Word hint">${item.icon}</div>
+
+            <!-- Answer Slots -->
+            <div class="en-text flex flex-wrap justify-center gap-1.5 my-2">
+              ${slotsHtml}
+            </div>
+
+            <!-- Scrambled Tiles -->
+            <div class="en-text flex flex-wrap justify-center gap-1.5 mt-2">
+              ${tilesHtml}
+            </div>
+
+            <div class="mt-3 flex items-center gap-2">
+              <button onclick="retryQ4(${idx})" class="px-3 py-1.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-bold">
+                مسح
+              </button>
+              <button onclick="checkQ4(${idx})" class="px-4 py-1.5 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs font-bold">
+                تحقق ✔
+              </button>
+            </div>
+            ${feedbackBadgeHtml(item.status, `retryQ4(${idx})`, `showAnsQ4(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-4" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 4 • ترتيب الحروف</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">4. Look and rearrange the letters to make a word.</h2>
+            <p class="text-xs text-slate-500 mt-0.5">انظر إلى الصورة الرمزية واضغط على الحروف بالترتيب الصحيح لتكوين الكلمة.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    function pickQ4Letter(qIdx, tileId) {
+      const item = activeState.q4[qIdx];
+      const tile = item.tiles.find(t => t.id === tileId);
+      if (!tile || tile.used || item.placed.length >= item.word.length) return;
+      tile.used = true;
+      item.placed.push(tile);
+      item.status = null;
+      playSound('click');
+      renderExam();
+    }
+    function removeQ4Letter(qIdx, slotIdx) {
+      const item = activeState.q4[qIdx];
+      const removed = item.placed[slotIdx];
+      if (!removed) return;
+      removed.used = false;
+      item.placed.splice(slotIdx, 1);
+      item.status = null;
+      playSound('click');
+      renderExam();
+    }
+    function checkQ4(qIdx) {
+      const item = activeState.q4[qIdx];
+      const formed = item.placed.map(t => t.char).join('').toLowerCase();
+      if (formed.length < item.word.length) return;
+      if (formed === item.word.toLowerCase()) {
+        item.status = 'correct';
+        playSound('correct');
+      } else {
+        item.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ4(qIdx) {
+      const item = activeState.q4[qIdx];
+      item.placed = [];
+      item.tiles.forEach(t => (t.used = false));
+      item.status = null;
+      renderExam();
+    }
+    function showAnsQ4(qIdx) {
+      const item = activeState.q4[qIdx];
+      item.placed = item.word.split('').map((ch, idx) => ({ id: idx, char: ch, used: true }));
+      item.tiles.forEach(t => (t.used = true));
+      item.status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 5: Reading Comprehension
+    function renderSection5() {
+      const q5 = activeState.q5;
+      const letters = ['a', 'b', 'c'];
+
+      const mcqsHtml = q5.mcqs.map((m, idx) => {
+        const stateCls = m.status === 'correct' ? 'state-correct' : m.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        const optsHtml = m.opts.map((opt, oIdx) => {
+          let btnCls = 'bg-white border-slate-300 text-[#0B1E40] hover:border-[#0B1E40]';
+          if (m.selected === oIdx) {
+            btnCls = oIdx === m.ans
+              ? 'bg-[#16A34A] border-[#16A34A] text-white'
+              : 'bg-[#DC2626] border-[#DC2626] text-white';
+          }
+          return `
+            <button onclick="selectQ5Mcq(${idx}, ${oIdx})"
+              class="en-text flex items-center gap-2 px-3 py-2 rounded-xl border-2 font-bold text-sm transition active:scale-95 ${btnCls}">
+              <span class="w-5 h-5 rounded-full bg-black/10 flex items-center justify-center text-xs font-black">${letters[oIdx]}</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <p class="en-text font-extrabold text-sm sm:text-base text-[#0B1E40] mb-2.5">${idx + 1}. ${m.q}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">${optsHtml}</div>
+            ${feedbackBadgeHtml(m.status, `retryQ5Mcq(${idx})`, `showAnsQ5Mcq(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      const openHtml = q5.open.map((o, idx) => {
+        const stateCls = o.status === 'correct' ? 'state-correct' : o.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <p class="en-text font-extrabold text-sm sm:text-base text-[#0B1E40] mb-2">${idx + 3}. ${o.q}</p>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input type="text" value="${o.userVal}"
+                oninput="activeState.q5.open[${idx}].userVal = this.value"
+                onkeydown="if(event.key==='Enter') checkQ5Open(${idx})"
+                placeholder="Write your answer here..."
+                class="en-text flex-1 px-3.5 py-2 rounded-xl border-2 border-slate-300 bg-white font-bold text-sm focus:outline-none focus:border-[#0B1E40]" />
+              <button onclick="checkQ5Open(${idx})" class="px-4 py-2 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs font-bold shrink-0">
+                تحقق / الإجابة النموذجية
+              </button>
+            </div>
+            ${o.showModel ? `
+              <div class="mt-2.5 p-2.5 rounded-xl bg-white/90 border border-emerald-300 text-xs sm:text-sm">
+                <span class="font-extrabold text-emerald-700">الإجابة النموذجية: </span>
+                <span class="en-text font-bold text-[#0B1E40]">${o.model}</span>
+              </div>
+            ` : ''}
+            ${feedbackBadgeHtml(o.status, `retryQ5Open(${idx})`, `showAnsQ5Open(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-5" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-4">
+            <div>
+              <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 5 • قطعة الفهم</span>
+              <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">5. Read the text and answer the questions.</h2>
+            </div>
+            <button onclick="speakText(\`${q5.passage.replace(/"/g, "'")}\`, 0.88)" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#C8102E] hover:bg-[#a50d26] text-white text-xs font-bold shadow-sm transition active:scale-95">
+              <span>🔊</span>
+              <span>استمع للقطعة</span>
+            </button>
+          </div>
+
+          <!-- Reading Passage -->
+          <div class="en-text bg-[#0B1E40]/[0.03] border-r-4 border-[#0B1E40] rounded-2xl p-4 sm:p-5 text-base sm:text-lg font-bold text-[#0B1E40] leading-relaxed mb-5">
+            ${q5.passage}
+          </div>
+
+          <!-- Part A -->
+          <h3 class="text-sm font-extrabold text-[#0B1E40] mb-2.5">A. Choose the correct answer from a, b or c:</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-5">
+            ${mcqsHtml}
+          </div>
+
+          <!-- Part B -->
+          <h3 class="text-sm font-extrabold text-[#0B1E40] mb-2.5">B. Answer the following questions:</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            ${openHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function selectQ5Mcq(idx, oIdx) {
+      const m = activeState.q5.mcqs[idx];
+      m.selected = oIdx;
+      if (oIdx === m.ans) {
+        m.status = 'correct';
+        playSound('correct');
+      } else {
+        m.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ5Mcq(idx) {
+      activeState.q5.mcqs[idx].selected = null;
+      activeState.q5.mcqs[idx].status = null;
+      renderExam();
+    }
+    function showAnsQ5Mcq(idx) {
+      activeState.q5.mcqs[idx].selected = activeState.q5.mcqs[idx].ans;
+      activeState.q5.mcqs[idx].status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    function checkQ5Open(idx) {
+      const o = activeState.q5.open[idx];
+      const val = o.userVal.trim().toLowerCase();
+      o.showModel = true;
+      if (!val) {
+        o.status = 'wrong';
+        playSound('wrong');
+        renderExam();
+        return;
+      }
+      const matched = o.keywords.some(kw => val.includes(kw.toLowerCase()));
+      if (matched) {
+        o.status = 'correct';
+        playSound('correct');
+      } else {
+        o.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ5Open(idx) {
+      activeState.q5.open[idx].userVal = '';
+      activeState.q5.open[idx].status = null;
+      activeState.q5.open[idx].showModel = false;
+      renderExam();
+    }
+    function showAnsQ5Open(idx) {
+      activeState.q5.open[idx].userVal = activeState.q5.open[idx].model;
+      activeState.q5.open[idx].status = 'correct';
+      activeState.q5.open[idx].showModel = true;
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 6: Reorder Words
+    function renderSection6() {
+      const cards = activeState.q6.map((item, idx) => {
+        const stateCls = item.status === 'correct' ? 'state-correct' : item.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        const placedHtml = item.placed.map((c, pIdx) => `
+          <button onclick="removeQ6Word(${idx}, ${pIdx})"
+            class="en-text px-3 py-1.5 rounded-xl bg-[#0B1E40] text-white font-extrabold text-sm sm:text-base shadow-sm hover:bg-[#17366e] transition">
+            ${c.word}
+          </button>
+        `).join('');
+
+        const chipsHtml = item.chips.map(c => `
+          <button onclick="pickQ6Word(${idx}, ${c.id})" ${c.used ? 'disabled' : ''}
+            class="en-text px-3.5 py-1.5 rounded-xl border-2 font-extrabold text-sm sm:text-base transition ${
+              c.used
+                ? 'bg-slate-200 border-slate-200 text-slate-400 opacity-40 cursor-not-allowed'
+                : 'bg-white border-[#0B1E40]/30 text-[#0B1E40] hover:border-[#C8102E] hover:text-[#C8102E] shadow-sm active:scale-95'
+            }">
+            ${c.word}
+          </button>
+        `).join('');
+
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <div class="flex items-center justify-between mb-2">
+              <span class="w-7 h-7 rounded-full bg-[#0B1E40] text-white text-xs font-extrabold flex items-center justify-center en-text">${idx + 1}</span>
+              <span class="text-xs font-bold text-slate-500">علامة الترقيم في النهاية: <strong class="en-text text-[#C8102E] text-sm">${item.end}</strong></span>
+            </div>
+
+            <!-- Sentence Builder Box -->
+            <div class="en-text min-h-[52px] p-3 rounded-xl bg-white border-2 border-dashed border-slate-300 flex flex-wrap items-center gap-2 mb-3">
+              ${placedHtml || '<span class="text-xs text-slate-400 font-semibold">Click words below to build the sentence...</span>'}
+              ${item.placed.length > 0 ? `<span class="font-black text-lg text-[#C8102E]">${item.end}</span>` : ''}
+            </div>
+
+            <!-- Scrambled Chips -->
+            <div class="en-text flex flex-wrap gap-2 mb-3">
+              ${chipsHtml}
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="retryQ6(${idx})" class="px-3.5 py-1.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-bold">
+                مسح
+              </button>
+              <button onclick="checkQ6(${idx})" class="px-4 py-1.5 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs font-bold">
+                تحقق ✔
+              </button>
+            </div>
+            ${feedbackBadgeHtml(item.status, `retryQ6(${idx})`, `showAnsQ6(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-6" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 6 • ترتيب الكلمات</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">6. Reorder the words to make correct sentences.</h2>
+            <p class="text-xs text-slate-500 mt-0.5">اضغط على الكلمات بالترتيب الصحيح لتكوين جملة مفيدة.</p>
+          </div>
+          <div class="space-y-4">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    function pickQ6Word(qIdx, chipId) {
+      const item = activeState.q6[qIdx];
+      const chip = item.chips.find(c => c.id === chipId);
+      if (!chip || chip.used) return;
+      chip.used = true;
+      item.placed.push(chip);
+      item.status = null;
+      playSound('click');
+      renderExam();
+    }
+    function removeQ6Word(qIdx, pIdx) {
+      const item = activeState.q6[qIdx];
+      const removed = item.placed[pIdx];
+      if (!removed) return;
+      removed.used = false;
+      item.placed.splice(pIdx, 1);
+      item.status = null;
+      playSound('click');
+      renderExam();
+    }
+    function checkQ6(qIdx) {
+      const item = activeState.q6[qIdx];
+      if (item.placed.length === 0) return;
+      const formed = (item.placed.map(c => c.word).join(' ') + item.end).replace(/\s+/g, ' ').trim();
+      const isMatch = item.answers.some(ans => ans.toLowerCase() === formed.toLowerCase());
+      if (isMatch) {
+        item.status = 'correct';
+        playSound('correct');
+      } else {
+        item.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ6(qIdx) {
+      const item = activeState.q6[qIdx];
+      item.placed = [];
+      item.chips.forEach(c => (c.used = false));
+      item.status = null;
+      renderExam();
+    }
+    function showAnsQ6(qIdx) {
+      const item = activeState.q6[qIdx];
+      const targetSentence = item.answers[0].slice(0, -1); // remove end mark
+      // Map words back in target order
+      const remainingChips = [...item.chips];
+      const ordered = [];
+      // Greedy match from targetSentence
+      let tempStr = targetSentence;
+      while (remainingChips.length > 0 && tempStr.length > 0) {
+        tempStr = tempStr.trim();
+        const foundIdx = remainingChips.findIndex(c => tempStr.toLowerCase().startsWith(c.word.toLowerCase()));
+        if (foundIdx !== -1) {
+          const [chip] = remainingChips.splice(foundIdx, 1);
+          chip.used = true;
+          ordered.push(chip);
+          tempStr = tempStr.slice(chip.word.length);
+        } else {
+          break;
+        }
+      }
+      item.placed = ordered;
+      item.status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 7: Punctuate the Following
+    function renderSection7() {
+      const cards = activeState.q7.map((item, idx) => {
+        const stateCls = item.status === 'correct' ? 'state-correct' : item.status === 'wrong' ? 'state-wrong' : 'bg-slate-50 border-slate-200';
+        return `
+          <div class="p-4 rounded-2xl border-2 transition-all ${stateCls}">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-7 h-7 rounded-full bg-[#0B1E40] text-white text-xs font-extrabold flex items-center justify-center en-text">${idx + 1}</span>
+              <span class="en-text text-sm font-bold text-slate-500 bg-white px-2.5 py-0.5 rounded-lg border border-slate-200">${item.raw}</span>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input type="text" value="${item.userVal}"
+                oninput="activeState.q7[${idx}].userVal = this.value"
+                onkeydown="if(event.key==='Enter') checkQ7(${idx})"
+                class="en-text flex-1 px-3.5 py-2.5 rounded-xl border-2 border-slate-300 bg-white font-extrabold text-base text-[#0B1E40] focus:outline-none focus:border-[#0B1E40]" />
+              <button onclick="checkQ7(${idx})" class="px-5 py-2.5 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs font-bold shrink-0">
+                تحقق ✔
+              </button>
+            </div>
+            ${feedbackBadgeHtml(item.status, `retryQ7(${idx})`, `showAnsQ7(${idx})`)}
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section id="sec-7" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 7 • علامات الترقيم</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">7. Punctuate the following.</h2>
+            <p class="text-xs text-slate-500 mt-0.5">عدّل الحروف الكبيرة (Capital letters) وضع علامة الترقيم المناسبة (. أو ?) في نهاية الجملة.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    function checkQ7(idx) {
+      const item = activeState.q7[idx];
+      const cleaned = item.userVal.trim().replace(/\s+/g, ' ');
+      if (cleaned === item.ans) {
+        item.status = 'correct';
+        playSound('correct');
+      } else {
+        item.status = 'wrong';
+        playSound('wrong');
+      }
+      renderExam();
+    }
+    function retryQ7(idx) {
+      activeState.q7[idx].userVal = activeState.q7[idx].raw;
+      activeState.q7[idx].status = null;
+      renderExam();
+    }
+    function showAnsQ7(idx) {
+      activeState.q7[idx].userVal = activeState.q7[idx].ans;
+      activeState.q7[idx].status = 'correct';
+      playSound('correct');
+      renderExam();
+    }
+
+    // SECTION 8: Write a Paragraph of 3 Sentences
+    function renderSection8() {
+      const q8 = activeState.q8;
+      const lowerText = q8.userVal.toLowerCase();
+
+      const wordChips = q8.words.map(w => {
+        const used = lowerText.includes(w.toLowerCase());
+        return `
+          <span class="en-text px-3 py-1 rounded-full text-xs font-extrabold border transition ${
+            used
+              ? 'bg-[#DCFCE7] border-[#16A34A] text-[#16A34A]'
+              : 'bg-white border-[#0B1E40]/25 text-[#0B1E40]'
+          }">
+            ${used ? '✔ ' : ''}${w}
+          </span>
+        `;
+      }).join('');
+
+      const wordsCount = q8.userVal.trim() ? q8.userVal.trim().split(/\s+/).length : 0;
+      const sentencesCount = q8.userVal.split(/[.!?]+/).filter(s => s.trim().length > 2).length;
+
+      return `
+        <section id="sec-8" class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 scroll-mt-32">
+          <div class="border-b border-slate-100 pb-3 mb-4">
+            <span class="text-xs font-extrabold text-[#C8102E] uppercase">Question 8 • الفقرة الإنشائية</span>
+            <h2 class="text-lg sm:text-xl font-black text-[#0B1E40]">8. Write a paragraph of THREE (3) sentences using the words below.</h2>
+          </div>
+
+          <div class="bg-[#0B1E40]/5 border border-[#0B1E40]/15 rounded-2xl p-4 mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-slate-500">عنوان الموضوع (Topic):</span>
+              <h3 class="en-text text-lg font-black text-[#C8102E]">"${q8.title}"</h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold text-slate-600">الكلمات المساعدة:</span>
+              ${wordChips}
+            </div>
+          </div>
+
+          <textarea id="q8Textarea" rows="4"
+            oninput="updateQ8Text(this.value)"
+            placeholder="Write 3 simple sentences here..."
+            class="en-text w-full p-4 rounded-2xl border-2 border-slate-300 bg-slate-50 focus:bg-white font-bold text-base text-[#0B1E40] focus:outline-none focus:border-[#0B1E40] transition">${q8.userVal}</textarea>
+
+          <div class="mt-2.5 flex flex-wrap items-center justify-between gap-3">
+            <div id="q8Stats" class="text-xs font-bold text-slate-500">
+              عدد الجمل: <span class="text-[#0B1E40] font-black">${sentencesCount} / 3</span> • عدد الكلمات: <span class="text-[#0B1E40] font-black">${wordsCount}</span>
+            </div>
+            <button onclick="checkQ8()" class="px-5 py-2.5 rounded-xl bg-[#0B1E40] hover:bg-[#17366e] text-white text-xs sm:text-sm font-bold shadow-sm transition active:scale-95">
+              تحقق وعرض نموذج الإجابة ✨
+            </button>
+          </div>
+
+          ${q8.checked ? `
+            <div class="mt-4 p-4 rounded-2xl bg-[#DCFCE7] border-2 border-[#16A34A] animate-pop">
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-xs font-extrabold text-[#16A34A]">✔ أحسنت! نموذج الإجابة المقترح (3 جمل):</span>
+                <button onclick="speakText(\`${q8.model.replace(/"/g, "'")}\`, 0.88)" class="px-2.5 py-1 rounded-lg bg-[#16A34A] text-white text-xs font-bold">
+                  🔊 استمع للنموذج
+                </button>
+              </div>
+              <p class="en-text text-base font-extrabold text-[#0B1E40] leading-relaxed">${q8.model}</p>
+            </div>
+          ` : ''}
+        </section>
+      `;
+    }
+
+    function updateQ8Text(val) {
+      activeState.q8.userVal = val;
+      // Live update stats & guiding chips without losing textarea cursor focus
+      const wordsCount = val.trim() ? val.trim().split(/\s+/).length : 0;
+      const sentencesCount = val.split(/[.!?]+/).filter(s => s.trim().length > 2).length;
+      const statsEl = document.getElementById('q8Stats');
+      if (statsEl) {
+        statsEl.innerHTML = `عدد الجمل: <span class="text-[#0B1E40] font-black">${sentencesCount} / 3</span> • عدد الكلمات: <span class="text-[#0B1E40] font-black">${wordsCount}</span>`;
+      }
+    }
+
+    function checkQ8() {
+      activeState.q8.checked = true;
+      playSound('correct');
+      renderExam();
+    }
+
+    // =========================================================================
+    // NAVIGATION, MODALS & SHUFFLE / RESET
+    // =========================================================================
+    function switchExam(newIdx) {
+      if (newIdx < 0 || newIdx >= EXAMS_DATA.length) return;
+      currentExamIdx = newIdx;
+      initExamState(EXAMS_DATA[currentExamIdx], false);
+      renderExam();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function shuffleCurrentExam() {
+      playSound('click');
+      initExamState(EXAMS_DATA[currentExamIdx], true);
+      renderExam();
+    }
+
+    function resetCurrentExam() {
+      playSound('click');
+      initExamState(EXAMS_DATA[currentExamIdx], false);
+      renderExam();
+    }
+
+    function openExamModal() {
+      playSound('click');
+      const currentCat = EXAMS_DATA[currentExamIdx].category;
+      setModalTab(currentCat);
+      document.getElementById('examModal').classList.remove('hidden');
+    }
+
+    function closeExamModal() {
+      document.getElementById('examModal').classList.add('hidden');
+    }
+
+    function setModalTab(tab) {
+      modalTab = tab;
+      const tabUnitsBtn = document.getElementById('tabUnitsBtn');
+      const tabGeneralBtn = document.getElementById('tabGeneralBtn');
+
+      if (tab === 'units') {
+        tabUnitsBtn.className = 'px-4 py-2.5 rounded-t-xl font-extrabold text-sm bg-white text-[#C8102E] border-t-2 border-x border-[#C8102E]';
+        tabGeneralBtn.className = 'px-4 py-2.5 rounded-t-xl font-extrabold text-sm text-slate-600 hover:text-[#0B1E40]';
+      } else {
+        tabGeneralBtn.className = 'px-4 py-2.5 rounded-t-xl font-extrabold text-sm bg-white text-[#C8102E] border-t-2 border-x border-[#C8102E]';
+        tabUnitsBtn.className = 'px-4 py-2.5 rounded-t-xl font-extrabold text-sm text-slate-600 hover:text-[#0B1E40]';
+      }
+
+      const grid = document.getElementById('examGrid');
+      const filtered = EXAMS_DATA.map((ex, idx) => ({ ex, idx })).filter(item => item.ex.category === tab);
+
+      grid.innerHTML = filtered.map(({ ex, idx }) => {
+        const isActive = idx === currentExamIdx;
+        const prog = examProgress[ex.id];
+        const statusBadge = prog && prog.completed
+          ? `<span class="px-2 py-0.5 rounded-full bg-[#DCFCE7] text-[#16A34A] text-xs font-extrabold">✔ مكتمل (${prog.score}/${prog.total})</span>`
+          : prog && prog.score > 0
+          ? `<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold">قيد الحل (${prog.score}/${prog.total})</span>`
+          : `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-500 text-xs font-bold">جديد</span>`;
+
+        return `
+          <button onclick="closeExamModal(); switchExam(${idx});"
+            class="text-right p-4 rounded-2xl border-2 transition flex flex-col justify-between gap-2 ${
+              isActive
+                ? 'border-[#C8102E] bg-[#C8102E]/5 shadow-sm'
+                : 'border-slate-200 hover:border-[#0B1E40] bg-white'
+            }">
+            <div class="flex items-center justify-between w-full">
+              <span class="w-8 h-8 rounded-xl bg-[#0B1E40] text-white font-black text-sm flex items-center justify-center en-text">${ex.id}</span>
+              ${statusBadge}
+            </div>
+            <div class="en-text font-black text-base text-[#0B1E40] text-left w-full mt-1">${ex.title}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function showSummaryModal() {
+      const { score, total } = calculateScore();
+      const pct = total > 0 ? Math.round((score / total) * 100) : 0;
+      const exam = EXAMS_DATA[currentExamIdx];
+
+      document.getElementById('summaryExamName').textContent = exam.title;
+      document.getElementById('summaryScoreText').textContent = `${score} / ${total}`;
+      document.getElementById('summaryPercentText').textContent = `النسبة المئوية: ${pct}%`;
+
+      if (pct >= 85) {
+        document.getElementById('summaryEmoji').textContent = '🏆';
+        document.getElementById('summaryMessage').textContent = 'ممتاز يا بطل! مستوى رائع جدًا في اللغة الإنجليزية.';
+      } else if (pct >= 60) {
+        document.getElementById('summaryEmoji').textContent = '🌟';
+        document.getElementById('summaryMessage').textContent = 'أحسنت! نتيجة جيدة، يمكنك مراجعة الأخطاء لتحقيق الدرجة النهائية.';
+      } else {
+        document.getElementById('summaryEmoji').textContent = '💪';
+        document.getElementById('summaryMessage').textContent = 'بداية جيدة! حاول حل الأسئلة المتبقية واستخدم زر الاستماع والمساعدة.';
+      }
+
+      document.getElementById('summaryNextBtn').style.display =
+        currentExamIdx < EXAMS_DATA.length - 1 ? 'inline-flex' : 'none';
+
+      playSound('correct');
+      document.getElementById('summaryModal').classList.remove('hidden');
+    }
+
+    function closeSummaryModal() {
+      document.getElementById('summaryModal').classList.add('hidden');
+    }
+
+    // Boot Application
+    window.addEventListener('DOMContentLoaded', () => {
+      initExamState(EXAMS_DATA[0], false);
+      renderExam();
+    });
+  </script>
+</body>
+</html>
